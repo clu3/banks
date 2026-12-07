@@ -11,7 +11,7 @@
     --color-border-line: #dedbd3; --color-bad: #c0392b; --color-ok: #2e7d32;
     --cds-text-secondary: #6b6862; --cds-chart-axis: #bdb9b0; --cds-chart-grid: #e8e5de; --cds-chart-reference: #8a867e;
     --cds-surface-popover: #ffffff; --cds-border: #dedbd3; --cds-shadow-popover: 0 4px 16px rgba(0,0,0,.12);
-    --c1: #1f1e1c; --c2: #2b6cb0; --c3: #dd6b20; --c4: #2f855a; --c5: #b83280; --c6: #805ad5; --c7: #b7791f; --c8: #0987a0;
+    --c1: #1f1e1c; --c2: #2b6cb0; --c3: #dd6b20; --c4: #2f855a; --c5: #b83280; --c6: #805ad5; --c7: #b7791f; --c8: #0987a0; --c9: #c53030; --c10: #6b8e23;
     --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 12px; --cds-gap-lg: 20px; --cds-gap-xl: 32px;
     --cds-pad-xs: 4px; --cds-pad-sm: 8px; --cds-pad-lg: 16px; --cds-radius: 8px;
     --cds-font-size-caption: 13px; --cds-font-size-body: 15px; --cds-font-size-heading: 19px; --cds-font-size-title: 30px;
@@ -25,7 +25,7 @@
       --color-border-line: #3a3935; --color-bad: #ef6b5b; --color-ok: #6cc070;
       --cds-text-secondary: #a5a29b; --cds-chart-axis: #4a4843; --cds-chart-grid: #302f2b; --cds-chart-reference: #8a867e;
       --cds-surface-popover: #2b2a27; --cds-border: #3a3935;
-      --c1: #f4f2ec; --c2: #63a4f0; --c3: #f6993f; --c4: #48bb78; --c5: #ed64a6; --c6: #a78bfa; --c7: #ecc94b; --c8: #4fd1c5;
+      --c1: #f4f2ec; --c2: #63a4f0; --c3: #f6993f; --c4: #48bb78; --c5: #ed64a6; --c6: #a78bfa; --c7: #ecc94b; --c8: #4fd1c5; --c9: #fc8181; --c10: #b5d334;
     }
   }
   body { margin: 0; background: var(--color-bg); }
@@ -54,7 +54,9 @@
   .nx-chart .domain { stroke: var(--cds-chart-axis); }
   .nx-chart .tick line { stroke: var(--cds-chart-grid); }
   .nx-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: var(--cds-gap-xs); }
-  .nx-legend span::before { content: ''; display: inline-block; width: 10px; height: 3px; margin-right: 5px; vertical-align: middle; background: var(--sw); }
+  .nx-legend span { cursor: default; }
+  .nx-legend span::before { content: ''; display: inline-block; width: 14px; height: 3px; margin-right: 5px; vertical-align: middle; background: var(--sw); }
+  .nx-legend span.nx-dashed::before { background: repeating-linear-gradient(90deg, var(--sw) 0 5px, transparent 5px 8px); }
   .nx-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm); font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; white-space: nowrap; z-index: 5; }
   .nx-tip div { display: flex; justify-content: space-between; gap: var(--cds-gap-md); }
   .nx-tip i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 4px; background: var(--sw); }
@@ -70,7 +72,8 @@
   .nx-pick { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); }
   .nx-chip { font: inherit; font-size: var(--cds-font-size-caption); padding: 4px 10px; border-radius: 999px; border: 1px solid var(--color-border-line); background-color: var(--color-bg); color: var(--color-fg-muted); cursor: pointer; }
   .nx-chip[aria-pressed="true"] { background-color: var(--color-panel); color: var(--color-fg); border-color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
-  .nx-chip:disabled { opacity: 0.45; cursor: not-allowed; }
+  .nx-pick-actions { display: flex; gap: var(--cds-gap-sm); margin-top: var(--cds-gap-sm); }
+  .nx-link { font: inherit; font-size: var(--cds-font-size-caption); background: none; border: 0; padding: 0; color: var(--color-fg); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
   .nx-pick-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; }
 </style>
 </head>
@@ -105,7 +108,8 @@
       <button type="button" class="nx-chip" data-bank="BID" aria-pressed="false">BIDV</button>
       <button type="button" class="nx-chip" data-bank="CTG" aria-pressed="false">VietinBank</button>
     </div>
-    <p class="nx-pick-note">Xếp theo dư nợ kinh doanh bất động sản Q3/2026, lớn nhất trước. Mặc định chọn đường "Gộp 17 NH" (cộng số của cả 17 ngân hàng rồi mới tính tỷ lệ) và 5 ngân hàng đầu. Chọn tối đa 6 ngân hàng cùng lúc để các đường không trùng màu; khi đã đủ 6, các nút còn lại bị khoá cho tới khi bỏ chọn một ngân hàng.</p>
+    <div class="nx-pick-actions"><button type="button" class="nx-link" data-pick="all">Chọn tất cả</button><button type="button" class="nx-link" data-pick="none">Chỉ giữ đường gộp</button></div>
+    <p class="nx-pick-note">Bấm để bật / tắt từng ngân hàng, chọn bao nhiêu cũng được. Xếp theo dư nợ kinh doanh bất động sản Q3/2026, lớn nhất trước. Mặc định chọn đường "Gộp 17 NH" (cộng số của cả 17 ngân hàng rồi mới tính tỷ lệ) và 5 ngân hàng đầu. Từ ngân hàng thứ 11 trở đi màu được dùng lại với nét đứt; rê chuột lên tên trong chú thích dưới biểu đồ để làm nổi đường của ngân hàng đó.</p>
   </section>
 
   <div id="cards" class="nx-cards dash-skeleton" data-draw="cards"></div>
@@ -194,7 +198,7 @@
     let status = 'loading';
     const run = (name) => document.querySelectorAll('[data-draw="' + name + '"]').forEach((el) => draws[name](el));
     return {
-      colors: ['var(--c1)', 'var(--c2)', 'var(--c3)', 'var(--c4)', 'var(--c5)', 'var(--c6)', 'var(--c7)', 'var(--c8)'],
+      colors: ['var(--c1)', 'var(--c2)', 'var(--c3)', 'var(--c4)', 'var(--c5)', 'var(--c6)', 'var(--c7)', 'var(--c8)', 'var(--c9)', 'var(--c10)'],
       calc(name, def) { calcs.push([name, def]); },
       data(name) { return status === 'ok' && name in store ? { status: 'ok', data: store[name] } : { status }; },
       draw(name, fn) { if (fn) draws[name] = fn; if (draws[name]) run(name); },
@@ -214,7 +218,7 @@
   window.NX = (function () {
     const BANKS = ['ALL', 'VPB', 'SHB', 'TCB', 'MBB', 'HDB', 'TPB', 'NAB', 'VIB', 'MSB', 'BVB', 'ACB', 'LPB', 'PGB', 'KLB', 'VCB', 'BID', 'CTG'];
     const NAMES = { ALL: 'Gộp 17 NH', VPB: 'VPBank', SHB: 'SHB', TCB: 'Techcombank', MBB: 'MB', HDB: 'HDBank', TPB: 'TPBank', NAB: 'Nam A Bank', VIB: 'VIB', MSB: 'MSB', BVB: 'BVBank', ACB: 'ACB', LPB: 'LPBank', PGB: 'PGBank', KLB: 'KienlongBank', VCB: 'Vietcombank', BID: 'BIDV', CTG: 'VietinBank' };
-    const MAX_PICK = 6;
+    // No limit on how many banks are picked: after the palette runs out, colours repeat with a dashed line.
     const loc = d3.formatLocale({ decimal: ',', thousands: '.', grouping: [3], currency: ['', ''] });
     const f2 = loc.format('.2f'), f0 = loc.format('.0f'), f1 = loc.format(',.1f'), sgn = loc.format('+.2f');
     const qLabel = (iso) => 'Q' + (Math.floor((+iso.slice(5, 7) - 1) / 3) + 1) + '/' + iso.slice(0, 4);
@@ -222,12 +226,14 @@
       const picked = Array.from(document.querySelectorAll('.nx-chip[aria-pressed="true"]')).map((b) => b.dataset.bank);
       return BANKS.filter((b) => picked.includes(b));
     };
-    const color = (b) => {
+    const slot = (b) => {
       const i = selected().indexOf(b);
-      return dash.colors[(i < 0 ? BANKS.indexOf(b) : i) % dash.colors.length];
+      return i < 0 ? BANKS.indexOf(b) : i;
     };
+    const color = (b) => dash.colors[slot(b) % dash.colors.length];
+    const isDashed = (b) => slot(b) >= dash.colors.length;
     const fmtMetric = (m, v) => v == null ? '—' : (['coverage', 'roll23', 'roll34'].includes(m) ? f0(v) + '%' : m === 're_bn' ? f1(v) : f2(v) + '%');
-    return { BANKS, NAMES, MAX_PICK, f2, f0, f1, sgn, qLabel, selected, color, fmtMetric };
+    return { BANKS, NAMES, f2, f0, f1, sgn, qLabel, selected, color, isDashed, fmtMetric };
   })();
 
   dash.calc('metrics', {
@@ -316,23 +322,21 @@
   });
 
   (function () {
-    const { BANKS, NAMES, MAX_PICK, f2, sgn, qLabel, selected, color, fmtMetric } = window.NX;
+    const { BANKS, NAMES, f2, sgn, qLabel, selected, color, isDashed, fmtMetric } = window.NX;
 
-    const syncChips = () => {
-      const full = selected().length >= MAX_PICK;
-      for (const b of document.querySelectorAll('.nx-chip')) b.disabled = full && b.getAttribute('aria-pressed') !== 'true';
-    };
-    for (const chip of document.querySelectorAll('.nx-chip')) {
+    const redraw = () => { dash.draw('line'); dash.draw('cards'); };
+    const chips = () => document.querySelectorAll('.nx-chip[data-bank]');
+    for (const chip of chips()) {
       chip.addEventListener('click', () => {
         const on = chip.getAttribute('aria-pressed') === 'true';
-        if (on && selected().length <= 1) return;
+        if (on && selected().length <= 1) return; // keep at least one line on the charts
         chip.setAttribute('aria-pressed', on ? 'false' : 'true');
-        syncChips();
-        dash.draw('line');
-        dash.draw('cards');
+        redraw();
       });
     }
-    syncChips();
+    const pickWhere = (test) => { for (const c of chips()) c.setAttribute('aria-pressed', test(c.dataset.bank) ? 'true' : 'false'); redraw(); };
+    document.querySelector('[data-pick="all"]').addEventListener('click', () => pickWhere(() => true));
+    document.querySelector('[data-pick="none"]').addEventListener('click', () => pickWhere((b) => b === 'ALL'));
 
     const settle = (el, s) => {
       if (s !== 'loading') el.classList.remove('dash-skeleton');
@@ -458,8 +462,10 @@
       }
       const line = d3.line().defined((p) => p.v != null).x((p) => x(p.date)).y((p) => y(p.v));
       for (const s of series) {
-        svg.append('path').datum(s.pts).attr('fill', 'none').attr('stroke-width', s.bank === 'ALL' ? 3.5 : 2).style('stroke', color(s.bank)).attr('d', line);
-        svg.append('g').selectAll('circle').data(s.pts.filter((p) => p.v != null)).join('circle')
+        const g = svg.append('g').attr('class', 'nx-series').attr('data-bank', s.bank);
+        g.append('path').datum(s.pts).attr('fill', 'none').attr('stroke-width', s.bank === 'ALL' ? 3.5 : 2).style('stroke', color(s.bank))
+          .attr('stroke-dasharray', isDashed(s.bank) ? '6 4' : null).attr('d', line);
+        g.selectAll('circle').data(s.pts.filter((p) => p.v != null)).join('circle')
           .attr('cx', (p) => x(p.date)).attr('cy', (p) => y(p.v)).attr('r', 2).style('fill', color(s.bank));
       }
       const hover = svg.append('line').attr('y1', m.top).attr('y2', height - m.bottom).style('stroke', 'var(--cds-chart-reference)').style('opacity', 0);
@@ -472,8 +478,10 @@
         hover.attr('x1', x(t)).attr('x2', x(t)).style('opacity', 1);
         const iso = d3.utcFormat('%Y-%m-%d')(t);
         const head = document.createElement('strong'); head.textContent = qLabel(iso);
-        const lines = series.map((s) => {
-          const p = s.pts.find((q) => q.period === iso);
+        // Highest value first, so a long list reads in the same order as the lines.
+        const at = series.map((s) => ({ s, p: s.pts.find((q) => q.period === iso) }))
+          .sort((a, b) => (b.p?.v ?? -Infinity) - (a.p?.v ?? -Infinity));
+        const lines = at.map(({ s, p }) => {
           const row = document.createElement('div');
           const name = document.createElement('span'); const dot = document.createElement('i'); dot.style.setProperty('--sw', color(s.bank));
           name.append(dot, NAMES[s.bank]);
@@ -489,7 +497,14 @@
         .on('pointerleave', () => { tip.hidden = true; hover.style('opacity', 0); });
 
       const legend = document.createElement('div'); legend.className = 'nx-legend';
-      legend.append(...series.map((s) => { const sp = document.createElement('span'); sp.style.setProperty('--sw', color(s.bank)); sp.textContent = NAMES[s.bank]; return sp; }));
+      const focus = (bank) => svg.selectAll('.nx-series').style('opacity', function () { return !bank || this.dataset.bank === bank ? 1 : 0.12; });
+      legend.append(...series.map((s) => {
+        const sp = document.createElement('span'); sp.style.setProperty('--sw', color(s.bank)); sp.textContent = NAMES[s.bank];
+        if (isDashed(s.bank)) sp.classList.add('nx-dashed');
+        sp.addEventListener('pointerenter', () => focus(s.bank));
+        sp.addEventListener('pointerleave', () => focus(null));
+        return sp;
+      }));
       wrap.append(svg.node(), tip);
       el.replaceChildren(wrap, legend);
     });
