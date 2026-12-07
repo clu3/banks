@@ -1,0 +1,1126 @@
+{
+ "generated": "2026-12-04",
+ "units": "rates in %/year; credit growth % YTD vs prior year-end; re_credit_* in trillion VND (nghìn tỷ đồng); null = not found (see notes)",
+ "quarters": [
+  {
+   "period": "2022-03-31",
+   "refinancing_rate": 4.0,
+   "rediscount_rate": 2.5,
+   "deposit_12m_state": 5.5,
+   "deposit_12m_private": 6.1,
+   "avg_new_lending_rate": null,
+   "mortgage_promo_range": "No Q1-2022 survey found. Indirect: cafef 15/07/2022 says the earlier-2022 first-year fixed rates were Shinhan 6.2%, UOB 6.49%, and early-2021 promos were ~5–6%.",
+   "mortgage_floating_range": "10–12% (VCSC: floating rates on new home loans in H1 2022, cited by cafef 29/06/2023)",
+   "interbank_overnight": 1.9,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 5.04,
+   "credit_target": 14,
+   "re_credit_total_tn": null,
+   "re_credit_business_tn": null,
+   "re_credit_home_tn": null,
+   "sources": {
+    "refinancing_rate": "https://div.gov.vn/dieu-hanh-lai-suat-uu-tien-kiem-soat-lam-phat-on-dinh-kinh-te-vi-mo-thich-ung-kip-thoi-voi-dien-bien-trong-va-ngoai-nuoc",
+    "rediscount_rate": "https://div.gov.vn/dieu-hanh-lai-suat-uu-tien-kiem-soat-lam-phat-on-dinh-kinh-te-vi-mo-thich-ung-kip-thoi-voi-dien-bien-trong-va-ngoai-nuoc",
+    "deposit_12m_state": "https://thitruongtaichinhtiente.vn/print/39977.html",
+    "deposit_12m_private": "https://thitruongtaichinhtiente.vn/print/39977.html ; https://thitruongtaichinhtiente.vn/lai-suat-tiet-kiem-thang-3-2022-cao-nhat-la-7-6-nam-39492.html",
+    "avg_new_lending_rate": "https://sbv.gov.vn/en/w/sbv560214",
+    "mortgage_promo_range": "https://cafef.vn/nhieu-ngan-hang-dieu-chinh-tang-lai-suat-cho-vay-mua-nha-20220714224618572.chn",
+    "mortgage_floating_range": "https://cafef.vn/lai-suat-cho-vay-mua-nha-hien-la-bao-nhieu-188230629102926157.chn",
+    "credit_growth_ytd": "https://www.div.gov.vn/tin-dung-den-cuoi-quy-i-2022-tang-5-04-",
+    "credit_target": "https://div.gov.vn/ngan-hang-nha-nuoc-dieu-chinh-room-tin-dung-cho-mot-so-ngan-hang",
+    "re_credit_total_tn": null,
+    "interbank_overnight": "https://thoibaotaichinhvietnam.vn/ap-luc-lam-phat-kho-dao-nguoc-chinh-sach-lai-suat-it-nhat-trong-3-6-thang-toi-103708.html"
+   },
+   "notes": "Policy: Levels in force since 1/10/2020 (Decisions 1728/1729); raised 4->6% / 2.5->4.5% over Sep-Oct 2022 per source. || Deposit — deposit_12m_state_detail: VCB 5.5%, BIDV 5.5% (article 01/04/2022; channel not stated, VCB counter table is the usual basis). Same values in 01/03/2022 article. | deposit_12m_private_detail: No published private-bank average found. Named banks: MB 5.21% (raised, 01/04/2022), SCB 7.0% (01/04/2022), VPBank 5.6% (01/03/2022). Range 5.21-7.0%. Techcombank 7.1% excluded (only deposits >=999bn). | notes: Article dated 01/04/2022 10:16 reflects end-March. Private value = midpoint of named banks (5.21-7.0, rounded 6.1), NOT a published average. VietinBank/Agribank/ACB/Sacombank surveyed but no 12m number given. || Lending — avg_new_lending_rate_detail: Not found. No SBV system-wide new-loan average found for Q1 2022. SBV only said that over 11M/2022 average lending rates rose ~1.21 pt vs end-2021 (sbv560214, 06/02/2023). | notes: Promo figure is indirect (backward-looking mention in a July 2022 article). Floating figure is a half-year (H1 2022) range, not quarter-end. || Credit — credit_growth_detail: to 31/3/2022, +5.04% vs end-2021 (Dep. Gov. Đào Minh Tú) | notes: Target ~14% set in Directive 01/CT-NHNN (2022). No RE figure at 31/3/2022 found; nearest is 31/5/2022 (see re_credit_datapoints). || Interbank — interbank_detail: 1.9% on 31/3/2022 (Bloomberg data cited), -43bp vs end-Feb 2022"
+  },
+  {
+   "period": "2022-06-30",
+   "refinancing_rate": 4.0,
+   "rediscount_rate": 2.5,
+   "deposit_12m_state": 5.5,
+   "deposit_12m_private": null,
+   "avg_new_lending_rate": null,
+   "mortgage_promo_range": "Mid-July 2022 (cafef 15/07/2022): MSB 4.99% fixed 3m; PVcomBank 5% fixed 6m; TPBank from 5.9%; BIDV from 6.2%; Techcombank from 6.69%; OCB from 6.99%; SCB from 7.9%; Shinhan raised its first-year fixed rate to 8.2% (from 6.2%), 36m fixed 8.9%; UOB 7.69% (from 6.49%); VIB 8.7%. No VCB/VietinBank/Agribank/VPBank/MB figures.",
+   "mortgage_floating_range": "10–12% (VCSC, H1 2022). PVcomBank 12% after its 6m promo (Jul 2022). Formula: floating rates typically = the bank's highest deposit rate + ~4% margin (cafef 15/07/2022).",
+   "interbank_overnight": null,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 9.35,
+   "credit_target": 14,
+   "re_credit_total_tn": 2360,
+   "re_credit_business_tn": null,
+   "re_credit_home_tn": null,
+   "sources": {
+    "refinancing_rate": "https://div.gov.vn/dieu-hanh-lai-suat-uu-tien-kiem-soat-lam-phat-on-dinh-kinh-te-vi-mo-thich-ung-kip-thoi-voi-dien-bien-trong-va-ngoai-nuoc",
+    "rediscount_rate": "https://div.gov.vn/dieu-hanh-lai-suat-uu-tien-kiem-soat-lam-phat-on-dinh-kinh-te-vi-mo-thich-ung-kip-thoi-voi-dien-bien-trong-va-ngoai-nuoc",
+    "deposit_12m_state": "https://baolaocai.vn/hai-ong-lon-trong-nhom-big4-ngan-hang-bat-ngo-dieu-chinh-lai-suat-post358150.html",
+    "deposit_12m_private": "https://viettimes.vn/nhieu-ngan-hang-tiep-tuc-tang-lai-suat-tien-gui-ngay-dau-thang-7-post158277.html ; https://thitruongtaichinhtiente.vn/print/41293.html",
+    "avg_new_lending_rate": null,
+    "mortgage_promo_range": "https://cafef.vn/nhieu-ngan-hang-dieu-chinh-tang-lai-suat-cho-vay-mua-nha-20220714224618572.chn",
+    "mortgage_floating_range": "https://cafef.vn/lai-suat-cho-vay-mua-nha-hien-la-bao-nhieu-188230629102926157.chn | https://cafef.vn/nhieu-ngan-hang-dieu-chinh-tang-lai-suat-cho-vay-mua-nha-20220714224618572.chn",
+    "credit_growth_ytd": "https://vneconomy.vn/tinh-den-het-ngay-30-6-tang-truong-tin-dung-toan-nen-kinh-te-dat-9-35.htm",
+    "credit_target": "https://div.gov.vn/ngan-hang-nha-nuoc-dieu-chinh-room-tin-dung-cho-mot-so-ngan-hang",
+    "re_credit_total_tn": "https://www.div.gov.vn/kiem-soat-tin-dung-chay-vao-linh-vuc-bat-dong-san"
+   },
+   "notes": "Policy: Levels in force since 1/10/2020 (Decisions 1728/1729); raised 4->6% / 2.5->4.5% over Sep-Oct 2022 per source. || Deposit — deposit_12m_state_detail: VCB 5.5%; BIDV 5.6% (raised 5.5->5.6 from 1 June 2022 per baolaocai, 'on 1 July' per thitruongtaichinhtiente 01/07 - sources disagree on date); VietinBank 5.6%; Agribank 5.6% (from July 2022). | deposit_12m_private_detail: No average found. Named: SCB 7.3% (counter and online, 01/07 and 03/07/2022). Smaller high-rate banks 03/07/2022: NamABank 7.2% (online), CBBank 7.15% (counter), BacABank 6.8%, BaoVietBank 6.65%, VietABank 6.6%, VietCapital 6.4%. Range 6.4-7.3% but these are the market's top payers, not representative; Techcombank/ACB/MB/VPBank/Sacombank 12m levels not given (Techcombank cut 0.1-0.15pp, ACB +0.6pp, levels not stated). | notes: baolaocai dated 05/07/2022 (channel not stated). thitruongtaichinhtiente 01/07/2022 says VCB 'stable vs previous month' without a number. Private left null: only top-paying small banks have numbers; their range is biased upward. || Lending — avg_new_lending_rate_detail: Not found for Q2 2022. | notes: Promo data reflects mid-July 2022 (just after quarter-end), when several banks were raising rates. || Credit — credit_growth_detail: to 30/6/2022, +9.35% vs end-2021, >11.4 triệu tỷ | re_credit_asof: 2022-06 ('đến tháng 6/2022') | notes: RE total 'trên 2,36 triệu tỷ', +14.07% vs end-2021, 20.74% of total credit; business share 33% (+8.19%), self-use share 67% (+17.2%). Shares only, no absolute split (33% would be ~779 tn — derived, not published). || Interbank — interbank_detail: Not found for end-June 2022. Search hits for '30/6: 13%' and '30/6: 6.45%' belong to 2026 and 2025. Early June 2022: overnight ~10.66% on 1/6 then 5.4% on 3/6 (year inferred, not verified)."
+  },
+  {
+   "period": "2022-09-30",
+   "refinancing_rate": 5.0,
+   "rediscount_rate": 3.5,
+   "deposit_12m_state": 6.4,
+   "deposit_12m_private": 6.625,
+   "avg_new_lending_rate": null,
+   "mortgage_promo_range": "Only partial: OCB 'Dream Home' from 7.99% (cafef 27/07/2022, July 2022). VNDirect (cafef 22/10/2022) projected private banks' mortgage rates could reach 10–10.5% by end-2022.",
+   "mortgage_floating_range": null,
+   "interbank_overnight": 4.98,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 10.54,
+   "credit_target": 14,
+   "re_credit_total_tn": null,
+   "re_credit_business_tn": null,
+   "re_credit_home_tn": null,
+   "sources": {
+    "refinancing_rate": "https://nhadautu.vn/ngan-hang-nha-nuoc-tang-1-lai-suat-dieu-hanh-d69743.html",
+    "rediscount_rate": "https://nhadautu.vn/ngan-hang-nha-nuoc-tang-1-lai-suat-dieu-hanh-d69743.html",
+    "deposit_12m_state": "https://thitruongtaichinhtiente.vn/print/42515.html",
+    "deposit_12m_private": "https://thitruongtaichinhtiente.vn/print/42515.html",
+    "avg_new_lending_rate": null,
+    "mortgage_promo_range": "https://cafef.vn/lai-suat-cho-vay-mua-nha-nhich-len-co-dang-lo-20220727061727355.chn | https://cafef.vn/lai-suat-cho-vay-mua-nha-tang-tinh-trang-ban-thao-tai-san-de-tra-no-co-xuat-hien-20221022152747542.chn",
+    "mortgage_floating_range": null,
+    "credit_growth_ytd": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/09/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2022/",
+    "credit_growth_ytd_alt": "https://vneconomy.vn/tinh-den-16-9-tin-dung-toan-nen-kinh-te-tang-10-47.htm",
+    "credit_target": "https://div.gov.vn/ngan-hang-nha-nuoc-dieu-chinh-room-tin-dung-cho-mot-so-ngan-hang",
+    "re_credit_total_tn": null,
+    "interbank_overnight": "https://www.abs.vn/wp-content/uploads/2022/11/ban_tin_du_bao_tien_te_thang_9__tuan_4-1.pdf"
+   },
+   "notes": "Policy: +1pt effective 23/9/2022 (Decisions 1606/1607). || Deposit — deposit_12m_state_detail: VCB counter 6.4% (12m and 24m +0.8pp), BIDV 6.4% (channel not stated); article dated 01/10/2022 'first day of October', after SBV moves on 23/9. | deposit_12m_private_detail: No average found. Named (01/10/2022): Techcombank 5.95%, ACB 6.2%, MB 6.8%, SCB 7.3% counter (7.67% online). Range 5.95-7.3%. | notes: Exact effective date of VCB's 6.4% not given (rise reported vs same period of September; likely late Sept). Private = midpoint of named banks (counter rates), NOT a published average. Same article: KBSV forecasts system avg deposit rate 4.56% (all terms, not 12m). || Lending — avg_new_lending_rate_detail: Not found for Q3 2022. | notes: Gap quarter: no bank-by-bank survey found for Sep 2022. The VNDirect figure is a forecast, not an observation. || Credit — credit_growth_detail: NOT quarter-end: 10.54% as of 20/9/2022 (GSO); 10.47% as of 16/9/2022 (SBV via VnEconomy); 11.5% by end-Oct 2022 (SBV) | notes: No SBV figure dated 30/9/2022 found. One search summary claimed ~11.05% end-Sep (unattributed, not used). End-Oct 11.5%: https://vietnamnet.vn/en/credit-growth-high-amid-hikes-in-ldr-2083741.html || Interbank — interbank_detail: 4.98% at week-close 29/9/2022 (ABS weekly bulletin table: 4.25 on 16/9, 4.89 on 22/9, 4.98 on 29/9). Same bulletin: September ON market range ~6.0-6.5%, at times >7.5% (highest since 2012); OMO 7d at 5.9% on 30/9."
+  },
+  {
+   "period": "2022-12-31",
+   "refinancing_rate": 6.0,
+   "rediscount_rate": 4.5,
+   "deposit_12m_state": 7.4,
+   "deposit_12m_private": 8.375,
+   "avg_new_lending_rate": null,
+   "mortgage_promo_range": "Dec 2022 (cafef 26/12/2022): Agribank (one Hanoi branch) 8% first year; Wooribank 10% fixed year 1; Vietcombank, Techcombank, BIDV, Ocean Bank, VPBank about 10–11% first year; Shinhan 10.9%, or 11.5% fixed 2y; OCB 15% fixed year 1.",
+   "mortgage_floating_range": "14–15% (VCSC: floating rates on new home loans at commercial banks, Dec 2022–Feb 2023). Bank examples Dec 2022: Agribank ~11%; Woori 12m state-bank deposit avg + 3.8% ≈ 10.9–11%; OCB 16.4%.",
+   "interbank_overnight": 4.98,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 14.5,
+   "credit_target": 14,
+   "re_credit_total_tn": 2580,
+   "re_credit_business_tn": null,
+   "re_credit_home_tn": null,
+   "sources": {
+    "refinancing_rate": "https://lsvn.vn/ngan-hang-nha-nuoc-tiep-tuc-tang-lai-suat-dieu-hanh-them-1-tu-ngay-25101666668172-a125550.html",
+    "rediscount_rate": "https://lsvn.vn/ngan-hang-nha-nuoc-tiep-tuc-tang-lai-suat-dieu-hanh-them-1-tu-ngay-25101666668172-a125550.html",
+    "deposit_12m_state": "https://nguoiquansat.vn/can-tet-gui-tiet-kiem-tai-ngan-hang-nao-de-huong-lai-suat-cao-nhat-71930.html ; https://viettimes.vn/thuong-tet-to-nen-gui-ngan-hang-nao-post163321.html ; https://thitruongtaichinhtiente.vn/print/42920.html",
+    "deposit_12m_private": "https://baoquocte.vn/lai-suat-ngan-hang-nao-cao-nhat-thang-12023-211812.html ; https://thitruongtaichinhtiente.vn/print/43819.html ; BVSC: https://vietnamfinance.vn/dong-loat-day-lai-suat-len-10-cang-thanh-khoan-tranh-nhau-hut-tien-d89617.html",
+    "avg_new_lending_rate": "https://www.nso.gov.vn/tin-tuc-khac/2023/05/nhnn-phan-tich-ve-mat-bang-lai-suat/ | https://www.sggp.org.vn/lai-suat-cho-vay-moi-binh-quan-khoang-907nam-post691632.html",
+    "mortgage_promo_range": "https://cafef.vn/lai-suat-vay-mua-nha-ngan-hang-dang-thap-nhat-2022122609170707.chn",
+    "mortgage_floating_range": "https://cafef.vn/lai-suat-cho-vay-mua-nha-hien-la-bao-nhieu-188230629102926157.chn | https://cafef.vn/lai-suat-vay-mua-nha-ngan-hang-dang-thap-nhat-2022122609170707.chn",
+    "credit_growth_ytd": "https://thoibaotaichinhvietnam.vn/tin-dung-nam-2022-dat-tang-truong-145-119827.html",
+    "credit_target": "https://div.gov.vn/ngan-hang-nha-nuoc-dieu-chinh-room-tin-dung-cho-mot-so-ngan-hang",
+    "re_credit_total_tn": "https://tapchinganhang.gov.vn/tin-dung-va-chinh-sach-tin-dung-bat-dong-san-trong-boi-canh-moi-10363.html",
+    "interbank_overnight": "https://nguoiquansat.vn/thi-truong-tien-te-thang-12-2022-thanh-khoan-he-thong-ngan-hang-dan-cai-thien-71200.html"
+   },
+   "notes": "Policy: +1pt effective 25/10/2022 (Decision 1809). || Deposit — deposit_12m_state_detail: VCB 7.4%, BIDV 7.4%, VietinBank 7.4%, Agribank 7.4% (nguoiquansat 11/01/2023 and viettimes 13/01/2023; channel not stated). Unchanged since 01/11/2022 (VCB 7.4%, BIDV 7.4% counter). | deposit_12m_private_detail: No end-Dec average found. Named (01/01/2023): SCB 9.95% counter (highest), MB 6.8% counter (lowest, baoquocte), Techcombank 9.0% (all 6-36m), Sacombank 8.9% (thitruongtaichinhtiente); VPBank 8.7-9.2% for 6-36m. Range 6.8-9.95%. Related published average: BVSC market-wide avg 12m = 7.57% in Nov 2022 (+0.85pp vs Oct), not private-only, not end-Dec. | notes: thitruongtaichinhtiente 01/01/2023 gives VCB/BIDV only as range 6.0-7.4% for 6-24m. Private = midpoint of named-bank range (6.8-9.95), NOT a published average; median of the 4 single numbers would be ~8.95. VNDirect (via search snippet, not fetched readable) said private 12m rose 83bp in Nov and 11bp in Dec - unverified, not used. || Lending — avg_new_lending_rate_detail: SBV did not publish a level that I found. Implied by later SBV statements: ~9.95% (May 2023: new VND loans ~9.3%, '-0.65 pt vs end-2022') or ~9.97% (29/05/2023: 9.07%, '-0.9 pt vs end-2022'). These are derived figures, not reported ones, so the value is null. | notes: The two implied end-2022 levels (9.95 vs 9.97) come from two different SBV statements. Also: SBV said on 20/12/2023 that 2023 new-transaction rates fell 'hơn 2,5%' vs end-2022 (sbv595011). || Credit — credit_growth_detail: 2022 'ước tăng 14,5%' (Governor, 3/1/2023) — estimate, not a final 31/12 print | re_credit_asof: end-2022 ('khoảng 2,58 triệu tỉ') | notes: Target 14% at start of year; room loosened in Dec 2022 to an effective ~15.5-16% (per search snippets of thoibaotaichinhvietnam/congthuong, not separately fetched). RE ~2.58 triệu tỷ = 21.2% of total credit, growth 'over 24%' (one SBV-related source says 24.27%). No business/home split found for end-2022. || Interbank — interbank_detail: December-2022 MONTHLY AVERAGE overnight lending rate 4.98%, -63bp vs November (no quarter-end daily value found). End-Dec ON rate was 1.83pt below end-Nov (level not given). | notes: Value is a monthly average, not quarter-end."
+  },
+  {
+   "period": "2023-03-31",
+   "refinancing_rate": 6.0,
+   "rediscount_rate": 3.5,
+   "deposit_12m_state": 7.2,
+   "deposit_12m_private": 8.1,
+   "avg_new_lending_rate": 9.4,
+   "mortgage_promo_range": "Feb 2023 (cafef 22/02/2023): Wooribank 10% year 1; Agribank 10.5–11% fixed year 1; Vietcombank 10.8% first-year promo (18m loan, some projects); Ocean Bank 11.5%; ACB 12.5%; VIB from 12%; OCB 13% (3m); private banks generally 14–16%. Teaser rates (fixed 3 months only) 4.99–11.7% (cafef 09/02/2023: MSB 4.99, PVcomBank 5, TPBank 5.9, VPBank 10, Techcombank 10.59).",
+   "mortgage_floating_range": "Bank estimates Feb 2023: Woori 10.8–11.5%, Agribank 11–12%, Vietcombank 11–14%. VCSC: Dec 2022–Feb 2023 14–15%, peak ~14.5% in Feb 2023 at private banks.",
+   "interbank_overnight": 1.12,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 2.06,
+   "credit_target": "14-15",
+   "re_credit_total_tn": null,
+   "re_credit_business_tn": null,
+   "re_credit_home_tn": null,
+   "sources": {
+    "refinancing_rate": "https://vnba.org.vn/vi/ngan-hang-nha-nuoc-viet-nam-giam-lai-suat-dieu-hanh-tu-ngay-15-3-2023-9790.htm",
+    "rediscount_rate": "https://vnba.org.vn/vi/ngan-hang-nha-nuoc-viet-nam-giam-lai-suat-dieu-hanh-tu-ngay-15-3-2023-9790.htm",
+    "deposit_12m_state": "https://vneconomy.vn/lai-suat-tiet-kiem-ngan-hang-nao-cao-nhat-thang-4-2023.htm",
+    "deposit_12m_private": "https://vneconomy.vn/lai-suat-tiet-kiem-ngan-hang-nao-cao-nhat-thang-4-2023.htm",
+    "deposit_12m_private_alt": "https://nguoiquansat.vn/vndirect-cuoi-nam-2023-lai-suat-tien-gui-12-thang-binh-quan-co-the-giam-ve-7-76128.html",
+    "context": "https://nhadautu.vn/nhin-lai-mot-nam-lai-suat-huy-dong-roi-tu-do-d83687.html",
+    "avg_new_lending_rate": "https://www.div.gov.vn/ngan-hang-thuong-mai-tiep-tuc-giam-lai-suat-dong-hanh-cung-doanh-nghiep | https://www.div.gov.vn/lai-suat-tren-thi-truong-co-xu-huong-giam",
+    "mortgage_promo_range": "https://cafef.vn/lai-suat-cho-vay-mua-nha-tai-ngan-hang-nao-dang-thap-nhat-20230222061605356.chn | https://cafef.vn/lai-vay-mua-nha-tang-cao-nhieu-nguoi-ngam-ngui-tim-nha-thue-20230209182327696.chn",
+    "mortgage_floating_range": "https://cafef.vn/lai-suat-cho-vay-mua-nha-tai-ngan-hang-nao-dang-thap-nhat-20230222061605356.chn | https://cafef.vn/lai-suat-cho-vay-mua-nha-hien-la-bao-nhieu-188230629102926157.chn",
+    "credit_growth_ytd": "https://daibieunhandan.vn/tin-dung-tang-truong-2-06-10305696.html",
+    "credit_growth_ytd_alt": "https://baodautu.vn/tin-dung-kinh-doanh-bat-dong-san-va-dau-tu-chung-khoan-bat-ngo-tang-manh-d188964.html",
+    "credit_target": "https://thanhtra.com.vn/tai-chinh-701717FFD/tang-truong-tin-dung-quy-i-dat-2-06-248A6229.html",
+    "re_credit_total_tn": null,
+    "interbank_overnight": "https://viettimes.vn/lai-suat-lien-ngan-hang-cham-day-post165571.html"
+   },
+   "notes": "Policy: Rediscount cut 4.5->3.5 effective 15/3/2023 (Decision 313); refinancing cut 6.0->5.5 only from 3/4/2023 (after quarter-end). || Deposit — deposit_12m_state_detail: VCB 7.2%, BIDV 7.2%, VietinBank 7.2%, Agribank 7.2% (vneconomy survey dated 6/4/2023; counter vs online not stated, standard end-of-term rates) | deposit_12m_private_detail: No published private average found. Named banks 6/4/2023: MB 7.4, Sacombank 7.6, SHB 7.9, ACB 7.95, Techcombank in an 8.0-8.3 group (with SeABank, SCB, Saigonbank, PVcomBank, VIB), ABBank/BacA/BaoViet/NCB 8.4, Kienlong 8.6, NamA/VietA 8.7, HDBank/GPBank 8.8 (highest). Range 7.4-8.8. VNDirect (nguoiquansat 7/4/2023): commercial banks' 12m rates 7.1-8.4% (all banks incl. state). | notes: Article dated 6/4/2023 (first week after quarter-end); no article from the last week of March fetched. nhadautu year review (7/2/2024) also says Big4 all listed 7.2% in April 2023. en.vietstock 9/5/2023 still has Big4 ~7.2%. Private value 8.1 = midpoint of named banks (7.4-8.8), NOT a published average. || Lending — avg_new_lending_rate_detail: ~9.4%/yr: 'lãi suất cho vay phát sinh mới của các NHTM ở mức khoảng 9,4%/năm', described as current ('đến nay') in a 22/03/2023 article (mid/late March 2023). Earlier: on 06/03/2023, new-loan rate down ~0.4 pt vs end-2022 (Feb 2023 data). | notes: Mortgage data is from February 2023, so it reflects mid-quarter. || Credit — credit_growth_detail: as of 28/3/2023, +2.06% vs end-2022 (announced 31/3). Alt: baodautu reports 2.61% at 31/3/2023 (>12.2 triệu tỷ) | notes: Sources disagree: 2.06% (28/3) vs 2.61% (31/3). No RE outstanding figure at 31/3/2023 found (search budget exhausted). || Interbank — interbank_detail: 1.12% average overnight on 31/3/2023 (SBV data via VietTimes). Conflicting: thitruongtaichinhtiente week 27-31/3 close 1.50%. | notes: Alt source: https://thitruongtaichinhtiente.vn/tai-chinh-tien-te-tuan-27-31-3-chung-khoan-tang-diem-lai-suat-ngan-hang-giam-45018.html"
+  },
+  {
+   "period": "2023-06-30",
+   "refinancing_rate": 4.5,
+   "rediscount_rate": 3.0,
+   "deposit_12m_state": 6.8,
+   "deposit_12m_private": 7.4,
+   "avg_new_lending_rate": 9.07,
+   "mortgage_promo_range": "June 2023 (nguoiquansat 09/06/2023): MSB 4.99%; TPBank 8% fixed 6m; Woori 7.8%; SCB 7.9%; Shinhan 7.99% fixed 6m; OCB 8.49%; Techcombank 10.5%. No VCB/BIDV/VietinBank/Agribank/VPBank/MB data.",
+   "mortgage_floating_range": "13–13.5% (VCSC: floating at private banks, June 2023, down from a ~14.5% Feb peak). Examples: TPBank 12% for the next 6m, then market floating; Shinhan 10.5% for the remaining 54 months.",
+   "interbank_overnight": 0.48,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 4.73,
+   "credit_target": 14,
+   "re_credit_total_tn": null,
+   "re_credit_business_tn": null,
+   "re_credit_home_tn": null,
+   "sources": {
+    "refinancing_rate": "https://div.gov.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-lan-thu-4-trong-nam-2023",
+    "rediscount_rate": "https://div.gov.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-lan-thu-4-trong-nam-2023",
+    "deposit_12m_state": "https://vneconomy.vn/lai-suat-tiet-kiem-ngan-hang-nao-cao-nhat-thang-6-2023.htm",
+    "deposit_12m_private": "https://nhadautu.vn/lai-suat-huy-dong-co-the-ve-65-vao-cuoi-nam-d77047.html",
+    "private_end_july_avg": "https://thitruongtaichinhtiente.vn/vndirect-lai-suat-tien-gui-binh-quan-ky-han-12-thang-se-giam-xuong-muc-6-0-6-2-nam-trong-nua-cuoi-nam-48296.html",
+    "named_29_6": "https://vietnambiz.vn/lai-suat-huy-dong-ky-han-12-thang-giam-xuong-duoi-8nam-202362912148389.htm",
+    "avg_new_lending_rate": "https://www.sggp.org.vn/lai-suat-cho-vay-moi-binh-quan-khoang-907nam-post691632.html | https://www.nso.gov.vn/tin-tuc-khac/2023/05/nhnn-phan-tich-ve-mat-bang-lai-suat/ | https://div.gov.vn/lai-suat-da-giam-can-dong-bo-giai-phap-de-kich-cau-tin-dung",
+    "mortgage_promo_range": "https://nguoiquansat.vn/lai-suat-cho-vay-mua-nha-thang-6-2023-tiep-tuc-ha-nhiet-80221.html",
+    "mortgage_floating_range": "https://cafef.vn/lai-suat-cho-vay-mua-nha-hien-la-bao-nhieu-188230629102926157.chn | https://nguoiquansat.vn/lai-suat-cho-vay-mua-nha-thang-6-2023-tiep-tuc-ha-nhiet-80221.html",
+    "credit_growth_ytd": "https://www.div.gov.vn/ngan-hang-nha-nuoc-dieu-chinh-chi-tieu-tang-truong-tin-dung-khoang-14",
+    "credit_target": "https://www.div.gov.vn/ngan-hang-nha-nuoc-dieu-chinh-chi-tieu-tang-truong-tin-dung-khoang-14",
+    "re_credit_total_tn": null,
+    "interbank_overnight": "https://thitruongtaichinhtiente.vn/tai-chinh-tien-te-tuan-26-30-6-thanh-khoan-doi-dao-lai-suat-lien-ngan-hang-giam-sau-47623.html"
+   },
+   "notes": "Policy: Refi 6.0->5.5 (3/4/2023), 5.5->5.0 (25/5/2023), 5.0->4.5 and rediscount 3.5->3.0 (19/6/2023, Decision 1123). || Deposit — deposit_12m_state_detail: Big4 (Agribank, BIDV, VCB, VietinBank) highest rate for 12m+ = 6.8% (vneconomy 13/6/2023, per-bank not listed). VNDirect: state-bank 12m average 6.8% in May 2023 (nhadautu 4/6/2023). By end-July state banks were 6.3% (VNDirect via thitruongtaichinhtiente 2/8/2023). | deposit_12m_private_detail: No end-June private average found. VNDirect: private banks' 12m range 6.6-8.2% in May 2023 (nhadautu 4/6/2023); private average ~6.7% at end-July 2023 (thitruongtaichinhtiente 2/8/2023). Named 13/6/2023: VPBank 7.5, SCB 7.4, GPBank 8.0 (online 8.5), Indovina 8.0, PublicBank 8.0, ABBank 8.1, CBBank 8.1. Named 29/6/2023 (vietnambiz): SCB online 6.9 (from 28/6), GPBank online 7.75. | notes: State 6.8 is from a 13/6 article (17 days before quarter-end); a late-June cut cannot be ruled out (nhadautu review says 'lowest of Big4 6.8%' in June, implying not all four were equal). Counter vs online not stated. Private 7.4 = midpoint of VNDirect's end-May private range 6.6-8.2, NOT a published end-June average; VNDirect published private average ~6.7% for end-July. || Lending — avg_new_lending_rate_detail: ~9.07%/yr new VND loans ('-0.9 pt vs end-2022'), stated by the SBV deputy governor on 29/05/2023 (late May 2023). Other figures: ~9.3% (gov't report to the NA, published 18/05/2023, '-0.65 pt vs end-2022'). SBV: by end-June 2023, new-transaction rates were down ~1.0 pt vs end-2022 (deputy governor 04/07/2023: 1–1.2 pt). A ~8.9% end-June figure appeared only in a search snippet (Sacombank bulletin 10/07/2023); not verified. | notes: The 9.07% figure is late-May, not quarter-end. The same nguoiquansat article cites 35 banks' average loan rate (stock) at end-March 2023 ~10.23%. || Credit — credit_growth_detail: to 30/6/2023, +4.73% vs end-2022, >12.49 triệu tỷ | notes: 2023 target was 14-15% at start of year, cut to ~14% on 11/7/2023. No RE figure at 30/6/2023 found. || Interbank — interbank_detail: 0.48% on 30/6/2023 (week 26-30/6 close, -0.60pt w/w); 0.39% on 29/6 per VietTimes (lowest since 3/2021)."
+  },
+  {
+   "period": "2023-09-30",
+   "refinancing_rate": 4.5,
+   "rediscount_rate": 3.0,
+   "deposit_12m_state": 5.5,
+   "deposit_12m_private": 5.48,
+   "avg_new_lending_rate": null,
+   "mortgage_promo_range": "Aug 2023 (cafef 24/08/2023): BIDV 7.3%; VietinBank 7.7%; ACB 8% year 1; Woori 8% year 1; Agribank 8.5% year 1; Vietcombank 8.5% year 1, 8.8% fixed 18m, 9.7% fixed 3y; Techcombank ~9% year 1, 8.5% fixed 6m; Ocean Bank 8.9% (6m)/9.2% (12m); VPBank 11.7% (12m).",
+   "mortgage_floating_range": "Partial: Woori ~8.8–9% after year 1; ACB base rate + 3% from year 2; VPBank margin 3%. VCSC forecast private-bank floating ~12% by end-2023.",
+   "interbank_overnight": 0.24,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 6.92,
+   "credit_target": 14,
+   "re_credit_total_tn": 2740,
+   "re_credit_business_tn": null,
+   "re_credit_home_tn": null,
+   "sources": {
+    "refinancing_rate": "https://div.gov.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-lan-thu-4-trong-nam-2023",
+    "rediscount_rate": "https://div.gov.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-lan-thu-4-trong-nam-2023",
+    "deposit_12m_state": "https://tapchicongthuong.vn/hai-ngan-hang-lon-ha-lai-suat-tiet-kiem-xuong-muc-thap-nhat-lich-su-110751.htm",
+    "deposit_12m_state_alt": "https://vneconomy.vn/lai-suat-tiet-kiem-ngan-hang-nao-cao-nhat-thang-9-2023.htm",
+    "deposit_12m_private": "https://vneconomy.vn/lai-suat-tiet-kiem-ngan-hang-nao-cao-nhat-thang-10-2023.htm",
+    "vcb_change_dates": "https://nguoiquansat.vn/lai-suat-tiet-kiem-vietcombank-moi-nhat-102188.html",
+    "avg_new_lending_rate": "https://vneconomy.vn/khoang-12-9-trieu-ty-dong-da-chay-vao-kenh-tiet-kiem-ngan-hang.htm",
+    "mortgage_promo_range": "https://cafef.vn/lai-suat-cho-vay-mua-bat-dong-san-cua-ngan-hang-nao-dang-thap-nhat-188230824154856857.chn",
+    "mortgage_floating_range": "https://cafef.vn/lai-suat-cho-vay-mua-bat-dong-san-cua-ngan-hang-nao-dang-thap-nhat-188230824154856857.chn | https://cafef.vn/lai-suat-cho-vay-mua-nha-hien-la-bao-nhieu-188230629102926157.chn",
+    "credit_growth_ytd": "https://nhandan.vn/cai-thien-tang-truong-tin-dung-nhung-thang-cuoi-nam-post776637.html",
+    "credit_target": "https://www.div.gov.vn/ngan-hang-nha-nuoc-dieu-chinh-chi-tieu-tang-truong-tin-dung-khoang-14",
+    "re_credit_total_tn": "https://thitruongtaichinhtiente.vn/tin-dung-bat-dong-san-chiem-21-46-tong-du-no-doi-voi-nen-kinh-te-52314.html",
+    "interbank_overnight": "https://thitruongtaichinhtiente.vn/tai-chinh-tien-te-tuan-25-29-9-lai-suat-ty-gia-lien-ngan-hang-tang-nhe-50436.html"
+   },
+   "notes": "Policy: No SBV decision changing refinancing/rediscount after Decision 1123 (eff. 19/6/2023) was found; SBV statements say operating rates were kept unchanged.  || Deposit — deposit_12m_state_detail: VCB 5.5% (counter and online, cut from 5.8% effective 14/9/2023; next cut to 5.3% on 3/10/2023); Agribank 5.5% from 14/9; BIDV and VietinBank still 5.8% on 15/9/2023 (cut date to 5.5% before 11/10 not verified). Earlier bracket: 12/9 Big4 all 5.8%; 11/10 VCB 5.3%, others 5.5%. | deposit_12m_private_detail: No published private average found. Named 11/10/2023 (counter): GPBank 6.55 (highest), BaoViet 6.3 (online 6.5), NCB 6.3, CBBank 6.2, PVcomBank online 6.5, ABBank 4.4 (lowest). Named 12/9/2023 (counter): Publicbank 7.0, BaoViet 6.9, CBBank 6.8, Techcombank 5.75, SeABank 5.5, ACB 5.3, ABBank 5.0; NamA online 7.1. | notes: No article from the last week of September found (search budget ran out). State left null: VCB was 5.8 on 12/9 and 5.3 on 11/10; others 5.8 -> 5.5. Private 5.48 = midpoint of named-bank range 4.4-6.55 on 11/10/2023, NOT a published average (12/9 range 5.0-7.0 would give 6.0). | Q3 state value patched by coordinator: VCB 5.5% in force 14/9–2/10/2023 (tapchicongthuong 15/09/2023). VCB 5.3% from 3/10 per search snippet only (theinvestor/thitruongtaichinhtiente 50471), not fetched. || Lending — avg_new_lending_rate_detail: No single new-loan average was found. SBV, as of 30/9/2023: average new-loan rates short-term 5.5–5.7%/yr, medium-term 5.8–10%/yr (gov't press conference). Deputy governor: new-loan rates down 1–1.3 pt (to 30/9/2023). | notes: Avg is null because only short-/medium-term ranges were reported. Mortgage data is from August 2023. || Credit — credit_growth_detail: as of 29/9/2023, +6.92% vs end-2022, ~12.749 triệu tỷ | re_credit_asof: 2023-09-30 | notes: RE 2.74 triệu tỷ, +6.04% vs 31/12/2022, 21.46% of total; business share 36%, consumer/self-use 64% (shares only; 36% ≈ 986 tn derived). A 7.39% end-Sep figure was NOT found. || Interbank — interbank_detail: 0.24% close 29/9/2023 (+0.03pt), week 25-29/9."
+  },
+  {
+   "period": "2023-12-31",
+   "refinancing_rate": 4.5,
+   "rediscount_rate": 3.0,
+   "deposit_12m_state": 4.8,
+   "deposit_12m_private": 4.95,
+   "avg_new_lending_rate": 6.7,
+   "mortgage_promo_range": "Early Jan 2024 (cafef 13/01/2024): ACB 7.5% for 2 years; Ocean Bank 7.8% year 1; Techcombank 6.8% (12m), 7.2% (18m), 7.5% (24m). No VCB/BIDV/VietinBank/VPBank/MB data.",
+   "mortgage_floating_range": "9–12.5% (range across banks, cafef 13/01/2024). Examples: ACB ~11.2% (base 8.7 + 3.5); Ocean Bank ~9.6% (base 6.3 + 3.3); TPBank 11–12.5% (base + 3); Techcombank est. 10–11% (base + 3.5); Woori 8.7–8.9% (Big4 avg deposit + 3.5); Agribank 9% from year 2.",
+   "interbank_overnight": 0.79,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 13.71,
+   "credit_target": 14,
+   "re_credit_total_tn": 2880,
+   "re_credit_business_tn": 1090,
+   "re_credit_home_tn": 1790,
+   "sources": {
+    "refinancing_rate": "https://div.gov.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-lan-thu-4-trong-nam-2023",
+    "rediscount_rate": "https://div.gov.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-lan-thu-4-trong-nam-2023",
+    "deposit_12m_state": "https://nguoiquansat.vn/lai-suat-tiet-kiem-vietcombank-thang-12-2023-moi-nhat-105036.html",
+    "deposit_12m_state_big4_5_3": "https://vneconomy.vn/lai-suat-tiet-kiem-ngan-hang-nao-cao-nhat-thang-12-2023.htm",
+    "deposit_12m_state_big4_5_0": "https://www.sacombank.com.vn/content/dam/sacombank/files/tin-tuc/BTKT-26.12.2023.pdf",
+    "deposit_12m_state_vcb_28_12": "https://thitruongtaichinhtiente.vn/print/55245.html",
+    "deposit_12m_private": "https://vneconomy.vn/lai-suat-tiet-kiem-ngan-hang-nao-cao-nhat-thang-12-2023.htm",
+    "all_bank_avg_vndirect": "https://www.sacombank.com.vn/content/dam/sacombank/files/tin-tuc/BTKT-26.12.2023.pdf",
+    "bidv_cut_11_12": "https://nguoiquansat.vn/ngan-hang-dong-loat-giam-lai-suat-xuong-muc-thap-nhat-lich-su-104787.html",
+    "avg_new_lending_rate": "https://sbv.gov.vn/en/w/sbv595011",
+    "mortgage_promo_range": "https://cafef.vn/nguoi-mua-nha-so-lai-suat-cho-vay-tha-noi-188240112182426638.chn",
+    "mortgage_floating_range": "https://cafef.vn/nguoi-mua-nha-so-lai-suat-cho-vay-tha-noi-188240112182426638.chn",
+    "credit_growth_ytd": "https://vnbusiness.vn/thong-doc-tin-dung-nam-2023-tang-1371-ty-gia-on-dinh.html",
+    "credit_target": "https://www.div.gov.vn/ngan-hang-nha-nuoc-dieu-chinh-chi-tieu-tang-truong-tin-dung-khoang-14",
+    "re_credit_total_tn": "https://baodautu.vn/tin-dung-bat-dong-san-tang-trong-quy-dau-nam-2024-d215233.html",
+    "interbank_overnight": "https://vtcnews.vn/lai-suat-lien-ngan-hang-bat-ngo-day-song-nhung-ngay-cuoi-nam-ar844672.html"
+   },
+   "notes": "Policy: No SBV decision changing refinancing/rediscount after Decision 1123 (eff. 19/6/2023) was found; SBV statements say operating rates were kept unchanged.  || Deposit — deposit_12m_state_detail: VCB 4.8% counter (nguoiquansat 1/12 and 13/12/2023; vneconomy 12/12/2023; thitruongtaichinhtiente 28/12/2023; Sacombank bulletin 26/12/2023). BIDV/VietinBank/Agribank: 5.3% per vneconomy 12/12/2023 and nguoiquansat 12/12/2023 (BIDV 12-36m 5.3% after cut effective 11/12) vs 5.0% per Sacombank market bulletin 26/12/2023 ('BIDV, VietinBank và Agribank cùng là 5%/năm'). | deposit_12m_private_detail: No published private average found. VNDirect (quoted in Sacombank bulletin 26/12/2023): average 12m rate of commercial banks (ALL NHTM, not private-only) = 5.0% at 14/12/2023, -0.3pt vs end-Oct, -2.8pt vs end-2022. Named counter 12/12/2023: OceanBank 5.7 (highest), NCB 5.55, BaoViet/BVBank/HDBank/VRB/KienLong 5.5; HDBank online 6.5; 'common level ~5%'. Sacombank bulletin: general NHTM level ~5.5%. ABBank 4.2 lowest (November, nhadautu review). | notes: Disagreement on BIDV/VietinBank/Agribank: 5.3 (12/12 articles) vs 5.0 (26/12 bulletin); the later source and thitruongtaichinhtiente 28/12 ('state banks cut ~0.3pt for longer terms in December') favour 5.0 at year-end, but not confirmed by a bank page. VNDirect 21/3/2024 (vneconomy) implies end-2023 all-bank average ~4.93 (4.7 + 0.23) - derived, not stated. Private 4.95 = midpoint of named-bank range 4.2-5.7, NOT a published average; prefer VNDirect all-bank 5.0 as context. || Lending — avg_new_lending_rate_detail: 6.7%/yr average lending rate on new transactions at commercial banks, as of 20/12/2023 (SBV, footnote: 'Đến ngày 20/12/2023 ... 3,9%/năm và 6,7%/năm'). SBV also said new-transaction rates fell 'hơn 2,5%' vs end-2022. CONFLICT: later SBV statements imply a higher end-2023 base: 6.23% '-0.86 vs end-2023' (Sep 2024) ⇒ ~7.09; 6.47% '-0.62' (30/6/2024) ⇒ ~7.09; 6.65% '-0.59' (2024 review) ⇒ ~7.24. | notes: The 6.7% value (20/12/2023) disagrees with the end-2023 base implied by 2024 SBV statements (~7.1–7.2). Both are reported. || Credit — credit_growth_detail: to 31/12/2023, +13.71% (initially announced ~13.5% on 3/1/2024) | re_credit_asof: end-2023 ('khoảng') | notes: Conflict: another SBV (Vụ Tín dụng) figure quoted ~2.75 triệu tỷ, +6.75% for end-2023 (seen in search snippets of tapchicongthuong.vn/du-no-tin-dung-kinh-doanh-bat-dong-san-nam-2023-uoc-khoang-2-75-trieu-ty-dong-116489.htm; not fetched). Business RE growth 2023 = 35.38% (baodautu d228439). || Interbank — interbank_detail: 0.79% on 27/12/2023 (eased on 28/12; 29/12 value not found; a Sacombank bulletin says ON rate quadrupled over 2 sessions to a 2-month high around 29/12). 0.74% on 25/12. | notes: Not exact quarter-end."
+  },
+  {
+   "period": "2024-03-31",
+   "refinancing_rate": 4.5,
+   "rediscount_rate": 3.0,
+   "deposit_12m_state": 4.7,
+   "deposit_12m_private": 4.58,
+   "avg_new_lending_rate": 6.5,
+   "mortgage_promo_range": "Mar 2024 (cafef 19/03/2024): Vietcombank 6.0% (short-term)/6.3% (medium/long) for the first 6m; BIDV 6.5% (6m)/7% (12m), 7.5–8.5% for longer terms; VietinBank 5.7%/6.45%; Agribank 6.5% for 24m (medium/long); VPBank 5.9% (6m); TPBank 7.5% (12m), 8.6% fixed 24m; ACB 7–8%; foreign banks: Woori 5.3% (6m), Shinhan 5.2–6%.",
+   "mortgage_floating_range": "Formulas: Agribank highest 12m deposit + 3% from year 3; VPBank reference rate + 3%; TPBank base + 3.3–3.6%; BVBank base + 2%; Woori Big4 12m avg + 3.5%. No levels in %.",
+   "interbank_overnight": 2.51,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 1.34,
+   "credit_target": 15,
+   "re_credit_total_tn": null,
+   "re_credit_business_tn": null,
+   "re_credit_home_tn": null,
+   "sources": {
+    "refinancing_rate": "https://div.gov.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-lan-thu-4-trong-nam-2023",
+    "rediscount_rate": "https://div.gov.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-lan-thu-4-trong-nam-2023",
+    "deposit_12m_state": "https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2024-04-17/BCCL_Thang-4_20240409.pdf",
+    "deposit_12m_private": "https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2024-04-17/BCCL_Thang-4_20240409.pdf",
+    "avg_new_lending_rate": "https://thoibaotaichinhvietnam.vn/lai-suat-cho-vay-da-giam-khoang-06-so-voi-cuoi-nam-2023-147806.html",
+    "mortgage_promo_range": "https://cafef.vn/ra-bang-tin-dung-lai-suat-cho-vay-mua-nha-giam-manh-chi-tu-5-nam-188240319194911891.chn",
+    "mortgage_floating_range": "https://cafef.vn/ra-bang-tin-dung-lai-suat-cho-vay-mua-nha-giam-manh-chi-tu-5-nam-188240319194911891.chn",
+    "credit_growth_ytd": "https://nhandan.vn/den-ngay-293-tin-dung-nen-kinh-te-tang-134-so-voi-cuoi-nam-2023-post805434.html",
+    "credit_target": "https://www.sggp.org.vn/tang-truong-tin-dung-nam-2024-dat-1508-vuot-chi-tieu-de-ra-post776701.html",
+    "re_credit_total_tn": null,
+    "interbank_overnight": "https://stockbiz.vn/tin-tuc/vi-sao-nhnn-tam-dung-phat-hanh-tin-phieu-chuyen-sang-bom-thanh-khoan-tren-kenh-omo/24428291"
+   },
+   "notes": "Policy: No SBV decision changing refinancing/rediscount after Decision 1123 (eff. 19/6/2023) was found; SBV statements say operating rates were kept unchanged.  || Deposit — deposit_12m_state_detail: VCB 4.7% (counter), BIDV 4.7%, VietinBank 4.7%; VNDirect state-bank group average (VCB, BID, CTG) 4.7% as of 28/03/2024, counter rates. Agribank: not found. | deposit_12m_private_detail: VNDirect published group averages as of 28/03/2024 (counter): large private banks (TCB, VPB, MBB, STB, ACB, SHB) 4.48%; small and mid-sized private banks (LPB, SSB, NAB, EIB, HDB, TPB, VIB, MSB, OCB) 4.64%. 4.58 = bank-count-weighted mean of the two published group averages (6x4.48 + 9x4.64)/15, computed by me. Range across banks in the chart: 4.0% (MSB) to 5.2% (NAB). | notes: deposit_12m_state = the VCB 12m rate (series A definition); the state group average is in the detail. VNDirect 'La bàn đầu tư tháng 04/2024', p.20, chart titled 'lãi suất huy động tiền gửi 12 tháng tại quầy' (counter). The text gives the group averages; the per-bank values (VCB/BID/CTG 4.7) come from the bar chart on the same page. This agrees with the text, since the group average of those 3 banks is 4.7. Also confirmed by the weekly report https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2024-04-01/La-Ban-Thi-Truong-Tuan-01.04.2024-final.pdf (state 4.7, large private 4.48, smaller private 4.64). The lead that VCB was at 4.6% in March 2024 is NOT supported: VNDirect shows VCB at 4.7 on 28/03. The 4.6 cut came between April and early July. The all-bank average was 4.63% on 28/03/2024 (same report). The 25/03 weekly report has its group labels swapped (it says state and small private 4.73/4.45, large private 4.64), so it was not used. || Lending — avg_new_lending_rate_detail: 6.5%/yr average rate on new lending transactions, 'thời điểm hiện tại' in an article dated 29/03/2024 (late March 2024). New deposits 3.1%. || Credit — credit_growth_detail: as of 29/3/2024, +1.34% vs end-2023 | notes: Nearest RE: business ~1,114 tn at 29/2/2024 (+1.86% vs end-2023). A ~3.019 triệu tỷ total at end-May 2024 appeared in a search snippet without a verifiable URL — not used. || Interbank — interbank_detail: 2.51% on 29/3/2024 (from 0.31% prior session); SBV T-bills 28d at 2.49% same day. MSB offer-rate series showed 4.6% (different measure). | notes: Value seen in search excerpt of this page, not opened directly."
+  },
+  {
+   "period": "2024-06-30",
+   "refinancing_rate": 4.5,
+   "rediscount_rate": 3.0,
+   "deposit_12m_state": 4.6,
+   "deposit_12m_private": 4.87,
+   "avg_new_lending_rate": 6.47,
+   "mortgage_promo_range": "May 2024 (cafef 02/05/2024): BIDV 5% for 6m (HN/HCMC, min 36m loan), 6% for 24m or 7% for 36m elsewhere; Agribank 6.0% (>12m) and 6.5% (>24m) loans; Vietcombank 6%/6.3% for the first 6m; VPBank 5.9% (6m); VietinBank 5.2–5.8% (general loans, not mortgage-specific).",
+   "mortgage_floating_range": "~8–10%: Agribank est. 8–9% from year 3; Vietcombank ~9% (reset every 3m); VPBank reference + 3% ≈ 9.5–10%; BIDV base + 3.7% (cafef 02/05/2024).",
+   "interbank_overnight": 2.4,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 6.0,
+   "credit_target": 15,
+   "re_credit_total_tn": null,
+   "re_credit_business_tn": null,
+   "re_credit_home_tn": null,
+   "sources": {
+    "refinancing_rate": "https://div.gov.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-lan-thu-4-trong-nam-2023",
+    "rediscount_rate": "https://div.gov.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-lan-thu-4-trong-nam-2023",
+    "deposit_12m_state": "https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2024-07-08/La-Ban-Thi-Truong-08.07.2024-final.pdf",
+    "deposit_12m_private": "https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2024-07-08/La-Ban-Thi-Truong-08.07.2024-final.pdf",
+    "avg_new_lending_rate": "https://vneconomy.vn/ngan-hang-nha-nuoc-neu-5-thach-thuc-trong-dieu-hanh-chinh-sach-tien-te-nua-cuoi-2024.htm",
+    "mortgage_promo_range": "https://cafef.vn/ngan-hang-nao-dang-cho-vay-mua-nha-lai-suat-thap-nhat-188240502150235162.chn",
+    "mortgage_floating_range": "https://cafef.vn/ngan-hang-nao-dang-cho-vay-mua-nha-lai-suat-thap-nhat-188240502150235162.chn",
+    "credit_growth_ytd": "https://thoibaotaichinhvietnam.vn/tin-dung-tang-truong-6-trong-6-thang-155483.html",
+    "credit_target": "https://www.sggp.org.vn/tang-truong-tin-dung-nam-2024-dat-1508-vuot-chi-tieu-de-ra-post776701.html",
+    "re_credit_total_tn": null,
+    "interbank_overnight": "https://mbs.com.vn/media/lg3dtlel/bctt-tiền-tệ_20240628_tv.pdf"
+   },
+   "notes": "Policy: No SBV decision changing refinancing/rediscount after Decision 1123 (eff. 19/6/2023) was found; SBV statements say operating rates were kept unchanged.  || Deposit — deposit_12m_state_detail: VCB 4.6%, BIDV 4.7%, VietinBank 4.7% (VNDirect bank chart, week ending 05/07/2024); state group average 4.67%, unchanged over 28/06-05/07. Agribank: not found. | deposit_12m_private_detail: VNDirect weekly, week 28/06-05/07/2024: large private group average 4.78% (unchanged that week, so also 4.78 on 28/06); small and mid-sized private group 4.99% on 05/07 after +0.06pt, so 4.93% on 28/06 (I derived that by subtracting). 4.87 = (6x4.78 + 9x4.93)/15, computed by me; it is not a published figure. Highest HDB 5.4%, lowest MSB 4.0%. | notes: deposit_12m_state = the VCB 12m rate (series A definition); the state group average is in the detail. The weekly report (p.12) does not label its chart 'tại quầy'. VNDirect's monthly reports, which use the same groups, are labelled counter, so these are probably counter rates, but that is not stated. Check: 4.67 = mean(4.6, 4.7, 4.7). In the 21/06 week the state group was 4.67, large private 4.75 and small 4.92 (https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2024-06-24/La-Ban-Thi-Truong-24.06.2024-final.pdf). The all-bank average was 4.91% on 26/07, +0.04pt from end-June, so about 4.87% at end-June (derived) (https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2024-08-08/BCCL_Thang8_20240808.pdf). On 26/07 the groups were: state 4.67, large private 4.82, small 5.01 (same report). The lead that BIDV/VietinBank/Agribank raised their 12m rate to 4.7-4.8 in mid-2024 is not confirmed: BID and CTG were already 4.7 in March. || Lending — avg_new_lending_rate_detail: 6.47%/yr new loans as of 30/6/2024, '-0.62 pt vs end-2023' (VnEconomy 24/07/2024 quoting the SBV). New+outstanding average at end-June 2024: 8.3%/yr (search snippet, SBV meeting 05/08/2024, not fetched). || Credit — credit_growth_detail: as of 28/6/2024, +6% vs end-2023, ~14.4 triệu tỷ | notes: No RE figure at 30/6/2024 found. || Interbank — interbank_detail: 2.4% on 26/6/2024 (MBS daily report dated 28/6/2024; rates had spiked to 4.3% then fell). 28/6 value not found. | notes: Not exact quarter-end; seen in search excerpt."
+  },
+  {
+   "period": "2024-09-30",
+   "refinancing_rate": 4.5,
+   "rediscount_rate": 3.0,
+   "deposit_12m_state": 4.6,
+   "deposit_12m_private": 4.93,
+   "avg_new_lending_rate": 6.23,
+   "mortgage_promo_range": "Aug 2024 (cafef 08/08/2024): Agribank 6% fixed 24m; BIDV 5.2% (6m)/5.5% (12m), 6% for 24m; VietinBank 5.8% (12m), 6.2% (18m), 6.7% (24m); Vietcombank from 5.5% (6m), 6.2% (18m), 6.5% (24m); Techcombank 5% (3m), 6.3% (6m), 6.7% (12m), 7% (18m); VPBank 4.6% (3m), 5.9% (6m), 6.8% (12m), 9.9% (24m). Oct 2024 (cafef 13/10/2024): similar (VCB 5.5–8.5%, BIDV 5–7%, VietinBank 6.0–8.2%, Agribank 6–7%; joint-stock 4.6–7.3%; foreign 5.3–7.75%).",
+   "mortgage_floating_range": "~9% at Vietcombank (12m deposit + 3.5%) and VietinBank (base + 3.5%) in Oct 2024. Formulas: Agribank 12m deposit ceiling + 3%; VPBank margin 3.5%.",
+   "interbank_overnight": 4.44,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 9.0,
+   "credit_target": 15,
+   "re_credit_total_tn": 3150,
+   "re_credit_business_tn": null,
+   "re_credit_home_tn": null,
+   "sources": {
+    "refinancing_rate": "https://div.gov.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-lan-thu-4-trong-nam-2023",
+    "rediscount_rate": "https://div.gov.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-lan-thu-4-trong-nam-2023",
+    "deposit_12m_state": "https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2024-09-30/La-Ban-Thi-Truong-30.09.2024-final.pdf",
+    "deposit_12m_private": "https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2024-09-30/La-Ban-Thi-Truong-30.09.2024-final.pdf",
+    "avg_new_lending_rate": "https://thoibaotaichinhvietnam.vn/lai-suat-cho-vay-da-giam-khoang-086-so-voi-cuoi-nam-2023-158988.html",
+    "mortgage_promo_range": "https://cafef.vn/lai-suat-cho-vay-mua-nha-moi-nhat-thang-8-thap-nhat-hon-3-nam-188240808155220795.chn | https://cafef.vn/lai-suat-cho-vay-mua-nha-thap-nhat-tu-truoc-den-nay-188241013155103933.chn",
+    "mortgage_floating_range": "https://cafef.vn/lai-suat-cho-vay-mua-nha-thap-nhat-tu-truoc-den-nay-188241013155103933.chn | https://cafef.vn/lai-suat-cho-vay-mua-nha-moi-nhat-thang-8-thap-nhat-hon-3-nam-188240808155220795.chn",
+    "credit_growth_ytd": "https://daibieunhandan.vn/tin-dung-tang-9-so-voi-cuoi-nam-2023-10349373.html",
+    "credit_target": "https://www.sggp.org.vn/tang-truong-tin-dung-nam-2024-dat-1508-vuot-chi-tieu-de-ra-post776701.html",
+    "re_credit_total_tn": "https://vtcnews.vn/du-no-tin-dung-bat-dong-san-chiem-tren-20-tong-du-no-chung-cua-nen-kinh-te-ar904428.html",
+    "interbank_overnight": "https://baolamdong.vn/print/230723.html"
+   },
+   "notes": "Policy: No SBV decision changing refinancing/rediscount after Decision 1123 (eff. 19/6/2023) was found; SBV statements say operating rates were kept unchanged.  || Deposit — deposit_12m_state_detail: VCB 4.6%, BIDV 4.7%, VietinBank 4.7% (VNDirect bank chart, week 23-27/09/2024); state group average 4.67%. Agribank: not found. | deposit_12m_private_detail: VNDirect weekly, week 23-27/09/2024, group averages unchanged: large private 4.92%, small and mid-sized private 4.94%. 4.93 = (6x4.92 + 9x4.94)/15, computed by me. Range in the chart: MSB 4.0% to HDB/VPB 5.4%. | notes: deposit_12m_state = the VCB 12m rate (series A definition); the state group average is in the detail. Weekly p.12; counter/online not stated. VNDirect's monthly 'La bàn đầu tư tháng 10/2024' says the counter ('tại quầy') group averages were unchanged over 23-27/09, the range was 4.4-5.4%, and the all-bank average was 4.98% (https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2024-10-04/La-ban-Dau-tu_Thang-10_20241004.pdf). Next week (27/09-04/10): state 4.67, large private 4.92, small 4.98 (https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2024-10-07/La-Ban-Thi-Truong-07.10.2024-final.pdf). || Lending — avg_new_lending_rate_detail: 6.23%/yr average rate on new loans, 'đến thời điểm hiện tại', '-0.86 pt vs end-2023' (SBV, article 09/09/2024: early Sep 2024). || Credit — credit_growth_detail: to 30/9/2024, ~+9% vs end-2023 (8.53% at 27/9) | re_credit_asof: as-of not stated; Governor statement reported 28/10/2024 (likely end-Sep 2024) | notes: End-Sep 2024: RE total +9.15% YTD, business +16%, consumer +4.62%, business share ~40% (https://vnba.org.vn/vi/tin-dung-bat-dong-san-hoi-phuc-cung-thi-truong-15893.htm?print=print ; https://baodautu.vn/von-cho-bat-dong-san-ca-tin-dung-lan-trai-phieu-con-tiem-an-nhieu-rui-ro-d228439.html). Cross-check: 2.88×1.0915 ≈ 3.14 triệu tỷ, consistent with 3.15. || Interbank — interbank_detail: 4.44% on 30/9/2024 (+0.22pt), SBV report via Báo Lâm Đồng 2/10/2024."
+  },
+  {
+   "period": "2024-12-31",
+   "refinancing_rate": 4.5,
+   "rediscount_rate": 3.0,
+   "deposit_12m_state": 4.6,
+   "deposit_12m_private": 5.08,
+   "avg_new_lending_rate": 6.65,
+   "mortgage_promo_range": "Jan 2025 (cafef 11/01/2025): Vietcombank 5.5% (6m), 5.7% (12m), 6.5% fixed 2y, 8.5% fixed 3y; BIDV 5–5.5% (HN/HCMC, 6–12m), 6–7% (24–36m) elsewhere; VietinBank 6% (12m)–8.2% (36m); Agribank 6% (12m)/6.5% (24m); Techcombank 5% (3m)–7.5% (24m); VPBank 6.9%. Late 2024/early 2025 fixed 1–2y promo ~5.7–7% (Vietcap, cited 23/06/2026).",
+   "mortgage_floating_range": "VPBank ~11% (margin 3.5%), Jan 2025. VCB/VietinBank ~9% (Oct 2024). No market-wide range found for Dec 2024.",
+   "interbank_overnight": 3.82,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 15.08,
+   "credit_target": 15,
+   "re_credit_total_tn": 3350,
+   "re_credit_business_tn": null,
+   "re_credit_home_tn": null,
+   "sources": {
+    "refinancing_rate": "https://div.gov.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-lan-thu-4-trong-nam-2023",
+    "rediscount_rate": "https://div.gov.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-lan-thu-4-trong-nam-2023",
+    "deposit_12m_state": "https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2024-12-06/Labandautu_Thang-12_20241206.pdf",
+    "deposit_12m_private": "https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2024-12-06/Labandautu_Thang-12_20241206.pdf",
+    "avg_new_lending_rate": "https://tapchinganhang.gov.vn/tang-truong-tin-dung-cho-nen-kinh-te-nhin-lai-nam-2024-va-dinh-huong-nam-2025-15279.html",
+    "mortgage_promo_range": "https://cafef.vn/ngan-hang-nao-lai-suat-cho-vay-mua-nha-thap-nhat-thang-1-2025-188250111184435282.chn | https://vcci.com.vn/en/news/nhieu-ngan-hang-dong-loat-dieu-chinh-lai-suat-cho-vay",
+    "mortgage_floating_range": "https://cafef.vn/ngan-hang-nao-lai-suat-cho-vay-mua-nha-thap-nhat-thang-1-2025-188250111184435282.chn | https://cafef.vn/lai-suat-cho-vay-mua-nha-thap-nhat-tu-truoc-den-nay-188241013155103933.chn",
+    "credit_growth_ytd": "https://www.sggp.org.vn/tang-truong-tin-dung-nam-2024-dat-1508-vuot-chi-tieu-de-ra-post776701.html",
+    "credit_target": "https://www.sggp.org.vn/tang-truong-tin-dung-nam-2024-dat-1508-vuot-chi-tieu-de-ra-post776701.html",
+    "re_credit_total_tn": "https://www.dnse.com.vn/senses/tin-tuc/mot-thap-ky-tin-dung-bds-lien-tuc-tang-manh-va-phep-thu-trong-2026-35183615",
+    "interbank_overnight": "https://sbv.gov.vn/documents/d/sbv_portal/591508"
+   },
+   "notes": "Policy: No SBV decision changing refinancing/rediscount after Decision 1123 (eff. 19/6/2023) was found; SBV statements say operating rates were kept unchanged.  || Deposit — deposit_12m_state_detail: VCB 4.6% (counter per VNDirect, late Nov 2024; 4.6% on 11/12/2024 per vietnamnet); BIDV 4.7%, VietinBank 4.7%, Agribank 4.8% (vietnamnet 11/12/2024). VNDirect state group average (VCB, BID, CTG) 4.7% in November. | deposit_12m_private_detail: No year-end group split was found. The latest VNDirect group averages are for November 2024 (counter): large private 4.9%, small and mid-sized private 5.2%. 5.08 = (6x4.9 + 9x5.2)/15, computed by me. Cross-check from vietnamnet 11/12/2024 (channel not stated): Techcombank 4.85, ACB 4.9, MB 5.1, Sacombank 5.4, VPBank 5.5, SHB 5.5, HDBank 5.6, MSB 6.3, VIB 5.3, TPBank 5.5; that table runs from 4.85 (TCB) to 6.3 (MSB) across private banks. | notes: deposit_12m_state = the VCB 12m rate (series A definition); the state group average is in the detail. The VNDirect figures are as of late November (report dated 06/12/2024, p.19, chart 'tại quầy' = counter, range 4.4-5.5%), about one month before the quarter-end. deposit_12m_state = 4.6 is the VCB rate. The state group average is 4.7. Vietnamnet 11/12/2024 table: https://vietnamnet.vn/lai-suat-ngan-hang-hom-nay-11-12-2024-them-ngan-hang-giam-lai-suat-2351061.html. Its channel is not stated (vietnamnet tables are usually online), and the ACB/TPB/VIB 12m cells were read by column position. VNDirect gives the all-bank (NHTM) average as 4.86% at end-2024 (https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2025-01-14/BCCL_2025.pdf p.22), 4.83% on 28/11 and 4.84% on 05/12 (https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2024-12-23/Capnhatvimo_Thang-12_20241223.pdf). So private rates rose a little in December, and the 5.08 may understate them slightly. VCB at 4.6% is also confirmed on 01/08/2024 by https://nguoiquansat.vn/lai-suat-tiet-kiem-vietcombank-moi-nhat-thang-8-2024-148402.html (individuals, channel not stated). || Lending — avg_new_lending_rate_detail: ~6.65%/yr average lending rate on new loans for 2024 ('-0.59 pt' system-wide; Big4 '-~1 pt vs end-2023'), Tạp chí Ngân hàng 2024 review (20/01/2025); no exact date given. CONFLICT: SBV 03/07/2025 said 6.38% was '-0.6 vs end-2024' ⇒ ~6.98; another '6.29%, -0.64' ⇒ ~6.93 (search snippet only). | notes: End-2024 base disagrees between SBV statements (6.65 vs implied ~6.98). || Credit — credit_growth_detail: to 31/12/2024, +15.08%, ~15.6 triệu tỷ | re_credit_asof: end-2024 ('khoảng 3,35 triệu tỷ', 22% of total) | notes: CONFLICT: SBV's 31/7/2025 print (4.08 triệu tỷ, +16.95% vs 31/12/2024) implies end-2024 ≈ 3,489 tn; business 1.79/1.2387 ≈ 1,445 tn; consumer 2.28/1.124 ≈ 2,028 tn (all derived, not published). Search snippets say SBV never published a full-year 2024 RE figure (estimates 3.35 / 3.5-3.6) and that RE grew 16.11% in 2024 with ~40/60 business/consumer split (unverified URL). || Interbank — interbank_detail: SBV WEEKLY AVERAGE 3.82% for 30/12/2024-03/01/2025 (-0.54pt w/w). Daily 31/12/2024 not found. | notes: Weekly average."
+  },
+  {
+   "period": "2025-03-31",
+   "refinancing_rate": 4.5,
+   "rediscount_rate": 3.0,
+   "deposit_12m_state": 4.6,
+   "deposit_12m_private": null,
+   "avg_new_lending_rate": null,
+   "mortgage_promo_range": "Feb 2025: early-period promos 3.99–5.5% (youth packages: SHB from 3.99%, ACB 5.5% with fixed period up to 5y; PVcombank, Vietcombank, Agribank promos, mostly 3–6 months) (cafef 22/02/2025, 21/02/2025).",
+   "mortgage_floating_range": "~8–10% after promo (base + 3–4.5% margin) for those packages; existing borrowers quoted at 11.7%, 12–13%, 12.2% (cafef 22/02/2025).",
+   "interbank_overnight": 4.11,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 3.93,
+   "credit_target": 16,
+   "re_credit_total_tn": null,
+   "re_credit_business_tn": 1500,
+   "re_credit_home_tn": null,
+   "sources": {
+    "refinancing_rate": "https://nhadautu.vn/uob-nhnn-se-duy-tri-on-dinh-lai-suat-tai-cap-von-o-muc-45-d101754.html",
+    "rediscount_rate": "https://nhadautu.vn/uob-nhnn-se-duy-tri-on-dinh-lai-suat-tai-cap-von-o-muc-45-d101754.html",
+    "deposit_12m_state": "https://cafef.vn/lai-suat-ngan-hang-vietcombank-thang-4-2025-gui-24-thang-co-lai-suat-cao-nhat-lai-suat-cho-vay-binh-quan-moi-nhat-la-57-nam-188250401211917049.chn",
+    "deposit_12m_private": "https://cafef.vn/lai-suat-tiet-kiem-ngan-hang-nao-uu-dai-nhat-thang-4-2025-188250401154253704.chn",
+    "avg_new_lending_rate": "https://thitruongtaichinhtiente.vn/quy-i-2025-tin-dung-tang-gap-2-5-lan-cung-ky-lai-suat-cho-vay-tiep-tuc-giam-66814.html",
+    "mortgage_promo_range": "https://cafef.vn/bat-ngo-lai-suat-vay-mua-nha-sau-uu-dai-188250222182725424.chn | https://cafef.vn/luong-15-trieu-da-co-the-so-huu-nha-voi-goi-vay-lai-suat-chi-tu-55-188250221140230767.chn",
+    "mortgage_floating_range": "https://cafef.vn/bat-ngo-lai-suat-vay-mua-nha-sau-uu-dai-188250222182725424.chn",
+    "credit_growth_ytd": "https://baodautu.vn/thi-truong-tin-dung-but-toc-tin-hieu-phuc-hoi-manh-me-trong-ba-thang-dau-nam-2025-d267716.html",
+    "credit_target": "https://www.sggp.org.vn/tang-truong-tin-dung-nam-2025-dat-gan-18-post831122.html",
+    "re_credit_total_tn": null,
+    "re_credit_business_tn": "https://baodautu.vn/du-no-tin-dung-kinh-doanh-bat-dong-san-cham-muc-2-trieu-ty-dong-d492797.html",
+    "interbank_overnight": "https://sbv.gov.vn/documents/d/sbv_portal/597446"
+   },
+   "notes": "Policy: No SBV decision changing refinancing/rediscount after Decision 1123 (eff. 19/6/2023) was found; SBV statements say operating rates were kept unchanged. UOB note 22/12/2025 gives refinancing 4.5%. || Deposit — deposit_12m_state_detail: VCB 4.6% counter (tại quầy); VCB online the same 4.6% (article says VCB uses the same table for online). BIDV/VietinBank/Agribank 12m not found for this date. | deposit_12m_private_detail: No published private-group average found. A cafef survey of 1/4/2025 gives only the top of the range: GPBank 6.05%, VCBNeo 5.85%, MBV and BaoVietBank 5.8%, ABBank 5.7% (top banks only, not an average). | notes: VCB article dated 01-04-2025 (table for April 2025). Agribank cut only its 1-5 month rates on 27/3/2025; 6 months and longer unchanged (cafef 28-03-2025, https://cafef.vn/mot-ngan-hang-trong-big-4-bat-ngo-ha-lai-suat-tien-gui-tiet-kiem-188250328143514819.chn). The VNDirect monthly reports for Apr/Jul 2025 were not found: the BC-Tien-te_Trai-phieu_Thang04/07_2025.pdf URLs return 404, and the reports could not be located on vietstock. || Lending — avg_new_lending_rate_detail: No level found. SBV: by the end of Q1 2025, lending rates had fallen a further 0.4 pt vs end-2024, while new deposit rates rose only 0.08 pt (06/04/2025). If the 6.65% end-2024 base is used, that implies ~6.25%, but this is derived, not reported. | notes: Q1 2025 promo data is dominated by under-35 youth packages. || Credit — credit_growth_detail: to 31/3/2025, +3.93%, ~16.23 triệu tỷ | re_credit_asof: Q1/2025 (Bộ Xây dựng, '1,5 triệu tỷ', rounded) | notes: Another snippet says business 'hơn 1,56 triệu tỷ' end-Q1/2025 (URL not verified). || Interbank — interbank_detail: SBV WEEKLY AVERAGE 4.11% for 24-28/3/2025 (-0.05pt w/w). 31/3/2025 daily not found (12% on 30-31/3 hits are 2026). | notes: Weekly average."
+  },
+  {
+   "period": "2025-06-30",
+   "refinancing_rate": 4.5,
+   "rediscount_rate": 3.0,
+   "deposit_12m_state": 4.6,
+   "deposit_12m_private": null,
+   "avg_new_lending_rate": 6.38,
+   "mortgage_promo_range": "May 2025: under-35 packages: Vietcombank from 5.2%, VietinBank 5.6%, Agribank 5.5% fixed 3y, BIDV 5.5% fixed 3y (cafef 20/05/2025; BIDV 5.5% fixed 3y also on VOV 29/05/2025). State-owned banks 5–7% for home loans; private youth teasers 3.6–5.5% (cafef 11/05/2025).",
+   "mortgage_floating_range": "~11–13% implied by the 12m deposit + 3.5–5% formula (cafef 11/05/2025). BIDV youth package: 24m deposit rate + 3% (cafef 20/05/2025).",
+   "interbank_overnight": 6.45,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 9.9,
+   "credit_target": 16,
+   "re_credit_total_tn": null,
+   "re_credit_business_tn": null,
+   "re_credit_home_tn": null,
+   "sources": {
+    "refinancing_rate": "https://nhadautu.vn/uob-nhnn-se-duy-tri-on-dinh-lai-suat-tai-cap-von-o-muc-45-d101754.html",
+    "rediscount_rate": "https://nhadautu.vn/uob-nhnn-se-duy-tri-on-dinh-lai-suat-tai-cap-von-o-muc-45-d101754.html",
+    "deposit_12m_state": "https://cafef.vn/lai-suat-ngan-hang-vietcombank-moi-nhat-thang-7-2025-gui-24-thang-co-lai-suat-cao-nhat-18825070906465615.chn ; https://cafef.vn/dau-thang-7-gui-tiet-kiem-tai-ngan-hang-vietcombank-agribank-bidv-vietinbank-huong-lai-suat-cao-nhat-bao-nhieu-188250704100715142.chn",
+    "deposit_12m_private": null,
+    "avg_new_lending_rate": "https://vtcnews.vn/lai-suat-cho-vay-binh-quan-6-38-nam-tang-truong-tin-dung-cao-nhat-tu-2023-ar952577.html | https://tuoitre.vn/saigontimes/lai-cho-vay-binh-quan-giam-07-nam/",
+    "mortgage_promo_range": "https://cafef.vn/lai-suat-cho-vay-mua-nha-tai-vietcombank-vietinbank-agribank-bidv-thap-nhat-bao-nhieu-188250520101155192.chn | https://cafef.vn/ngan-hang-nao-cho-vay-mua-nha-uu-dai-nhat-dau-thang-5-2025-188250511184443014.chn | https://vov.vn/doanh-nghiep/thong-tin-doanh-nghiep/nguoi-tre-vay-mua-nha-de-dang-voi-lai-suat-chi-55-tu-housenow-va-bidv-post1202918.vov",
+    "mortgage_floating_range": "https://cafef.vn/ngan-hang-nao-cho-vay-mua-nha-uu-dai-nhat-dau-thang-5-2025-188250511184443014.chn | https://cafef.vn/lai-suat-cho-vay-mua-nha-tai-vietcombank-vietinbank-agribank-bidv-thap-nhat-bao-nhieu-188250520101155192.chn",
+    "credit_growth_ytd": "https://sbv.gov.vn/w/credit-grows-9.9-in-first-half-of-2025",
+    "credit_target": "https://www.sggp.org.vn/tang-truong-tin-dung-nam-2025-dat-gan-18-post831122.html",
+    "re_credit_total_tn": null,
+    "interbank_overnight": "https://www.vcci.com.vn/news/lai-suat-lien-ngan-hang-bat-ngo-tang-manh"
+   },
+   "notes": "Policy: No SBV decision changing refinancing/rediscount after Decision 1123 (eff. 19/6/2023) was found; SBV statements say operating rates were kept unchanged. UOB note 22/12/2025 gives refinancing 4.5%. || Deposit — deposit_12m_state_detail: VCB 4.6% counter (cafef 09-07-2025 table; online the same). VCB online 4.6% and VietinBank online 4.7% (12 to under 24 months) per cafef 04-07-2025. BIDV/Agribank 12m not extracted. | deposit_12m_private_detail: No published private-group average found for end-June 2025. | notes: Articles dated 4/7/2025 and 9/7/2025 describe the table at the start of July (same as April 2025 for VCB). A cafef 05-07-2025 piece says only that the market is 'dưới 6%/năm kỳ hạn 12 tháng' (no average). || Lending — avg_new_lending_rate_detail: 6.38%/yr average rate on new loans, '-~0.6 pt vs end-2024', Deputy Governor Phạm Thanh Hà at the gov't press conference of 03/07/2025 (~end-June 2025). Also reported: 6.3% for new transactions in June 2025, and 6.23% newly applied (Saigon Times 23/07/2025, '-0.7 vs end-2024'). | notes: Three slightly different SBV-sourced figures (6.38 / 6.3 / 6.23). The floating range is the article's own calculation from the formula. || Credit — credit_growth_detail: to 30/6/2025, +9.9%, >17.2 triệu tỷ | notes: Snippets: business 'hơn 1,74 triệu tỷ' end-Q2/2025 and 1,640,682 bn at 31/5/2025 (Bộ Xây dựng) — URLs not verified, not used as values. Nearest verified: 31/7/2025 (see datapoints). || Interbank — interbank_detail: 6.45% on 30/6/2025 (from 1.66% on 23/6). A later article recalls 7.6% for 30/6/2025 - sources differ."
+  },
+  {
+   "period": "2025-09-30",
+   "refinancing_rate": 4.5,
+   "rediscount_rate": 3.0,
+   "deposit_12m_state": 4.6,
+   "deposit_12m_private": 4.87,
+   "avg_new_lending_rate": 6.54,
+   "mortgage_promo_range": "Aug 2025 (cafef/VTC 17/08/2025): Big4 (VCB, BIDV, VietinBank, Agribank) from 5.5% fixed 5 years (youth package); Techcombank from 3.99%; VPBank from 5.2%; MB from 4.5% fixed 6m.",
+   "mortgage_floating_range": null,
+   "interbank_overnight": 3.81,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 13.37,
+   "credit_target": 16,
+   "re_credit_total_tn": null,
+   "re_credit_business_tn": null,
+   "re_credit_home_tn": null,
+   "sources": {
+    "refinancing_rate": "https://nhadautu.vn/uob-nhnn-se-duy-tri-on-dinh-lai-suat-tai-cap-von-o-muc-45-d101754.html",
+    "rediscount_rate": "https://nhadautu.vn/uob-nhnn-se-duy-tri-on-dinh-lai-suat-tai-cap-von-o-muc-45-d101754.html",
+    "deposit_12m_state": "https://cafef.vn/lai-suat-tiet-kiem-ngan-hang-vietcombank-moi-nhat-thang-10-2025-muc-cao-nhat-danh-cho-ky-han-24-thang-188251007164630292.chn ; https://cafef.vn/dau-thang-10-gui-tiet-kiem-tai-agribank-vietcombank-bidv-vietinbank-huong-lai-suat-cao-nhat-bao-nhieu-188251007101121578.chn",
+    "deposit_12m_private": "https://www.vndirect.com.vn/cmsupload/beta/Labandautu_Thang10_20251006.pdf ; https://www.vndirect.com.vn/cmsupload/beta/BC-Tien-te_Trai-phieu_Thang11_2025.pdf",
+    "avg_new_lending_rate": "https://voh.com.vn/xa-hoi/lai-suat-cho-vay-binh-quan-giam-04-so-voi-cuoi-nam-2024-626285.html",
+    "mortgage_promo_range": "https://cafef.vn/lai-vay-mua-nha-ngan-hang-nao-uu-dai-nhat-thang-8-188250817152020816.chn",
+    "mortgage_floating_range": null,
+    "credit_growth_ytd": "https://theleader.vn/tin-dung-toan-nen-kinh-te-tang-1337-d42332.html",
+    "credit_target": "https://www.sggp.org.vn/tang-truong-tin-dung-nam-2025-dat-gan-18-post831122.html",
+    "re_credit_total_tn": null,
+    "interbank_overnight": "https://nguoiquansat.vn/tuan-qua-nhnn-hut-rong-gan-7-000-ty-dong-lai-suat-lien-ngan-hang-tren-nguong-4-247251.html"
+   },
+   "notes": "Policy: No SBV decision changing refinancing/rediscount after Decision 1123 (eff. 19/6/2023) was found; SBV statements say operating rates were kept unchanged. UOB note 22/12/2025 gives refinancing 4.5%. || Deposit — deposit_12m_state_detail: VCB 4.6% counter (cafef 07-10-2025 table); VietinBank 4.7%, BIDV 4.7%, Agribank 4.8% (cafef 07-10-2025 Big4 survey; channel not stated). VNDirect state-group average 4.67% in Sep 2025. | deposit_12m_private_detail: DERIVED, not a published single figure: VNDirect Nov-2025 report gives private average 4.95% at end-Oct 2025, +8bp m/m, which implies ~4.87% at end-Sep. VNDirect La bàn Oct 2025 (published): Sep 2025 averages were state 4.67%, large private 4.78%, small/mid private 5.12%, all unchanged m/m. | notes: La bàn Oct 2025 text verified: 'Trong T9/25, bình quân lãi suất huy động kỳ hạn 12 tháng của các NH quốc doanh, NH tư nhân lớn và NH tư nhân vừa và nhỏ lần lượt duy trì ở mức 4,67%/4,78%/5,12%/năm'. Use the subgroup range 4.78–5.12 if you do not want the derived 4.87. || Lending — avg_new_lending_rate_detail: 6.54%/yr average rate on new transactions of the commercial banking system as of end-September 2025 (VOH 16/10/2025, citing an SBV report). Also reported: 6.52%/yr ('-~0.41 vs 2024') at the SBV briefing of 03/10/2025 (baodautu; seen in a search snippet, not fetched). | notes: No post-promo floating level found for Q3 2025. || Credit — credit_growth_detail: as of 29/9/2025, +13.37%, ~17.71 triệu tỷ | notes: The '30/9/2025: 4.06 triệu tỷ, business 1.79' pairing was NOT found; 1.79 business / 4.08-4.1 total are SBV figures for 31/7/2025. Snippet: business 'hơn 1,8 triệu tỷ' end-Q3/2025, +25.4% YTD (URL not verified). || Interbank — interbank_detail: 3.81% at start of week 29/9/2025 (rose to 4.51% on 1/10, 4.39% on 2/10). VnEconomy reportedly gave 3.73% for 29/9 (not opened). 30/9/2025 value not found."
+  },
+  {
+   "period": "2025-12-31",
+   "refinancing_rate": 4.5,
+   "rediscount_rate": 3.0,
+   "deposit_12m_state": 5.2,
+   "deposit_12m_private": 5.36,
+   "avg_new_lending_rate": 6.96,
+   "mortgage_promo_range": "Nov–Dec 2025: promos 6% to >9% with 1–3 year fixed periods; BIDV 6% (24m)/7% (36m); BacABank from 6.6%; ABBank 9.65% (cafef 15/11/2025). Domestic banks typically 7–8% in the initial fixed period, some foreign banks 6–7.5% (cafef 12/12/2025; VOV 19/12/2025).",
+   "mortgage_floating_range": "~10–14% (cafef 15/11/2025: floating 'có xu hướng tăng lên mức khoảng từ 10-14%/năm'; VARS via VOV 19/12/2025: 10–14% after promo). Example: a 2023 loan at 6.5% fixed 2y expected to float to 12.8%.",
+   "interbank_overnight": 8.7,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 19.01,
+   "credit_target": 16,
+   "re_credit_total_tn": 4500,
+   "re_credit_business_tn": 2000,
+   "re_credit_home_tn": null,
+   "sources": {
+    "refinancing_rate": "https://nhadautu.vn/uob-nhnn-se-duy-tri-on-dinh-lai-suat-tai-cap-von-o-muc-45-d101754.html",
+    "rediscount_rate": "https://nhadautu.vn/uob-nhnn-se-duy-tri-on-dinh-lai-suat-tai-cap-von-o-muc-45-d101754.html",
+    "deposit_12m_state": "https://cafef.vn/dau-thang-1-2026-gui-tiet-kiem-o-agribank-bidv-vietinbank-vietcombank-huong-lai-suat-cao-nhat-bao-nhieu-188260101083400357.chn ; https://baolamdong.vn/print/416656.html",
+    "deposit_12m_private": "https://www.vndirect.com.vn/cmsupload/beta/BC-Tien-te_Trai-phieu_Thang12_2025.pdf",
+    "avg_new_lending_rate": "https://theleader.vn/lai-suat-cho-vay-moi-cham-muc-696-nam-d43737.html",
+    "mortgage_promo_range": "https://cafef.vn/lo-ngai-gia-nha-lai-suat-cho-vay-dong-loat-tang-188251115074340381.chn | https://cafef.vn/lai-suat-cho-vay-mua-nha-tang-tsnguyen-tri-hieu-noi-gia-bds-van-rat-kho-giam-nha-dau-tu-doanh-nghiep-se-khong-san-sang-giam-gia-ban-188251212114803079.chn",
+    "mortgage_floating_range": "https://cafef.vn/lo-ngai-gia-nha-lai-suat-cho-vay-dong-loat-tang-188251115074340381.chn | https://vov.vn/kinh-te/nguoi-vay-tien-mua-nha-dung-ngoi-khong-yen-vi-lai-suat-tang-post1255040.vov",
+    "credit_growth_ytd": "https://www.dnse.com.vn/senses/tin-tuc/mot-thap-ky-tin-dung-bds-lien-tuc-tang-manh-va-phep-thu-trong-2026-35183615",
+    "credit_growth_ytd_alt": "https://thitruongtaichinhtiente.vn/den-ngay-24-12-tang-truong-tin-dung-dat-17-87-75772.html",
+    "credit_target": "https://www.sggp.org.vn/tang-truong-tin-dung-nam-2025-dat-gan-18-post831122.html",
+    "re_credit_total_tn": "https://www.dnse.com.vn/senses/tin-tuc/mot-thap-ky-tin-dung-bds-lien-tuc-tang-manh-va-phep-thu-trong-2026-35183615",
+    "re_credit_business_tn": "https://baodautu.vn/du-no-tin-dung-kinh-doanh-bat-dong-san-cham-muc-2-trieu-ty-dong-d492797.html",
+    "interbank_overnight": "https://nguoiquansat.vn/lai-suat-qua-dem-vot-len-8-7-cao-nhat-1-nam-qua-264720.html"
+   },
+   "notes": "Policy: No SBV decision changing refinancing/rediscount after Decision 1123 (eff. 19/6/2023) was found; SBV statements say operating rates were kept unchanged. UOB note 22/12/2025 gives refinancing 4.5%. || Deposit — deposit_12m_state_detail: Counter: VCB, BIDV, VietinBank and Agribank all 5.2% (cafef 01-01-2026). Online per the same article: VCB/BIDV/VietinBank 5.2%, Agribank 5.3%. baolamdong 07/01/2026 (online): Agribank, BIDV, VietinBank 5.3%, VCB 5.2%. | deposit_12m_private_detail: VNDirect private-bank 12m average 5.36% at 12/12/2025 (5.30% at 28/11/2025). No end-December figure found. | notes: DISAGREEMENT: VNDirect's Dec-2025 report gives a state counter average of 4.67% at 12/12/2025, but cafef 1/1/2026 lists all Big4 at 5.2% counter. This fits a Big4 increase in the second half of December (SHS 01/26: 'riêng tháng 12/2025 đã có hơn 20 ngân hàng tăng lãi suất'), but no dated hike notice was fetched. BIDV/VietinBank online 5.2% (cafef) vs 5.3% (baolamdong 7/1). The private figure is mid-December, not end-December. The VNDirect Jan-2026 report could not be located. || Lending — avg_new_lending_rate_detail: 6.96%/yr average lending rate on new loans of the banking system 'đến ngày 31/11/2025' (sic; most likely end-November 2025), reported 31/12/2025 (TheLeader; Người Quan Sát headline: 'Thống đốc NHNN: ... đã giảm về 6,96%/năm'). | notes: The date in the source is invalid ('31/11/2025'). The rise from 6.54 (Sep) to 6.96 marks the start of the 2025–26 tightening. || Credit — credit_growth_detail: 2025 full year 19.01% (dnse/VietnamBiz). Others: 17.87% as of 24/12/2025 (SBV briefing 29/12); 19.07% / ~18.6 triệu tỷ (nguoiquansat); ~19.1% / 18.58 triệu tỷ (snippet) | re_credit_asof: NOT quarter-end: 30/11/2025 (total ~4.5 triệu tỷ, 24.8%; business ~2 triệu tỷ per Bộ Xây dựng) | notes: SBV had not published a full-year 2025 RE figure (as of Jan 2026). Implied end-2025 from SBV 31/8/2026 growth rates: total 5.21/1.0949 ≈ 4,758 tn; business 2.59/1.1959 ≈ 2,166 tn; home 2.61/1.0102 ≈ 2,584 tn (derived, not published). || Interbank — interbank_detail: 8.7% on 31/12/2025 (+6.9pt, highest in >1 year); 1w 9.10%, 2w 9.20%, 1m 8.10%. Fell to 3.6% by 8/1/2026."
+  },
+  {
+   "period": "2026-03-31",
+   "refinancing_rate": 4.5,
+   "rediscount_rate": 3.0,
+   "deposit_12m_state": 5.9,
+   "deposit_12m_private": null,
+   "avg_new_lending_rate": null,
+   "mortgage_promo_range": "Feb 2026 (VOV 25/02/2026): Vietcombank (one branch) from 9.6%; BIDV 9.7% (6m), 10% (12m), 13.5% fixed 18m; Agribank 9.8% fixed 18m; VietinBank >12% fixed 24m; private banks ~10% for the first 12m.",
+   "mortgage_floating_range": "12–14% commonly (CBRE, VOV 03/04/2026); market high 15% after promo (VOV 25/02/2026).",
+   "interbank_overnight": 12.0,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 3.18,
+   "credit_target": 15,
+   "re_credit_total_tn": null,
+   "re_credit_business_tn": null,
+   "re_credit_home_tn": null,
+   "sources": {
+    "refinancing_rate": "https://www.fxstreet.com/news/vietnam-supportive-stance-as-inflation-risks-recede-dbs-202607071949",
+    "rediscount_rate": "https://www.fxstreet.com/news/vietnam-supportive-stance-as-inflation-risks-recede-dbs-202607071949",
+    "deposit_12m_state": "https://cafef.vn/lai-suat-tiet-kiem-tai-agribank-vietcombank-bidv-vietinbank-tang-manh-ky-han-nao-co-lai-suat-cao-nhat-188260328084734077.chn ; https://vietbao.vn/thuc-hu-viec-ngan-hang-big4-tra-lai-suat-huy-dong-toi-9nam-587931.html",
+    "deposit_12m_private": "https://finance.vietstock.vn/downloadedoc/19753 ; https://www.vndirect.com.vn/cmsupload/beta/Labandautu_Thang-5.2026-final.pdf",
+    "avg_new_lending_rate": "https://vcci.com.vn/tin-tuc/lai-suat-cho-vay-tang-manh | https://vietnamfinance.vn/thanh-khoan-cang-thang-lai-suat-chua-co-co-so-giam-nhanh-d146279.html | https://tapchinganhang.gov.vn/nganh-ngan-hang-no-luc-giam-mat-bang-lai-suat-thi-truong-de-ho-tro-doanh-nghiep-va-nguoi-dan-17215.html",
+    "mortgage_promo_range": "https://vov.vn/kinh-te/bat-dong-san/ngan-hang-siet-tin-dung-bat-dong-san-ap-luc-lai-tha-noi-khien-nguoi-vay-lo-lang-post1270891.vov",
+    "mortgage_floating_range": "https://vov.vn/kinh-te/lai-suat-vay-mua-nha-co-giam-vao-nua-cuoi-nam-post1280950.vov | https://vov.vn/kinh-te/bat-dong-san/ngan-hang-siet-tin-dung-bat-dong-san-ap-luc-lai-tha-noi-khien-nguoi-vay-lo-lang-post1270891.vov",
+    "credit_growth_ytd": "https://thitruongtaichinhtiente.vn/het-quy-i-2026-du-no-tin-dung-tang-3-18-so-voi-cuoi-nam-2025-82127.html",
+    "credit_target": "https://cafeland.vn/tin-tuc/tang-truong-tin-dung-nam-2026-du-kien-15-yeu-cau-kiem-soat-chat-linh-vuc-bat-dong-san-147756.html",
+    "re_credit_total_tn": null,
+    "re_credit_business_tn": "https://tienphong.vn/ngan-hang-cho-vay-bat-dong-san-hon-25-trieu-ty-dong-trong-6-thang-post1869782.tpo",
+    "interbank_overnight": "https://nguoiquansat.vn/ban-tin-tien-te-31-3-lai-suat-qua-dem-vot-len-12-nhnn-bom-rong-hon-14-000-ty-dong-282930.html"
+   },
+   "notes": "Policy: No SBV decision changing refinancing/rediscount after Decision 1123 (eff. 19/6/2023) was found; SBV statements say operating rates were kept unchanged. DBS (7/2026): refinancing held at 4.50% in 1H26. Rediscount 3.0% = level of Decision 1123, not restated by this source. || Deposit — deposit_12m_state_detail: Counter: VCB, BIDV, VietinBank and Agribank all 5.9% for 12–18 months (cafef 28-03-2026). VCB online 12–18 months 5.9% (vietnamnet, republished by vietbao 01/04/2026). VNDirect La bàn May 2026: state group 'quanh 5,9%' (April). | deposit_12m_private_detail: No private-group level found for end-March 2026. VNDirect (report 9/4/2026): the whole-market 12m average was ~6.05% at 2/4/2026, ~+70bp YTD, and both the state and private groups rose ~70bp YTD (no group levels given). VNDirect La bàn May 2026: market average 5.97% in March, then 5.95% in April. | notes: In Q1 2026 Big4 12m rose from 5.2 to 5.9 (counter). Search snippets put Big4 ONLINE rates higher in Feb 2026 (laodong 'up to 6.8%'), but that article was not fetched. The VPBankS figure (private 6.17% in Q1/2026) came only from a search summary and was NOT verified. || Lending — avg_new_lending_rate_detail: No SBV new-loans-only average found for 2026. Proxy (new + outstanding, NOT comparable): Jan 2026 domestic commercial banks 7.0–9.3%/yr (SBV, via VCCI 05/03/2026); end-April 2026 state + joint-stock banks 7.8–10%/yr, ~+1 pt vs end-2025 (VietnamFinance 16/06/2026). New deposit rates +0.31 pt vs end-2025 at 10/03/2026 (Tạp chí Ngân hàng). | notes: March 2026 SBV monthly figure not found (search budget ran out). || Credit — credit_growth_detail: to 31/3/2026, +3.18% vs end-2025, >19.18 triệu tỷ | re_credit_asof: 2026-03-31 (DERIVED: Q2/2026 business increase 284,073 bn = 12.71% ⇒ base ≈ 2,235 tn) | notes: A snippet dates 2.235 triệu tỷ (+11.7% vs end-2025) to end-Feb 2026; the Tiền Phong arithmetic places it at end-March — date uncertain. Q1 cap: credit growth in Q1/2026 not to exceed 25% of annual quota (snippet). RE business value 2235 is derived arithmetic, not a published figure; set to null. || Interbank — interbank_detail: 12% on 30/3/2026 (+7.7pt); 31/3 overnight value not given. Other reports cite spikes to ~16% on 30/3/2026 intraday (not verified). | notes: Value is 30/3, not 31/3."
+  },
+  {
+   "period": "2026-06-30",
+   "refinancing_rate": 4.5,
+   "rediscount_rate": 3.0,
+   "deposit_12m_state": 5.9,
+   "deposit_12m_private": 5.91,
+   "avg_new_lending_rate": null,
+   "mortgage_promo_range": "9.9–10.8% fixed for the first 1–2 years (Vietcap survey, May 2026), vs 5.7–7% in late 2024/early 2025 (VCCI 23/06/2026).",
+   "mortgage_floating_range": "Not found as a clean range. VCCI 23/06/2026: some banks up to 15–16% depending on timing; many personal loans reset to 10–11% after promo, real-estate loans higher (early June 2026). Kienlongbank base rates 11.3–12.3%.",
+   "interbank_overnight": 13.0,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 7.41,
+   "credit_target": 15,
+   "re_credit_total_tn": 5140,
+   "re_credit_business_tn": 2500,
+   "re_credit_home_tn": null,
+   "sources": {
+    "refinancing_rate": "https://www.fxstreet.com/news/vietnam-supportive-stance-as-inflation-risks-recede-dbs-202607071949",
+    "rediscount_rate": "https://www.fxstreet.com/news/vietnam-supportive-stance-as-inflation-risks-recede-dbs-202607071949",
+    "deposit_12m_state": "https://finance.vietstock.vn/downloadedoc/21653 ; https://cafef.vn/lai-suat-ngan-hang-30-6-tai-agribank-vietcombank-bidv-vietinbank-mb-sacombank-hdbank-188260630172653778.chn",
+    "deposit_12m_private": "https://finance.vietstock.vn/downloadedoc/21653",
+    "avg_new_lending_rate": "https://www.vcci.com.vn/news/nhieu-ngan-hang-dong-loat-dieu-chinh-lai-suat-cho-vay | https://vietnamfinance.vn/lai-vay-binh-quan-len-105-nam-ngan-hang-day-manh-huy-dong-nguon-quoc-te-d148111.html | https://znews.vn/lai-suat-cho-vay-binh-quan-len-gan-11-nam-post1671424.html | https://nhadautu.vn/lai-suat-cho-vay-binh-quan-bat-dau-giam-nhe-d104890.html",
+    "mortgage_promo_range": "https://vcci.com.vn/en/news/nhieu-ngan-hang-dong-loat-dieu-chinh-lai-suat-cho-vay",
+    "mortgage_floating_range": "https://vcci.com.vn/en/news/nhieu-ngan-hang-dong-loat-dieu-chinh-lai-suat-cho-vay",
+    "credit_growth_ytd": "https://diendandoanhnghiep.vn/den-26-6-tin-dung-tang-truong-7-41-quy-mo-du-no-dat-19-97-trieu-ty-dong-10181298.html",
+    "credit_target": "https://cafeland.vn/tin-tuc/tang-truong-tin-dung-nam-2026-du-kien-15-yeu-cau-kiem-soat-chat-linh-vuc-bat-dong-san-147756.html",
+    "re_credit_total_tn": "https://theleader.vn/thi-truong-van-khat-von-du-tin-dung-bat-dong-san-tang-manh-d47334.html",
+    "re_credit_business_tn": "https://tienphong.vn/ngan-hang-cho-vay-bat-dong-san-hon-25-trieu-ty-dong-trong-6-thang-post1869782.tpo",
+    "interbank_overnight": "https://24hmoney.vn/news/lai-suat-lien-ngan-hang-len-13-c4a2801355.html"
+   },
+   "notes": "Policy: No SBV decision changing refinancing/rediscount after Decision 1123 (eff. 19/6/2023) was found; SBV statements say operating rates were kept unchanged. DBS (7/2026): refinancing held at 4.50% in 1H26. Rediscount 3.0% = level of Decision 1123, not restated by this source. || Deposit — deposit_12m_state_detail: VNDirect state-group 12m listed (counter) average 5.90% at end-June 2026 (Aug report: 5.90% at end-July, unchanged m/m). ONLINE on 30/6/2026: Agribank, BIDV, VCB and VietinBank all 6.8% (cafef). VCB counter for this exact date was not found; it was 5.9% on 28/3 and on 5/10/2026. | deposit_12m_private_detail: VNDirect private-group 12m listed average 5.91% at end-July 2026, unchanged vs the previous month, so 5.91% at end-June. | notes: vietstock doc 21653 = VNDirect 'Báo cáo Tiền tệ - Trái phiếu' dated 12/8/2026: 'LSHĐ 12T bình quân toàn thị trường ở mức 5,90% ... không đổi so với cuối tháng 6 ... nhóm NHTM quốc doanh ở mức 5,90%, ... nhóm NHTM tư nhân ở mức 5,91%, đều không đổi so với tháng trước'. VNDirect La bàn May 2026 labels its series 'tiền gửi 12 tháng tại quầy' (counter). Big gap between counter (~5.9) and Big4 online (6.8%). The same report says preferential 12m programmes run 6.3–6.8% at large banks and 8.5–9.3% at small private banks. || Lending — avg_new_lending_rate_detail: No new-loans-only SBV average found. Proxy (new + outstanding): May 2026 8–10.1%/yr (SBV, via VCCI 23/06/2026); June 2026 8.1–10.5%/yr (VietnamFinance 26/07/2026, not explicitly attributed to the SBV); SBV: June average up 0.4 pt m/m, the sharpest move in ~1 year (Znews 22/07/2026). SBV on ~09/05/2026: new deposits ~5.7%, '-0.26 vs end-March'; lending 'bắt đầu giảm nhẹ' (no level). | notes: Interbank stress in June 2026: overnight 10.66% on 1 June, at times 11–13% (VietnamFinance 16/06/2026). || Credit — credit_growth_detail: as of 26/6/2026, +7.41% vs end-2025, >19.97 triệu tỷ (some outlets: 7.73% / ~20.03 triệu tỷ at 29/6 — URL not verified) | re_credit_asof: end-June 2026 (total 'khoảng 5,14 triệu tỷ', +8.3% vs end-2025; business 'hơn 2,5 triệu tỷ' at 30/6/2026 — lower bound) | notes: Business RE +12.71% in Q2/2026 alone (+284,073 bn vs end-March). Derived business ≈ 2,519 tn. || Interbank — interbank_detail: 13% on 30/6/2026 (VIRA; prior sessions 4-6%), highest since late March; 1w-1m 8-8.5%."
+  },
+  {
+   "period": "2026-09-30",
+   "refinancing_rate": 4.5,
+   "rediscount_rate": 3.0,
+   "deposit_12m_state": 5.9,
+   "deposit_12m_private": null,
+   "avg_new_lending_rate": null,
+   "mortgage_promo_range": "Oct 2026 (DXS-FERI, via VOV 30/11/2026), 6–12m fixed: Standard Chartered 9.8%, Hong Leong 9.8%, Vietcombank ~10%, BIDV ~10%, VietinBank 10.2%, Techcombank 10.8%, VPBank 11.5%. Vietcap: 1–2y fixed 9–10.7% (Oct). Also Woori 9.2% (1y)/9.7% (2y); MB from 9.8% fixed (cafef 15/10/2026).",
+   "mortgage_floating_range": "Survey Oct 2026 (cafef 15/10/2026): Agribank 10–11%, BIDV 10.5–11%, Vietcombank 10.5–12%, ACB from 12%, VPBank up to 15%; borrowers moving from 6.5–9% promo to 10–15% floating. VietnamFinance 21/09/2026: outstanding floating loans (base + ~3.3–3.5) ~13–16%, up to 17%.",
+   "interbank_overnight": 7.0,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 11.59,
+   "credit_target": 15,
+   "re_credit_total_tn": 5210,
+   "re_credit_business_tn": 2590,
+   "re_credit_home_tn": 2610,
+   "sources": {
+    "refinancing_rate": "https://vietnamfinance.vn/pho-thong-doc-nhnn-toc-do-tang-lai-suat-dang-cham-lai-d151713.html",
+    "rediscount_rate": "https://vietnamfinance.vn/pho-thong-doc-nhnn-toc-do-tang-lai-suat-dang-cham-lai-d151713.html",
+    "deposit_12m_state": "https://vietbao.vn/gui-tiet-kiem-vietcombank-thang-102026-lai-suat-cao-nhat-6nam-609969.html ; https://vietbao.vn/loat-ngan-hang-tung-lai-suat-tien-gui-tren-9nam-609590.html",
+    "deposit_12m_private": "https://vietbao.vn/loat-ngan-hang-tung-lai-suat-tien-gui-tren-9nam-609590.html ; https://finance.vietstock.vn/downloadedoc/23090",
+    "avg_new_lending_rate": "https://stockbiz.vn/tin-tuc/lai-suat-cho-vay-binh-quan-vuot-11nam/41513349 | https://nguoiquansat.vn/lai-suat-tiep-tuc-tang-giua-nhieu-no-luc-ha-nhiet-317618.html | https://znews.vn/nhnn-lai-suat-dang-tang-cham-lai-post1687894.html",
+    "mortgage_promo_range": "https://vov.vn/kinh-te/lai-suat-huy-dong-giam-vi-sao-lai-vay-mua-nha-chua-giam-post1354004.vov | https://cafef.vn/lai-tha-noi-vay-mua-nha-len-cao-lam-gi-truoc-khi-het-ky-uu-dai-18826101513343263.chn",
+    "mortgage_floating_range": "https://cafef.vn/lai-tha-noi-vay-mua-nha-len-cao-lam-gi-truoc-khi-het-ky-uu-dai-18826101513343263.chn | https://vietnamfinance.vn/lai-suat-cho-vay-trung-binh-len-107-nam-thuc-te-khach-vay-cham-dinh-18-d150849.html",
+    "credit_growth_ytd": "https://daibieunhandan.vn/tin-dung-tang-gan-11-6-sau-9-thang-10432997.html",
+    "credit_target": "https://cafeland.vn/tin-tuc/tang-truong-tin-dung-nam-2026-du-kien-15-yeu-cau-kiem-soat-chat-linh-vuc-bat-dong-san-147756.html",
+    "re_credit_total_tn": "https://baodautu.vn/tin-dung-bat-dong-san-doanh-nghiep-tang-vay-ca-nhan-thu-hep-d724045.html",
+    "interbank_overnight": "https://cafeland.vn/tin-tuc/lai-suat-qua-dem-tang-hang-chuc-lan-chi-sau-mot-ngay-155515.html"
+   },
+   "notes": "Policy: No SBV decision changing refinancing/rediscount after Decision 1123 (eff. 19/6/2023) was found; SBV statements say operating rates were kept unchanged. SBV (Q3/2026 press, 7/10/2026): \"tiếp tục giữ nguyên các mức lãi suất điều hành\" (no levels quoted). || Deposit — deposit_12m_state_detail: VCB 5.9% counter AND 5.9% online (vietbao 05/10/2026: October table unchanged from September). vietbao 02/10/2026: Agribank, VCB and VietinBank 5.9%, BIDV 6.8% (channel not stated; BIDV 6.8 is likely online). | deposit_12m_private_detail: No private-group average found for end-Sep 2026. Named banks (vietbao 02/10/2026, top of market only): Sacombank 7.5%, LPBank and SaigonBank 7.2%, Bac A Bank 7.1%, VCBNeo, MBV, PGBank and VIB 7.0%. MBS (macro report 13/11/2026) gives only changes: Tier1/Tier2 12m averages fell 11bp/12bp from end-Sep to end-Oct. | notes: DISAGREEMENT on VCB online: cafef 30/6/2026 had the Big4 online rate at 6.8%, while vietbao 5/10/2026 says VCB online is 5.9%. Either VCB cut online between July and September, or one source is wrong. The VNDirect Oct/Nov 2026 monetary reports could not be found on vietstock. A CSI-sourced macro report (vietstock 22490) says only that 12m averages are around 5.9–6.7% in Aug 2026 (bank-level range, not a group average). || Lending — avg_new_lending_rate_detail: No new-loans-only SBV average found. Proxy (new + outstanding, state + joint-stock banks): July 2026 8.3–10.5%/yr; August 2026 8.4–10.7%/yr, +0.2 pt m/m and ~+3 pt y/y (SBV). New deposit rates 6.38%/yr at 20/09/2026, +1.15 pt vs end-2025 (Znews 07/10/2026). The September SBV range was not found. | notes: Promo data is October 2026 (just after quarter-end). || Credit — credit_growth_detail: to 30/9/2026, +11.59% vs end-2025, ~20.75 triệu tỷ (+16.69% y/y) | re_credit_asof: NOT quarter-end: 31/8/2026 | notes: 31/8/2026 (Dep. Gov. Nguyễn Ngọc Cảnh): total 5.21 triệu tỷ +9.49% vs end-2025 (25.39% of credit); business 2.59 +19.59%; consumer/self-use 2.61 +1.02%. Also https://thoibaotaichinhvietnam.vn/chu-dong-dieu-tiet-van-tin-dung-bat-dong-san-206058-206058.html || Interbank — interbank_detail: 7% on 30/9/2026, from 0.2% on 29/9 (lowest in >4 years / since early 2024); 21/9 7%, 24/9 1%, 28/9 0.5%. | notes: Confirmed by nguoiquansat 1/10/2026."
+  },
+  {
+   "period": "2026-12-31",
+   "refinancing_rate": 4.5,
+   "rediscount_rate": 3.0,
+   "deposit_12m_state": 5.4,
+   "deposit_12m_private": 6.19,
+   "avg_new_lending_rate": null,
+   "mortgage_promo_range": "Late Nov/early Dec 2026 (cafef 02/12/2026): VietinBank 5.8% (12m), 6.5% (24m), 7.3% (36m); Vietcombank 9% for the first 12m (Nhà Mới An Cư); BIDV 9% (12m), 9.5% (18m), 10% (24m); Agribank general medium/long-term from 7.8% (under-35: 6.5% for 5y); Sacombank from 10.35%. DKRA: 12m fixed at 11 big banks 9.5–12% (VOV 30/11/2026).",
+   "mortgage_floating_range": "13–16% (DXS-FERI, VOV 30/11/2026); VNDirect (23/11/2026): retail floating 12–14%, up to 16–17% for some post-promo mortgages in October; SSI Research: 12–14% (VnBusiness 20/11/2026). Techcombank notified some borrowers of a reset from 11.9% to 16% from 16/01/2027. Sacombank: base + 1.5–2% to month 60.",
+   "interbank_overnight": 6.1,
+   "interbank_overnight_q_avg": null,
+   "credit_growth_ytd": 11.94,
+   "credit_target": 15,
+   "re_credit_total_tn": null,
+   "re_credit_business_tn": null,
+   "re_credit_home_tn": null,
+   "sources": {
+    "refinancing_rate": "https://vietnamfinance.vn/pho-thong-doc-nhnn-toc-do-tang-lai-suat-dang-cham-lai-d151713.html",
+    "rediscount_rate": "https://vietnamfinance.vn/pho-thong-doc-nhnn-toc-do-tang-lai-suat-dang-cham-lai-d151713.html",
+    "deposit_12m_state": "https://www.vietcombank.com.vn/api/interestrates?accountType=Personal ; https://vietbao.vn/lai-suat-huy-dong-ngay-04122026-tai-cac-ngan-hang-618025.html",
+    "deposit_12m_private": "https://vietbao.vn/lai-suat-huy-dong-ngay-04122026-tai-cac-ngan-hang-618025.html",
+    "avg_new_lending_rate": "https://nhandan.vn/quyet-liet-cac-giai-phap-giam-mat-bang-lai-suat-post1000168.html | https://vnbusiness.vn/4-ngan-hang-co-lai-suat-cho-vay-binh-quan-tren-11nam-trong-thang-10.html",
+    "mortgage_promo_range": "https://cafef.vn/lai-suat-cho-vay-mua-nha-cuoi-nam-the-nao-188261202121137204.chn | https://vov.vn/kinh-te/lai-suat-huy-dong-giam-vi-sao-lai-vay-mua-nha-chua-giam-post1354004.vov",
+    "mortgage_floating_range": "https://vov.vn/kinh-te/lai-suat-huy-dong-giam-vi-sao-lai-vay-mua-nha-chua-giam-post1354004.vov | https://vnbusiness.vn/4-ngan-hang-co-lai-suat-cho-vay-binh-quan-tren-11nam-trong-thang-10.html | https://cafef.vn/lai-suat-cho-vay-mua-nha-cuoi-nam-the-nao-188261202121137204.chn",
+    "credit_growth_ytd": "https://vietnamfinance.vn/ngan-hang-cho-vay-208-trieu-ty-dong-hon-77-von-vao-san-xuat-kinh-doanh-d153033.html",
+    "credit_growth_ytd_alt": "https://vnba.org.vn/vi/thong-doc-ngan-hang-nha-nuoc-pham-duc-an-tra-loi-kien-nghi-cua-dai-bieu-quoc-hoi-ve-linh-vuc-ngan-hang-24118.htm",
+    "credit_target": "https://cafeland.vn/tin-tuc/tang-truong-tin-dung-nam-2026-du-kien-15-yeu-cau-kiem-soat-chat-linh-vuc-bat-dong-san-147756.html",
+    "re_credit_total_tn": null,
+    "interbank_overnight": "https://thitruongtaichinhtiente.vn/ty-gia-va-lai-suat-lien-ngan-hang-nhich-tang-87398.html"
+   },
+   "notes": "Q4/2026 in progress: values are the latest available as of 2026-12-04, not quarter-end. || Policy: No SBV decision changing refinancing/rediscount after Decision 1123 (eff. 19/6/2023) was found; SBV statements say operating rates were kept unchanged. SBV (Q3/2026 press, 7/10/2026): \"tiếp tục giữ nguyên các mức lãi suất điều hành\" (no levels quoted). || Deposit — deposit_12m_state_detail: VCB official API (UpdatedDate 2026-12-04): 12 months 5.4% for Savings (counter), FixedDeposit and Online alike. vietbao 04/12/2026 (counter): Agribank, BIDV, VCB and VietinBank all 5.4%. vietbao 03/11/2026: VCB 5.4% counter, VietinBank 5.4%, Agribank 5.4%. | deposit_12m_private_detail: SIMPLE MEAN of 5 named banks (counter, vietbao 04/12/2026), NOT a published average: VPBank 6.9%, PGBank 6.2%, LPBank 6.1%, ABBANK 6.05%, NCB 5.7% (midpoint of that range = 6.3%). Online rates are higher (vietbao 03/11/2026: MBV, PGBank, Sacombank and VIB 7.0%; BVBank 6.9%; LPBank, VPBank and Saigonbank 6.7%; Techcombank 6.65%). | notes: Latest available is 4/12/2026. Big4 12m fell from 5.9 to 5.4 in October 2026 'sau chỉ đạo của Chính phủ'. A CSI-sourced macro report (vietstock 23057, Oct 2026) puts 12m averages at around 5.4–6.2%. MBS 13/11/2026: the market average 12m rate at end-Oct was -11.5bp m/m; MBS expects a further 20–30bp fall by year-end. The private figure is weak: 5 hand-picked banks. || Lending — avg_new_lending_rate_detail: Latest (early Dec 2026). No system level found. SBV: in late October 2026, average new-loan rates fell ~0.2–0.5 pt vs mid-October (Nhân Dân 04/11/2026). Bank-level October 2026 averages for new loans: VietinBank 6.1%, BIDV 7.86%, Agribank 8.45%, OCB 11.63%, GPBank 11.26%, Techcombank 11.15%, Vikki 11.06% (VnBusiness 20/11/2026). | notes: Quarter not finished. VietinBank's 5.8% and Agribank's youth package are outliers against the ~9–11.5% big-bank promo range. || Credit — credit_growth_detail: LATEST, NOT quarter-end: as of 26/10/2026, +11.94% vs end-2025, ~20.8 triệu tỷ (+16.25% y/y). Governor told the National Assembly on 31/10/2026 'khoảng 12,27%' (single snippet, date basis unverified); cafef quotes 12.2% from the Governor's report. No end-Nov 2026 figure found. | notes: cafef (17/11/2026) cites RE credit +9.8% vs overall 12.2% (date not stated): https://cafef.vn/hon-20-trieu-ty-dong-dang-rot-vao-linh-vuc-nao-188261117142814723.chn || Interbank — interbank_detail: Latest: 6.10% on 27/11/2026 (+0.80pt w/w); SBV net-injected >120,000bn VND that week; interbank USD/VND 25,855. VDSC: ~5.4% on last November session with record ~1.03 quadrillion VND overnight volume (not opened). 4.47% on 18/11/2026. | notes: Q4 in progress."
+  }
+ ],
+ "re_credit_datapoints": [
+  {
+   "asof": "2022-05-31",
+   "total_tn": 2330,
+   "business_tn": 786,
+   "home_tn": 1550,
+   "source": "https://www.tinnhanhchungkhoan.vn/tinh-den-3152022-du-no-tin-dung-doi-voi-linh-vuc-bat-dong-san-la-233-trieu-ty-dong-post301697.html",
+   "note": "Governor Nguyễn Thị Hồng. Total +12.31% vs end-2021 (20.66% of credit); business 'hơn 786 nghìn tỷ' +8.4% (33.7%); self-use 1.55 triệu tỷ +14.41% (66.3%)."
+  },
+  {
+   "asof": "2022-06 (end-June)",
+   "total_tn": 2360,
+   "business_tn": null,
+   "home_tn": null,
+   "source": "https://www.div.gov.vn/kiem-soat-tin-dung-chay-vao-linh-vuc-bat-dong-san",
+   "note": "'trên 2,36 triệu tỷ', +14.07% vs end-2021; business 33% (+8.19%), self-use 67% (+17.2%)."
+  },
+  {
+   "asof": "2022 year-end",
+   "total_tn": 2580,
+   "business_tn": null,
+   "home_tn": null,
+   "source": "https://tapchinganhang.gov.vn/tin-dung-va-chinh-sach-tin-dung-bat-dong-san-trong-boi-canh-moi-10363.html",
+   "note": "'khoảng 2,58 triệu tỉ', 21.2% of total credit, growth >24%."
+  },
+  {
+   "asof": "2023-09-30",
+   "total_tn": 2740,
+   "business_tn": null,
+   "home_tn": null,
+   "source": "https://thitruongtaichinhtiente.vn/tin-dung-bat-dong-san-chiem-21-46-tong-du-no-doi-voi-nen-kinh-te-52314.html",
+   "note": "+6.04% vs 31/12/2022, 21.46% of credit; business 36% / consumer-self-use 64%."
+  },
+  {
+   "asof": "2023-12-31",
+   "total_tn": 2880,
+   "business_tn": 1090,
+   "home_tn": 1790,
+   "source": "https://baodautu.vn/tin-dung-bat-dong-san-tang-trong-quy-dau-nam-2024-d215233.html",
+   "note": "'khoảng'. Conflicting SBV quote of ~2.75 triệu tỷ (+6.75%) exists (not fetched). Business +35.38% in 2023 per https://baodautu.vn/von-cho-bat-dong-san-ca-tin-dung-lan-trai-phieu-con-tiem-an-nhieu-rui-ro-d228439.html"
+  },
+  {
+   "asof": "2024-02-29",
+   "total_tn": null,
+   "business_tn": 1114,
+   "home_tn": null,
+   "source": "https://baodautu.vn/tin-dung-bat-dong-san-tang-trong-quy-dau-nam-2024-d215233.html",
+   "note": "'gần 1,114 triệu tỷ', +1.86% vs end-2023."
+  },
+  {
+   "asof": "2024 (Governor statement reported 28/10/2024; as-of not stated)",
+   "total_tn": 3150,
+   "business_tn": null,
+   "home_tn": null,
+   "source": "https://vtcnews.vn/du-no-tin-dung-bat-dong-san-chiem-tren-20-tong-du-no-chung-cua-nen-kinh-te-ar904428.html",
+   "note": "'khoảng trên 20%' of credit. End-Sep 2024: total +9.15% YTD, business +16%, consumer +4.62%, business share ~40%."
+  },
+  {
+   "asof": "2024 year-end",
+   "total_tn": 3350,
+   "business_tn": null,
+   "home_tn": null,
+   "source": "https://www.dnse.com.vn/senses/tin-tuc/mot-thap-ky-tin-dung-bds-lien-tuc-tang-manh-va-phep-thu-trong-2026-35183615",
+   "note": "'khoảng 3,35 triệu tỷ', 22%. Conflicts with ≈3,489 implied by SBV 31/7/2025 growth (+16.95%)."
+  },
+  {
+   "asof": "Q1/2025",
+   "total_tn": null,
+   "business_tn": 1500,
+   "home_tn": null,
+   "source": "https://baodautu.vn/du-no-tin-dung-kinh-doanh-bat-dong-san-cham-muc-2-trieu-ty-dong-d492797.html",
+   "note": "Bộ Xây dựng, rounded '1,5 triệu tỷ'."
+  },
+  {
+   "asof": "2025-07-31",
+   "total_tn": 4080,
+   "business_tn": 1790,
+   "home_tn": 2280,
+   "source": "https://diendandoanhnghiep.vn/du-no-tin-dung-bat-dong-san-tang-manh-10161011.html",
+   "note": "SBV: total 4.08 triệu tỷ +16.95% vs 31/12/2024 (23.68%, NPL 2.43%); business 1.79 +23.87% (43.98%). Consumer 2.28 +12.4% and total 'hơn 4,1 triệu tỷ, +17%' per https://nguoiquansat.vn/du-no-tin-dung-bds-dat-hon-4-1-trieu-ty-dong-tang-17-so-voi-cuoi-nam-2024-244805.html"
+  },
+  {
+   "asof": "2025-11-30",
+   "total_tn": 4500,
+   "business_tn": 2000,
+   "home_tn": null,
+   "source": "https://www.dnse.com.vn/senses/tin-tuc/mot-thap-ky-tin-dung-bds-lien-tuc-tang-manh-va-phep-thu-trong-2026-35183615",
+   "note": "Total 'khoảng 4,5 triệu tỷ' (24.8%); business 'cán mốc 2 triệu tỷ' at 30/11/2025 per Bộ Xây dựng: https://baodautu.vn/du-no-tin-dung-kinh-doanh-bat-dong-san-cham-muc-2-trieu-ty-dong-d492797.html"
+  },
+  {
+   "asof": "2026-03-31 (derived)",
+   "total_tn": null,
+   "business_tn": 2235,
+   "home_tn": null,
+   "source": "https://tienphong.vn/ngan-hang-cho-vay-bat-dong-san-hon-25-trieu-ty-dong-trong-6-thang-post1869782.tpo",
+   "note": "DERIVED: Q2 increase 284,073 bn = 12.71% ⇒ end-March ≈ 2,235 tn. A snippet dates 2.235 triệu tỷ to end-Feb 2026."
+  },
+  {
+   "asof": "2026-06-30",
+   "total_tn": 5140,
+   "business_tn": 2500,
+   "home_tn": null,
+   "source": "https://theleader.vn/thi-truong-van-khat-von-du-tin-dung-bat-dong-san-tang-manh-d47334.html",
+   "note": "Total 'khoảng 5,14 triệu tỷ' +8.3% vs end-2025; business 'hơn 2,5 triệu tỷ' (lower bound) per https://tienphong.vn/ngan-hang-cho-vay-bat-dong-san-hon-25-trieu-ty-dong-trong-6-thang-post1869782.tpo"
+  },
+  {
+   "asof": "2026-08-31",
+   "total_tn": 5210,
+   "business_tn": 2590,
+   "home_tn": 2610,
+   "source": "https://baodautu.vn/tin-dung-bat-dong-san-doanh-nghiep-tang-vay-ca-nhan-thu-hep-d724045.html",
+   "note": "Total +9.49% vs end-2025 (25.39%); business +19.59%; consumer/self-use +1.02%."
+  }
+ ],
+ "events": [
+  {
+   "date": "2022 (Jan)",
+   "event": "Directive 01/CT-NHNN: 2022 system credit growth target ~14%",
+   "source": "https://div.gov.vn/ngan-hang-nha-nuoc-dieu-chinh-room-tin-dung-cho-mot-so-ngan-hang",
+   "from": "credit"
+  },
+  {
+   "date": "2022 (Jan–Nov)",
+   "event": "Lending and deposit rates rose through 2022: over 11 months, average lending +1.21 pt and deposit +1.19 pt vs end-2021 (SBV deputy governor).",
+   "source": "https://sbv.gov.vn/en/w/sbv560214",
+   "from": "lending"
+  },
+  {
+   "date": "2022-07 (mid)",
+   "event": "Several banks raised home-loan rates (Shinhan 6.2→8.2% first year, UOB 6.49→7.69%).",
+   "source": "https://cafef.vn/nhieu-ngan-hang-dieu-chinh-tang-lai-suat-cho-vay-mua-nha-20220714224618572.chn",
+   "from": "lending"
+  },
+  {
+   "date": "2022-09 (article 07/09/2022)",
+   "event": "SBV raises 2022 credit quotas for banks that requested it, based on ratings (amounts not disclosed)",
+   "source": "https://div.gov.vn/ngan-hang-nha-nuoc-dieu-chinh-room-tin-dung-cho-mot-so-ngan-hang",
+   "from": "credit"
+  },
+  {
+   "date": "2022-09-23",
+   "event": "SBV raises refinancing 4.0->5.0%, rediscount 2.5->3.5%, 1-6m deposit cap +1pt to 5% (Decisions 1606/1607).",
+   "source": "https://nhadautu.vn/ngan-hang-nha-nuoc-tang-1-lai-suat-dieu-hanh-d69743.html"
+  },
+  {
+   "date": "2022-09-23",
+   "event": "SBV raised policy rates and the deposit-rate cap for terms under 6 months (levels 4%->5% not stated in the fetched page)",
+   "source": "https://thitruongtaichinhtiente.vn/print/42515.html",
+   "from": "deposit"
+  },
+  {
+   "date": "2022-10-05",
+   "event": "Interbank overnight rate hits ~8.44%, highest since 2012, amid SCB run and FX pressure.",
+   "source": "https://vtcnews.vn/lai-suat-vay-qua-dem-vuot-8-4-nam-ar705570.html",
+   "from": "interbank"
+  },
+  {
+   "date": "2022-10-25",
+   "event": "Second hike: refinancing 5.0->6.0%, rediscount 3.5->4.5%, <6m deposit cap to 6% (Decision 1809). Interbank overnight hit ~8.4% on 5/10/2022 amid SCB run/FX pressure.",
+   "source": "https://lsvn.vn/ngan-hang-nha-nuoc-tiep-tuc-tang-lai-suat-dieu-hanh-them-1-tu-ngay-25101666668172-a125550.html"
+  },
+  {
+   "date": "2022-10-25",
+   "event": "SBV raised the cap on 1-month to <6-month deposits by 1pp to 6%/yr effective 25/10/2022",
+   "source": "https://thitruongtaichinhtiente.vn/print/42920.html",
+   "from": "deposit"
+  },
+  {
+   "date": "2022-12 (early Dec)",
+   "event": "Second 2022 room loosening; effective system ceiling ~15.5-16% (per search snippets)",
+   "source": "https://thoibaotaichinhvietnam.vn/tin-dung-nam-2022-dat-tang-truong-145-119827.html",
+   "from": "credit"
+  },
+  {
+   "date": "2023 full year",
+   "event": "SBV: new-transaction deposit and lending rates fell by more than 2.5 pt vs end-2022 (new lending 6.7% at 20/12/2023).",
+   "source": "https://sbv.gov.vn/en/w/sbv595011",
+   "from": "lending"
+  },
+  {
+   "date": "2023-01",
+   "event": "16 credit institutions committed to lending-rate cuts of 0.5–2%/yr (HDBank up to 3.5%); experts said most average rates were still >10%.",
+   "source": "https://cafef.vn/lai-suat-vay-mua-nha-dau-nam-2023-dang-thap-hay-cao-20230126125101943.chn",
+   "from": "lending"
+  },
+  {
+   "date": "2023-03-15",
+   "event": "First cut: rediscount 4.5->3.5% (Decision 313); refinancing unchanged at 6%.",
+   "source": "https://vnba.org.vn/vi/ngan-hang-nha-nuoc-viet-nam-giam-lai-suat-dieu-hanh-tu-ngay-15-3-2023-9790.htm"
+  },
+  {
+   "date": "2023-03-15 / 2023-05-25",
+   "event": "SBV policy-rate cuts (the 15/3/2023 change is referenced; 25/5 = a further 0.5-pt cut, the third in <3 months).",
+   "source": "https://www.div.gov.vn/ngan-hang-thuong-mai-tiep-tuc-giam-lai-suat-dong-hanh-cung-doanh-nghiep | https://nguoiquansat.vn/lai-suat-cho-vay-mua-nha-thang-6-2023-tiep-tuc-ha-nhiet-80221.html",
+   "from": "lending"
+  },
+  {
+   "date": "2023-04-03",
+   "event": "Refinancing 6.0->5.5%; <1m deposit cap 1.0->0.5%; 1-6m cap 6.0->5.5%; priority short-term lending cap 5.0->4.5%.",
+   "source": "https://nhandan.vn/post-745733.html"
+  },
+  {
+   "date": "2023-04-03",
+   "event": "SBV Decision 575/QD-NHNN: cap on 1-<6-month VND deposits cut 6.0% -> 5.5% (PCFs/MFIs 6.0%); demand/<1-month cap 1.0% -> 0.5%. Replaces Decision 1812/QD-NHNN of 24/10/2022.",
+   "source": "https://english.luatvietnam.vn/decision-no-575-qd-nhnn-on-the-maximum-interest-rate-applicable-to-deposits-in-vietnamese-dong-of-o-248106-doc1.html",
+   "from": "deposit"
+  },
+  {
+   "date": "2023-04-23",
+   "event": "Circular 02/2023/TT-NHNN: loan restructuring keeping debt group (incl. RE borrowers); originally to 30/6/2024",
+   "source": "https://www.tinnhanhchungkhoan.vn/6-thang-dau-nam-2023-tong-du-no-duoc-co-cau-giu-nguyen-nhom-theo-thong-tu-02-la-gan-62500-ty-dong-post325791.html",
+   "from": "credit"
+  },
+  {
+   "date": "2023-05-25",
+   "event": "Refinancing 5.5->5.0%; overnight 6.0->5.5%; 1-6m deposit cap 5.5->5.0% (Decisions 950/951).",
+   "source": "https://div.gov.vn/nhnn-tiep-tuc-ha-lai-suat-dieu-hanh-lan-thu-3-lien-tiep"
+  },
+  {
+   "date": "2023-05-25",
+   "event": "SBV Decision 951/QD-NHNN (dated 23/5/2023): cap on 1-<6-month deposits 5.5% -> 5.0% (PCFs/MFIs 6.0% -> 5.5%); <1 month stays 0.5%.",
+   "source": "https://thoibaotaichinhvietnam.vn/ngan-hang-nha-nuoc-ha-lai-suat-tai-cap-von-va-tran-lai-suat-tien-gui-128508.html",
+   "from": "deposit"
+  },
+  {
+   "date": "2023-06-19",
+   "event": "Refinancing 5.0->4.5%, rediscount 3.5->3.0% (Decision 1123); 1-6m deposit cap to 4.75%. Last policy-rate change found through 12/2026.",
+   "source": "https://div.gov.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-lan-thu-4-trong-nam-2023"
+  },
+  {
+   "date": "2023-06-19",
+   "event": "SBV Decision 1124/QD-NHNN: cap on 1-<6-month deposits 5.0% -> 4.75% (PCFs/MFIs 5.5% -> 5.25%); <1 month stays 0.5%. Replaces 951/QD-NHNN.",
+   "source": "https://luatvietnam.vn/tin-van-ban-moi/loat-lai-suat-ngan-hang-tiep-tuc-giam-tu-19-6-2023-186-94433-article.html",
+   "from": "deposit"
+  },
+  {
+   "date": "2023-06-28",
+   "event": "Circular 06/2023/TT-NHNN amending Circular 39/2016 on lending (restrictions incl. lending to repay other loans)",
+   "source": "https://www.tinnhanhchungkhoan.vn/6-thang-dau-nam-2023-tong-du-no-duoc-co-cau-giu-nguyen-nhom-theo-thong-tu-02-la-gan-62500-ty-dong-post325791.html",
+   "from": "credit"
+  },
+  {
+   "date": "2023-07-11",
+   "event": "SBV cuts 2023 system credit target from 14-15% to ~14%",
+   "source": "https://www.div.gov.vn/ngan-hang-nha-nuoc-dieu-chinh-chi-tieu-tang-truong-tin-dung-khoang-14",
+   "from": "credit"
+  },
+  {
+   "date": "2024",
+   "event": "Home-loan promo rates bottomed around 5–7% (BIDV 5% 6m HN/HCMC); new-loan average fell to ~6.2–6.65%.",
+   "source": "https://cafef.vn/lai-suat-cho-vay-mua-nha-thap-nhat-tu-truoc-den-nay-188241013155103933.chn",
+   "from": "lending"
+  },
+  {
+   "date": "2024",
+   "event": "2024 system credit target 15% (achieved 15.08%)",
+   "source": "https://www.sggp.org.vn/tang-truong-tin-dung-nam-2024-dat-1508-vuot-chi-tieu-de-ra-post776701.html",
+   "from": "credit"
+  },
+  {
+   "date": "2024-03-11",
+   "event": "SBV reopens T-bill issuance (28d at 1.4%) to drain liquidity and support VND; overnight rate rises from ~0.1-0.3% to 4.59% by 3/4/2024.",
+   "source": "https://stockbiz.vn/tin-tuc/vi-sao-nhnn-tam-dung-phat-hanh-tin-phieu-chuyen-sang-bom-thanh-khoan-tren-kenh-omo/24428291",
+   "from": "interbank"
+  },
+  {
+   "date": "2024-04-05",
+   "event": "SBV says it will consider a 6-month extension of Circular 02/2023 beyond 30/6/2024 (extension to 31/12/2024 later issued as Circular 06/2024 — not verified by fetch)",
+   "source": "https://baodautu.vn/pho-thong-doc-dao-minh-tu-ngan-hang-nha-nuoc-se-xem-xet-gia-han-thong-tu-02-d212412.html",
+   "from": "credit"
+  },
+  {
+   "date": "2024-06-28",
+   "event": "Not a deposit-cap change. By 28/06/2024 the SBV had raised its OMO rate to 4.5% (from 4.0% at the start of 2024) and its T-bill rate to 4.5% (from 3.9%). The refinancing (4.5%) and rediscount (3.0%) rates were unchanged in H1 2024.",
+   "source": "https://www.vndirect.com.vn/vndirect-resource/nextcom/attachment/2024-07-16/BCCL6T24_2024.07.16.pdf",
+   "from": "deposit"
+  },
+  {
+   "date": "2025",
+   "event": "2025 system credit target ~16% (outcome ~19%)",
+   "source": "https://www.sggp.org.vn/tang-truong-tin-dung-nam-2025-dat-gan-18-post831122.html",
+   "from": "credit"
+  },
+  {
+   "date": "2025-02 to 2025-05",
+   "event": "Banks launched under-35 home-loan packages (SHB from 3.99%, ACB 5.5%; Big4: VCB 5.2%, VietinBank 5.6%, Agribank/BIDV 5.5% fixed 3y; BIDV up to 40y, 5y principal grace).",
+   "source": "https://cafef.vn/lai-suat-cho-vay-mua-nha-tai-vietcombank-vietinbank-agribank-bidv-thap-nhat-bao-nhieu-188250520101155192.chn",
+   "from": "lending"
+  },
+  {
+   "date": "2025-02-24",
+   "event": "Công điện 19/CĐ-TTg (PM directive) asks banks to cut rates. Many commercial banks then cut deposit rates by 0.1–1pt; the state-owned group kept its rates stable.",
+   "source": "https://finance.vietstock.vn/downloadedoc/16220",
+   "from": "deposit"
+  },
+  {
+   "date": "2025-03-27",
+   "event": "Agribank cuts 1–2 month rates (2.2 to 2.1%) and 3–5 month rates (2.5 to 2.4%). It is the third state-owned bank to cut after the government directive; 6 months and longer unchanged.",
+   "source": "https://cafef.vn/mot-ngan-hang-trong-big-4-bat-ngo-ha-lai-suat-tien-gui-tiet-kiem-188250328143514819.chn",
+   "from": "deposit"
+  },
+  {
+   "date": "2025-12 / 2026-01",
+   "event": "Tightening starts: new-loan average rose to 6.96% (Nov 2025); 16 of 21 joint-stock banks raised average lending rates in Jan 2026; Directive 01/CT-NHNN (2026) is cited.",
+   "source": "https://theleader.vn/lai-suat-cho-vay-moi-cham-muc-696-nam-d43737.html | https://vcci.com.vn/tin-tuc/lai-suat-cho-vay-tang-manh",
+   "from": "lending"
+  },
+  {
+   "date": "2025-12 to 2026-01",
+   "event": "Deposit-rate race: ~27 banks raise deposit rates in 12/2025; Big4 raise 12m rates on 7/1/2026 (Agribank/VietinBank/BIDV 5.3%, VCB 5.2%). System LDR ~111% at end-2025; interbank 7.5-7.8% near year-end.",
+   "source": "https://baolamdong.vn/print/416656.html ; https://vcci.com.vn/tin-tuc/khi-tien-khong-con-re"
+  },
+  {
+   "date": "2025-12-31",
+   "event": "SBV policy rates unchanged throughout 2025: rediscount 3.0%, refinancing 4.5%. A CSI-sourced report expects them unchanged through end-2026. No 2025–2026 policy-rate change and no change to the <6-month deposit cap was found in any fetched source.",
+   "source": "https://finance.vietstock.vn/downloadedoc/23057",
+   "from": "deposit"
+  },
+  {
+   "date": "2025-12-31",
+   "event": "SBV notice of 2026 credit-quota principles: target ~15% (adjustable), quotas from 2024 rating score (Circular 52/2018) × common coefficient; tight control of RE / risky sectors",
+   "source": "https://cafeland.vn/tin-tuc/tang-truong-tin-dung-nam-2026-du-kien-15-yeu-cau-kiem-soat-chat-linh-vuc-bat-dong-san-147756.html",
+   "from": "credit"
+  },
+  {
+   "date": "2025-12-31",
+   "event": "Year-end liquidity squeeze: overnight 8.7%, 1-2w ~9.1-9.2%; SBV injects via OMO; since late 2025 SBV runs 1-2 week FX/VND swaps.",
+   "source": "https://nguoiquansat.vn/lai-suat-qua-dem-vot-len-8-7-cao-nhat-1-nam-qua-264720.html",
+   "from": "interbank"
+  },
+  {
+   "date": "2026",
+   "event": "2026 RE cap: each bank's RE credit growth must not exceed its own overall credit growth, with exemptions for priority segments (social housing, industrial parks etc.); document number not identified",
+   "source": "https://thoibaotaichinhvietnam.vn/chu-dong-dieu-tiet-van-tin-dung-bat-dong-san-206058-206058.html",
+   "from": "credit"
+  },
+  {
+   "date": "2026-01-09",
+   "event": "2026 credit growth target ~15% (down from ~19% actual 2025); real-estate credit to be tightly controlled.",
+   "source": "https://sbv.gov.vn/en/w/%C4%91i%E1%BB%81u-h%C3%A0nh-ch%C3%ADnh-s%C3%A1ch-ti%E1%BB%81n-t%E1%BB%87-ti%E1%BA%BFp-t%E1%BB%A5c-h%C3%B3a-gi%E1%BA%A3i-th%C3%A0nh-c%C3%B4ng-nhi%E1%BB%81u-th%C3%A1ch-th%E1%BB%A9c-1"
+  },
+  {
+   "date": "2026-01-09",
+   "event": "Directive 01/CT-NHNN 2026: credit ~15%, quota assigned once and monitored quarterly; Q1 growth ≤25% of annual quota (snippet); control RE credit",
+   "source": "https://sbv.gov.vn/en/w/chi-thi-01-ctnhnn-ngay-09/01/2026",
+   "from": "credit"
+  },
+  {
+   "date": "2026-03-28",
+   "event": "All Big4 (VCB, BIDV, VietinBank, Agribank) have raised 12–18 month counter rates to 5.9% and 24-month to 6.5%, up from 5.2–5.3%.",
+   "source": "https://cafef.vn/lai-suat-tiet-kiem-tai-agribank-vietcombank-bidv-vietinbank-tang-manh-ky-han-nao-co-lai-suat-cao-nhat-188260328084734077.chn",
+   "from": "deposit"
+  },
+  {
+   "date": "2026-03-30",
+   "event": "SBV Official Letter 2342/NHNN-CSTT asks banks to stabilise lending rates; 9/4/2026 Governor meeting -> 26 banks cut listed deposit rates 0.1-0.5pt (6m+ terms).",
+   "source": "https://sbv.gov.vn/en/w/%C4%91i%E1%BB%81u-h%C3%A0nh-ch%C3%ADnh-s%C3%A1ch-ti%E1%BB%81n-t%E1%BB%87-ti%E1%BA%BFp-t%E1%BB%A5c-h%C3%B3a-gi%E1%BA%A3i-th%C3%A0nh-c%C3%B4ng-nhi%E1%BB%81u-th%C3%A1ch-th%E1%BB%A9c-1"
+  },
+  {
+   "date": "2026-03-30",
+   "event": "SBV issues a công văn asking credit institutions to stabilise interest rates and not disturb the rate level. It will monitor deposit and lending rates closely.",
+   "source": "https://finance.vietstock.vn/downloadedoc/19753",
+   "from": "deposit"
+  },
+  {
+   "date": "2026-03-30",
+   "event": "Quarter-end spike: overnight 12% (reports of ~16% intraday).",
+   "source": "https://nguoiquansat.vn/ban-tin-tien-te-31-3-lai-suat-qua-dem-vot-len-12-nhnn-bom-rong-hon-14-000-ty-dong-282930.html",
+   "from": "interbank"
+  },
+  {
+   "date": "2026-03-31 (approx.)",
+   "event": "SBV dispatch asking credit institutions to stabilise market rates, comply with Directive 01/CT-NHNN, and keep publishing average lending rates. (A search summary gave the dispatch number as 2342/NHNN-CSTT; the fetched article did not show the number.)",
+   "source": "https://daibieunhandan.vn/ngan-hang-nha-nuoc-yeu-cau-to-chuc-tin-dung-on-dinh-lai-suat-tang-minh-bach-thong-tin-10411770.html",
+   "from": "lending"
+  },
+  {
+   "date": "2026-04-09",
+   "event": "SBV meeting with 46 major banks; nearly all agreed to cut 6–12m deposit rates by 0.1–1%/yr.",
+   "source": "https://nhadautu.vn/lai-suat-cho-vay-binh-quan-bat-dau-giam-nhe-d104890.html | https://tapchinganhang.gov.vn/nganh-ngan-hang-no-luc-giam-mat-bang-lai-suat-thi-truong-de-ho-tro-doanh-nghiep-va-nguoi-dan-17215.html",
+   "from": "lending"
+  },
+  {
+   "date": "2026-04-15",
+   "event": "(approx., 'đầu/giữa tháng 4') After an SBV–bank meeting, 46 banks commit to cutting deposit and lending rates. Mostly private banks cut 0.1–0.5pt from mid-April.",
+   "source": "https://www.vndirect.com.vn/cmsupload/beta/Labandautu_Thang-5.2026-final.pdf",
+   "from": "deposit"
+  },
+  {
+   "date": "2026-05-31",
+   "event": "(May 2026, exact date not stated) SBV issues công văn 4190/NHNN-CSTT, tightening rate discipline and inspecting 'hot' rate increases that go against its guidance.",
+   "source": "https://www.vndirect.com.vn/cmsupload/beta/Labandautu_Thang-6.2026-final.pdf",
+   "from": "deposit"
+  },
+  {
+   "date": "2026-06-01",
+   "event": "Interbank liquidity squeeze: overnight rate 10.66%, at times 11–13%.",
+   "source": "https://vietnamfinance.vn/thanh-khoan-cang-thang-lai-suat-chua-co-co-so-giam-nhanh-d146279.html",
+   "from": "lending"
+  },
+  {
+   "date": "2026-06-30",
+   "event": "Quarter-end spike: overnight 13% (VIRA).",
+   "source": "https://24hmoney.vn/news/lai-suat-lien-ngan-hang-len-13-c4a2801355.html",
+   "from": "interbank"
+  },
+  {
+   "date": "2026-07-31",
+   "event": "In July 2026 SBV widens OMO support to 42-, 63- and 91-day tenors (besides 7-day) and raises offer volumes after overnight interbank rates jump from ~0.5% to 6.3%.",
+   "source": "https://www.vndirect.com.vn/cmsupload/beta/Labandautu_Thang-8.2026.pdf",
+   "from": "deposit"
+  },
+  {
+   "date": "2026-09-20",
+   "event": "SBV: average rate on new deposits 6.38%, +1.15pt vs end-2025; \"pace of rate increases is slowing\". Policy rates still unchanged.",
+   "source": "https://vietnamfinance.vn/pho-thong-doc-nhnn-toc-do-tang-lai-suat-dang-cham-lai-d151713.html"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "Circular 50/2026/TT-NHNN on lending limits / LDR & liquidity (LDR cap reportedly raised to 95% per a snippet)",
+   "source": "https://thoibaotaichinhvietnam.vn/chu-dong-dieu-tiet-van-tin-dung-bat-dong-san-206058-206058.html",
+   "from": "credit"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "Overnight swings from 0.2% (29/9) to 7% (30/9).",
+   "source": "https://cafeland.vn/tin-tuc/lai-suat-qua-dem-tang-hang-chuc-lan-chi-sau-mot-ngay-155515.html",
+   "from": "interbank"
+  },
+  {
+   "date": "2026-10 to 2026-11",
+   "event": "SBV pushes rate cuts: all 46 banks cut listed deposit rates >=0.5pt (6m+) by the 4/11/2026 press briefing; new-deposit avg -0.4pt, new-loan avg -0.2-0.5pt in late Oct; >20 banks launch loan packages 1.5-2pt cheaper; 3/11/2026 SBV launches 6-month FX/VND swaps; 13/11 inspections of rate-cut compliance.",
+   "source": "https://nguoiquansat.vn/toan-bo-46-46-ngan-hang-da-dieu-chinh-giam-lai-suat-326243.html"
+  },
+  {
+   "date": "2026-10-18 / 2026-10-22",
+   "event": "SBV Dispatch 9608/NHNN-CSTT (18/10) and 9736/NHNN-CSTT (22/10): cut average new-transaction deposit rates (≥6m) by at least 0.5 pt vs 11–20/10/2026 baseline; cut lending rates in practice; noncompliance may cost credit-growth quota. (A search summary reported 1.5–2 pt lending cuts for production/priority sectors; not confirmed in the fetched text.)",
+   "source": "https://lsvn.vn/ngan-hang-nha-nuoc-tiep-tuc-chi-dao-giam-thuc-chat-lai-suat-a181292.html",
+   "from": "lending"
+  },
+  {
+   "date": "2026-10-31",
+   "event": "Deposit rates fall at most banks in October 2026 after a government directive to support growth. Big4 12m counter goes from 5.9% (5/10) to 5.4% (3/11); MBS: 11 of 16 tracked banks cut 10–70bp.",
+   "source": "https://finance.vietstock.vn/downloadedoc/23057 ; https://vietbao.vn/lai-suat-huy-dong-ngan-hang-nao-cao-nhat-thang-112026-614379.html ; https://finance.vietstock.vn/downloadedoc/23090",
+   "from": "deposit"
+  },
+  {
+   "date": "2026-11 (early)",
+   "event": "All 46 commercial banks cut listed ≥6m deposit rates (state banks 0.5, joint-stock 0.5–0.7 pt); new-loan rates down 0.2–0.5 pt vs mid-October; mortgage floating rates still 12–16%.",
+   "source": "https://nhandan.vn/quyet-liet-cac-giai-phap-giam-mat-bang-lai-suat-post1000168.html | https://vov.vn/kinh-te/lai-suat-huy-dong-giam-vi-sao-lai-vay-mua-nha-chua-giam-post1354004.vov",
+   "from": "lending"
+  },
+  {
+   "date": "2026-11-22",
+   "event": "Big4 12m listed deposit rate 5.4%; VPBank 6.9%, BacABank 6.6%, LPBank 6.1%, Techcombank 5.65%. Mortgage promos still ~9-10.8% (MB 9.8% 12m fixed). 10-month avg CPI +4.57%.",
+   "source": "https://vietbao.vn/lai-suat-ngan-hang-da-ha-toi-muc-nao-616748.html"
+  }
+ ],
+ "gaps": {
+  "lending": [
+   "No SBV new-loan level found for 2022 Q1–Q3 or 2022 Q4 (end-2022 only implied ~9.95–9.97).",
+   "No SBV new-loan-only level found for any 2026 quarter; only new+outstanding ranges by month.",
+   "2023-09 and 2025-03 have only partial SBV data (sub-ranges / change vs end of the year before).",
+   "The 120,000bn VND social-housing loan package was not researched/verified (search budget ran out).",
+   "Mortgage data is thin for Q1 and Q3 2022; floating rates are missing for Q3 2025.",
+   "SBV end-2023 and end-2024 bases conflict between statements (see notes)."
+  ],
+  "credit": [
+   "No SBV RE outstanding at quarter-ends 2022-Q1, 2022-Q3, 2023-Q1, 2023-Q2, 2024-Q1, 2024-Q2, 2025-Q2/Q3, 2025-Q4 (exact), 2026-Q1 total, 2026-Q4.",
+   "End-2024 RE total conflict: 3.35 (press estimate) vs ~3.49 implied by SBV 2025 growth rate.",
+   "End-2023 RE total conflict: 2.88 vs 2.75.",
+   "2022-Q3 credit growth has no 30/9 print (10.54% at 20/9).",
+   "No end-Nov 2026 credit growth figure found; latest verified 11.94% at 26/10/2026.",
+   "Decree on RE credit and Circular 06/2024 / 10/2023 dates not verified by fetch (search budget exhausted)."
+  ],
+  "interbank": [
+   "Q2/2022 overnight not found.",
+   "Several values are the nearest session/week rather than the quarter-end day (see notes).",
+   "No quarter averages collected (interbank_q_avg all null).",
+   "Built by the main agent after the dedicated interbank agent stalled; values checked against fetched pages except where notes say 'search excerpt'."
+  ]
+ }
+}

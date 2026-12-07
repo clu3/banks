@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nợ xấu 17 ngân hàng, Q1/2022 – Q3/2026</title>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<style>
+  :root {
+    --color-bg: #fbfaf7; --color-panel: #f1efe9; --color-fg: #1f1e1c; --color-fg-muted: #6b6862;
+    --color-border-line: #dedbd3; --color-bad: #c0392b; --color-ok: #2e7d32;
+    --cds-text-secondary: #6b6862; --cds-chart-axis: #bdb9b0; --cds-chart-grid: #e8e5de; --cds-chart-reference: #8a867e;
+    --cds-surface-popover: #ffffff; --cds-border: #dedbd3; --cds-shadow-popover: 0 4px 16px rgba(0,0,0,.12);
+    --c1: #1f1e1c; --c2: #2b6cb0; --c3: #dd6b20; --c4: #2f855a; --c5: #b83280; --c6: #805ad5; --c7: #b7791f; --c8: #0987a0;
+    --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 12px; --cds-gap-lg: 20px; --cds-gap-xl: 32px;
+    --cds-pad-xs: 4px; --cds-pad-sm: 8px; --cds-pad-lg: 16px; --cds-radius: 8px;
+    --cds-font-size-caption: 13px; --cds-font-size-body: 15px; --cds-font-size-heading: 19px; --cds-font-size-title: 30px;
+    --cds-font-weight-medium: 600;
+    --font-anthropic-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-anthropic-serif: Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-bg: #1c1b19; --color-panel: #272623; --color-fg: #ecebe7; --color-fg-muted: #a5a29b;
+      --color-border-line: #3a3935; --color-bad: #ef6b5b; --color-ok: #6cc070;
+      --cds-text-secondary: #a5a29b; --cds-chart-axis: #4a4843; --cds-chart-grid: #302f2b; --cds-chart-reference: #8a867e;
+      --cds-surface-popover: #2b2a27; --cds-border: #3a3935;
+      --c1: #f4f2ec; --c2: #63a4f0; --c3: #f6993f; --c4: #48bb78; --c5: #ed64a6; --c6: #a78bfa; --c7: #ecc94b; --c8: #4fd1c5;
+    }
+  }
+  body { margin: 0; background: var(--color-bg); }
+  .page { max-width: 1100px; margin: 0 auto; padding: 24px 20px 48px; }
+  .nav { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-bottom: 16px; display: flex; flex-wrap: wrap; gap: 4px 16px; }
+  .nav a { color: var(--color-fg); }
+  .dash-skeleton { opacity: .4; }
+  .nx { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .nx-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+  .nx-lead { font-size: var(--cds-font-size-body); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; max-width: 60em; line-height: 1.5; }
+  .nx-lead b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+  .nx-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-md); min-height: 96px; }
+  .nx-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+  .nx-card-name { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .nx-card-num { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; }
+  .nx-card-chg { font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .nx-bad { color: var(--color-bad); } .nx-ok { color: var(--color-ok); } .nx-muted { color: var(--color-fg-muted); }
+  .nx-sec h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+  .nx-sec p.nx-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-sm); max-width: 60em; line-height: 1.45; }
+  .nx-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--cds-gap-lg); }
+  .nx-grid h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+  .nx-chart { position: relative; min-height: 240px; }
+  .nx-chart.nx-small { min-height: 200px; }
+  .nx-chart svg { display: block; overflow: visible; }
+  .nx-chart .tick text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
+  .nx-chart .domain { stroke: var(--cds-chart-axis); }
+  .nx-chart .tick line { stroke: var(--cds-chart-grid); }
+  .nx-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: var(--cds-gap-xs); }
+  .nx-legend span::before { content: ''; display: inline-block; width: 10px; height: 3px; margin-right: 5px; vertical-align: middle; background: var(--sw); }
+  .nx-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm); font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; white-space: nowrap; z-index: 5; }
+  .nx-tip div { display: flex; justify-content: space-between; gap: var(--cds-gap-md); }
+  .nx-tip i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 4px; background: var(--sw); }
+  .nx-tablewrap { overflow-x: auto; }
+  .nx-table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-body); font-variant-numeric: tabular-nums; }
+  .nx-table th, .nx-table td { padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); text-align: right; white-space: nowrap; }
+  .nx-table th { font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .nx-table th:first-child, .nx-table td:first-child { text-align: left; }
+  .nx-err { color: var(--color-bad); font-size: var(--cds-font-size-caption); }
+  .nx details { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); max-width: 60em; line-height: 1.45; }
+  .nx details summary { cursor: pointer; color: var(--color-fg); font-size: var(--cds-font-size-body); }
+  .nx details li { margin: var(--cds-gap-xs) 0; }
+  .nx-pick { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); }
+  .nx-chip { font: inherit; font-size: var(--cds-font-size-caption); padding: 4px 10px; border-radius: 999px; border: 1px solid var(--color-border-line); background-color: var(--color-bg); color: var(--color-fg-muted); cursor: pointer; }
+  .nx-chip[aria-pressed="true"] { background-color: var(--color-panel); color: var(--color-fg); border-color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+  .nx-chip:disabled { opacity: 0.45; cursor: not-allowed; }
+  .nx-pick-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; }
+</style>
+</head>
+<body>
+<div class="page">
+<nav class="nav"><a href="./">← Trang chính</a><a href="rieng-le.html">Số riêng lẻ</a><a href="reports/hop-nhat/2026-Q3/loans.json">Dữ liệu (JSON)</a><a href="https://github.com/clu3/banks">GitHub</a></nav>
+<div class="nx">
+  <header id="top">
+    <h1 class="nx-title">Nợ xấu 17 ngân hàng, Q1/2022 – Q3/2026</h1>
+    <p class="nx-lead">Quý gần nhất (<b data-draw="lastq" class="dash-skeleton">—</b>): tỷ lệ nợ xấu cao nhất ở <b data-draw="hiname" class="dash-skeleton">—</b> (<b data-draw="hival" class="dash-skeleton">—</b>), thấp nhất ở <b data-draw="loname" class="dash-skeleton">—</b> (<b data-draw="loval" class="dash-skeleton">—</b>); <b data-draw="upcount" class="dash-skeleton">—</b>/<b data-draw="nbanks" class="dash-skeleton">—</b> ngân hàng có tỷ lệ cao hơn cùng kỳ năm trước. Gộp cả 17 ngân hàng: <b data-draw="allval" class="dash-skeleton">—</b>. Mười bốn ngân hàng cho vay kinh doanh bất động sản nhiều nhất, cùng VCB, BIDV, VietinBank để so sánh.</p>
+  </header>
+
+  <section class="nx-sec" id="pick">
+    <h2>Chọn ngân hàng để vẽ</h2>
+    <div class="nx-pick" role="group" aria-label="Ngân hàng hiển thị trên biểu đồ">
+      <button type="button" class="nx-chip" data-bank="ALL" aria-pressed="true">Gộp 17 NH</button>
+      <button type="button" class="nx-chip" data-bank="VPB" aria-pressed="true">VPBank</button>
+      <button type="button" class="nx-chip" data-bank="SHB" aria-pressed="true">SHB</button>
+      <button type="button" class="nx-chip" data-bank="TCB" aria-pressed="true">Techcombank</button>
+      <button type="button" class="nx-chip" data-bank="MBB" aria-pressed="true">MB</button>
+      <button type="button" class="nx-chip" data-bank="HDB" aria-pressed="true">HDBank</button>
+      <button type="button" class="nx-chip" data-bank="TPB" aria-pressed="false">TPBank</button>
+      <button type="button" class="nx-chip" data-bank="NAB" aria-pressed="false">Nam A Bank</button>
+      <button type="button" class="nx-chip" data-bank="VIB" aria-pressed="false">VIB</button>
+      <button type="button" class="nx-chip" data-bank="MSB" aria-pressed="false">MSB</button>
+      <button type="button" class="nx-chip" data-bank="BVB" aria-pressed="false">BVBank</button>
+      <button type="button" class="nx-chip" data-bank="ACB" aria-pressed="false">ACB</button>
+      <button type="button" class="nx-chip" data-bank="LPB" aria-pressed="false">LPBank</button>
+      <button type="button" class="nx-chip" data-bank="PGB" aria-pressed="false">PGBank</button>
+      <button type="button" class="nx-chip" data-bank="KLB" aria-pressed="false">KienlongBank</button>
+      <button type="button" class="nx-chip" data-bank="VCB" aria-pressed="false">Vietcombank</button>
+      <button type="button" class="nx-chip" data-bank="BID" aria-pressed="false">BIDV</button>
+      <button type="button" class="nx-chip" data-bank="CTG" aria-pressed="false">VietinBank</button>
+    </div>
+    <p class="nx-pick-note">Xếp theo dư nợ kinh doanh bất động sản Q3/2026, lớn nhất trước. Mặc định chọn đường "Gộp 17 NH" (cộng số của cả 17 ngân hàng rồi mới tính tỷ lệ) và 5 ngân hàng đầu. Chọn tối đa 6 ngân hàng cùng lúc để các đường không trùng màu; khi đã đủ 6, các nút còn lại bị khoá cho tới khi bỏ chọn một ngân hàng.</p>
+  </section>
+
+  <div id="cards" class="nx-cards dash-skeleton" data-draw="cards"></div>
+
+  <section class="nx-sec" id="npl">
+    <h2>Tỷ lệ nợ xấu (nhóm 3–5 / tổng dư nợ)</h2>
+    <p class="nx-note">Quý 4 năm nào cũng giảm rồi quý 1 tăng lại: cuối năm là mùa xử lý nợ bằng dự phòng, nên so sánh cùng quý giữa các năm.</p>
+    <div class="nx-chart dash-skeleton" data-draw="line" data-metric="npl_pct"></div>
+  </section>
+
+  <section class="nx-sec" id="groups">
+    <h2>Từng nhóm nợ (% tổng dư nợ)</h2>
+    <p class="nx-note">Nhóm 2 quá hạn 10–90 ngày, nhóm 3 91–180 ngày, nhóm 4 181–360 ngày, nhóm 5 trên 360 ngày (hoặc bị xếp theo các tiêu chí định tính). Mỗi biểu đồ có thang riêng.</p>
+    <div class="nx-grid">
+      <div id="g2"><h3>Nhóm 2 – cần chú ý</h3><div class="nx-chart nx-small dash-skeleton" data-draw="line" data-metric="n2_pct"></div></div>
+      <div id="g3"><h3>Nhóm 3 – dưới tiêu chuẩn</h3><div class="nx-chart nx-small dash-skeleton" data-draw="line" data-metric="n3_pct"></div></div>
+      <div id="g4"><h3>Nhóm 4 – nghi ngờ</h3><div class="nx-chart nx-small dash-skeleton" data-draw="line" data-metric="n4_pct"></div></div>
+      <div id="g5"><h3>Nhóm 5 – có khả năng mất vốn</h3><div class="nx-chart nx-small dash-skeleton" data-draw="line" data-metric="n5_pct"></div></div>
+    </div>
+  </section>
+
+  <section class="nx-sec" id="problem">
+    <h2>Nợ có vấn đề (nhóm 2–5 / tổng dư nợ)</h2>
+    <div class="nx-chart dash-skeleton" data-draw="line" data-metric="problem_pct"></div>
+  </section>
+
+  <section class="nx-sec" id="roll">
+    <h2>Ước lượng tỷ lệ dịch chuyển</h2>
+    <p class="nx-note">2→3 = nhóm 3 quý này ÷ nhóm 2 quý trước (nợ chỉ ở nhóm 3 tối đa một quý). 3→4 = nhóm 4 quý này ÷ nhóm 3 của hai quý trước. Đây là ước lượng từ số dư cuối quý, không phải ma trận chuyển nhóm thật (báo cáo tài chính không công bố); bị méo bởi nợ được trả, cơ cấu lại, phân loại theo CIC và xử lý nợ.</p>
+    <div class="nx-grid">
+      <div id="roll23"><h3>Nhóm 2 → nhóm 3</h3><div class="nx-chart nx-small dash-skeleton" data-draw="line" data-metric="roll23"></div></div>
+      <div id="roll34"><h3>Nhóm 3 → nhóm 4</h3><div class="nx-chart nx-small dash-skeleton" data-draw="line" data-metric="roll34"></div></div>
+    </div>
+  </section>
+
+  <section class="nx-sec" id="coverage">
+    <h2>Tỷ lệ bao phủ nợ xấu (dự phòng cho vay khách hàng / nợ nhóm 3–5)</h2>
+    <p class="nx-note">Dưới 100% nghĩa là dự phòng đã trích nhỏ hơn số nợ xấu.</p>
+    <div class="nx-chart dash-skeleton" data-draw="line" data-metric="coverage" data-ref="100"></div>
+  </section>
+
+  <section class="nx-sec" id="realestate">
+    <h2>Dư nợ kinh doanh bất động sản (% tổng dư nợ)</h2>
+    <p class="nx-note">Báo cáo không công bố nợ xấu theo ngành, nên đây là dư nợ, không phải nợ xấu BĐS. VCB, BIDV, VietinBank không có dòng BĐS riêng. Một số quý bị trống vì báo cáo quý đó không có bảng dư nợ theo ngành (ACB, Nam A Bank, LPBank, HDBank, TPBank, VIB). Tên dòng khác nhau: ACB "Tư vấn và kinh doanh BĐS", KienlongBank gồm cả BĐS tự sử dụng, MSB đến Q2/2026 là "Kinh doanh BĐS và cơ sở hạ tầng". Vay mua nhà của cá nhân không nằm trong dòng này. Đường "Gộp 17 NH" ở đây là 14 ngân hàng có dòng BĐS; trước Q3/2026 chủ yếu chỉ có điểm quý 2 và quý 4.</p>
+    <div class="nx-chart dash-skeleton" data-draw="line" data-metric="re_pct"></div>
+  </section>
+
+  <section class="nx-sec" id="realestate-amt">
+    <h2>Dư nợ kinh doanh bất động sản (nghìn tỷ đồng)</h2>
+    <div class="nx-chart dash-skeleton" data-draw="line" data-metric="re_bn"></div>
+  </section>
+
+  <section class="nx-sec" id="table">
+    <h2>Quý gần nhất, cả 17 ngân hàng (% tổng dư nợ)</h2>
+    <p class="nx-note">Xếp theo dư nợ kinh doanh bất động sản, lớn nhất trước.</p>
+    <div class="nx-tablewrap">
+      <table class="nx-table">
+        <thead><tr>
+          <th>Ngân hàng</th><th>BĐS (nghìn tỷ)</th><th>BĐS %</th><th>Nhóm 2</th><th>Nhóm 3</th><th>Nhóm 4</th><th>Nhóm 5</th><th>Nợ xấu 3–5</th><th>Nhóm 2–5</th><th>Bao phủ</th>
+        </tr></thead>
+        <tbody data-draw="tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details id="notes">
+    <summary>Nguồn và lưu ý</summary>
+    <ul>
+      <li>Nguồn: báo cáo tài chính hợp nhất từng quý của từng ngân hàng (quý 2 có kỳ dùng báo cáo bán niên đã soát xét, quý 4 dùng báo cáo năm đã kiểm toán). PGBank và LPBank không có công ty con nên dùng báo cáo riêng lẻ; TPBank 2022–2023 chưa có báo cáo hợp nhất. Phần lớn là bản scan, đọc bằng OCR; mỗi kỳ đã kiểm tra nhóm 1–5 cộng lại bằng tổng dư nợ.</li>
+      <li>Số hợp nhất của VPBank gồm cả FE Credit (cho vay tiêu dùng), nên tỷ lệ nợ xấu cao hơn hẳn các ngân hàng khác.</li>
+      <li>Cho vay ký quỹ chứng khoán của công ty con: ACB, TPBank (từ cuối 2025), BVBank (nợ chờ xử lý có tài sản xiết nợ) có dòng nằm ngoài nhóm 1–5 nhưng trong tổng dư nợ; MB cộng vào nhóm 1; VPBank, Techcombank để ngoài cả tổng.</li>
+      <li>SHB 30/09/2024 bị trống: báo cáo quý đó chỉ phân loại nợ theo Thông tư 31, gộp mọi khoản cấp tín dụng.</li>
+      <li>Một số số cuối năm được báo cáo năm sau trình bày lại; trang này dùng số trong báo cáo gốc của kỳ đó.</li>
+      <li>Techcombank: từ 31/12/2022 cho vay ký quỹ chứng khoán nằm ngoài bảng nhóm nợ; ba quý đầu 2022 vẫn nằm trong.</li>
+      <li>Nhóm 2 được giữ nguyên khi cơ cấu lại nợ theo Thông tư 02/2023 (đến hết 2024), nên tỷ lệ nợ xấu giai đoạn này có thể thấp hơn thực tế.</li>
+      <li>"Gộp 17 NH": cộng nhóm 1–5, tổng dư nợ và dự phòng của cả 17 ngân hàng rồi mới tính tỷ lệ, nên ngân hàng lớn nặng hơn ngân hàng nhỏ. Quý 3/2024 bỏ trống vì thiếu số SHB. Dư nợ BĐS gộp là tổng của 14 ngân hàng có dòng này, chia cho tổng dư nợ của chính 14 ngân hàng đó, và trước Q3/2026 quý 1, quý 3 bỏ trống vì ACB, Nam A Bank không công bố dư nợ theo ngành ở các quý đó.</li>
+      <li>Bảng số và liên kết tới từng báo cáo gốc: file Excel trong thư mục reports/ của kho GitHub.</li>
+    </ul>
+  </details>
+</div>
+</div>
+
+<script>
+  // Minimal stand-in for the dashboard runtime: computes named datasets in order, then draws.
+  window.dash = (function () {
+    const calcs = [], draws = {}, store = {};
+    let status = 'loading';
+    const run = (name) => document.querySelectorAll('[data-draw="' + name + '"]').forEach((el) => draws[name](el));
+    return {
+      colors: ['var(--c1)', 'var(--c2)', 'var(--c3)', 'var(--c4)', 'var(--c5)', 'var(--c6)', 'var(--c7)', 'var(--c8)'],
+      calc(name, def) { calcs.push([name, def]); },
+      data(name) { return status === 'ok' && name in store ? { status: 'ok', data: store[name] } : { status }; },
+      draw(name, fn) { if (fn) draws[name] = fn; if (draws[name]) run(name); },
+      load(url) {
+        fetch(url).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((j) => {
+          store.loans = j.rows || j;
+          for (const [name, def] of calcs) store[name] = def.fn(...def.inputs.map((i) => store[i]));
+          status = 'ok';
+        }).catch((e) => { console.error(e); status = 'error'; }).finally(() => { for (const n in draws) run(n); });
+        let t; window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => dash.draw('line'), 150); });
+      },
+    };
+  })();
+</script>
+
+<script>
+  window.NX = (function () {
+    const BANKS = ['ALL', 'VPB', 'SHB', 'TCB', 'MBB', 'HDB', 'TPB', 'NAB', 'VIB', 'MSB', 'BVB', 'ACB', 'LPB', 'PGB', 'KLB', 'VCB', 'BID', 'CTG'];
+    const NAMES = { ALL: 'Gộp 17 NH', VPB: 'VPBank', SHB: 'SHB', TCB: 'Techcombank', MBB: 'MB', HDB: 'HDBank', TPB: 'TPBank', NAB: 'Nam A Bank', VIB: 'VIB', MSB: 'MSB', BVB: 'BVBank', ACB: 'ACB', LPB: 'LPBank', PGB: 'PGBank', KLB: 'KienlongBank', VCB: 'Vietcombank', BID: 'BIDV', CTG: 'VietinBank' };
+    const MAX_PICK = 6;
+    const loc = d3.formatLocale({ decimal: ',', thousands: '.', grouping: [3], currency: ['', ''] });
+    const f2 = loc.format('.2f'), f0 = loc.format('.0f'), f1 = loc.format(',.1f'), sgn = loc.format('+.2f');
+    const qLabel = (iso) => 'Q' + (Math.floor((+iso.slice(5, 7) - 1) / 3) + 1) + '/' + iso.slice(0, 4);
+    const selected = () => {
+      const picked = Array.from(document.querySelectorAll('.nx-chip[aria-pressed="true"]')).map((b) => b.dataset.bank);
+      return BANKS.filter((b) => picked.includes(b));
+    };
+    const color = (b) => {
+      const i = selected().indexOf(b);
+      return dash.colors[(i < 0 ? BANKS.indexOf(b) : i) % dash.colors.length];
+    };
+    const fmtMetric = (m, v) => v == null ? '—' : (['coverage', 'roll23', 'roll34'].includes(m) ? f0(v) + '%' : m === 're_bn' ? f1(v) : f2(v) + '%');
+    return { BANKS, NAMES, MAX_PICK, f2, f0, f1, sgn, qLabel, selected, color, fmtMetric };
+  })();
+
+  dash.calc('metrics', {
+    inputs: ['loans'],
+    fn: (loans) => {
+      const num = (v) => (v == null || v === '' ? null : +v);
+      const byBank = {};
+      for (const r of loans) (byBank[r.bank] = byBank[r.bank] || []).push(r);
+      const out = [];
+      const qIndex = (iso) => +iso.slice(0, 4) * 4 + Math.floor((+iso.slice(5, 7) - 1) / 3);
+      // "ALL": sum the amounts of every bank, then take ratios (weighted by size).
+      // Groups only when every bank has them that quarter; real estate only when every bank that ever reports the line has it.
+      const complete = (r) => num(r.total) && [1, 2, 3, 4, 5].every((i) => num(r['n' + i]) != null);
+      const reBanks = new Set(loans.filter((r) => num(r.re_loans) != null).map((r) => r.bank));
+      const bankCount = Object.keys(byBank).length;
+      const byPeriod = {};
+      for (const r of loans) (byPeriod[r.period] = byPeriod[r.period] || []).push(r);
+      byBank.ALL = Object.keys(byPeriod).map((period) => {
+        const rs = byPeriod[period];
+        const sum = (k, list) => list.reduce((s, r) => s + num(r[k]), 0);
+        const row = { key: 'ALL|' + period, bank: 'ALL', period };
+        if (rs.length === bankCount && rs.every(complete)) {
+          for (const i of [1, 2, 3, 4, 5]) row['n' + i] = sum('n' + i, rs);
+          row.total = sum('total', rs);
+          row.provision = rs.every((r) => num(r.provision) != null) ? sum('provision', rs) : null;
+        }
+        const reRs = rs.filter((r) => reBanks.has(r.bank));
+        if (reRs.length === reBanks.size && reRs.every((r) => num(r.re_loans) != null && num(r.total))) {
+          row.re_loans = sum('re_loans', reRs);
+          row.re_total = sum('total', reRs);
+        }
+        return row;
+      });
+      for (const bank of Object.keys(byBank)) {
+        const rs = byBank[bank].slice().sort((a, b) => (a.period < b.period ? -1 : 1));
+        const at = {};
+        for (const r of rs) at[qIndex(r.period)] = r;
+        for (const r of rs) {
+          const t = num(r.total);
+          const n = [1, 2, 3, 4, 5].map((i) => num(r['n' + i]));
+          const ok = t && n.every((x) => x != null);
+          const pct = (x) => (ok && x != null ? (x / t) * 100 : null);
+          const npl = ok ? n[2] + n[3] + n[4] : null;
+          const q = qIndex(r.period);
+          const p1 = at[q - 1], p2 = at[q - 2];
+          const n2p = p1 ? num(p1.n2) : null;
+          const n3p = p1 ? num(p1.n3) : null, n3pp = p2 ? num(p2.n3) : null;
+          const prov = num(r.provision), re = num(r.re_loans);
+          out.push({
+            key: r.key, bank, period: r.period,
+            n2_pct: pct(n[1]), n3_pct: pct(n[2]), n4_pct: pct(n[3]), n5_pct: pct(n[4]),
+            npl_pct: pct(npl), problem_pct: ok ? ((n[1] + npl) / t) * 100 : null,
+            coverage: prov != null && npl ? (prov / npl) * 100 : null,
+            re_pct: re != null && (num(r.re_total) ?? t) ? (re / (num(r.re_total) ?? t)) * 100 : null,
+            re_bn: re != null ? re / 1e6 : null,
+            roll23: ok && n2p ? (n[2] / n2p) * 100 : null,
+            roll34: ok && n3p != null && n3pp != null && n3p + n3pp > 0 ? (n[3] / (n3p + n3pp)) * 100 : null,
+          });
+        }
+      }
+      return out;
+    },
+  });
+
+  dash.calc('latest', {
+    inputs: ['metrics'],
+    fn: (metrics) => {
+      const last = metrics.reduce((m, r) => (r.period > m ? r.period : m), '');
+      const prevYear = String(+last.slice(0, 4) - 1) + last.slice(4);
+      return metrics.filter((r) => r.period === last).map((r) => {
+        const y = metrics.find((x) => x.bank === r.bank && x.period === prevYear);
+        return {
+          bank: r.bank, period: r.period,
+          n2_pct: r.n2_pct, n3_pct: r.n3_pct, n4_pct: r.n4_pct, n5_pct: r.n5_pct,
+          npl_pct: r.npl_pct, problem_pct: r.problem_pct, coverage: r.coverage,
+          re_bn: r.re_bn, re_pct: r.re_pct,
+          npl_change_yoy: y && y.npl_pct != null && r.npl_pct != null ? r.npl_pct - y.npl_pct : null,
+        };
+      });
+    },
+  });
+
+  dash.calc('up_count', {
+    inputs: ['latest'],
+    fn: (latest) => latest.filter((r) => r.bank !== 'ALL' && r.npl_change_yoy != null && r.npl_change_yoy > 0).length,
+  });
+
+  (function () {
+    const { BANKS, NAMES, MAX_PICK, f2, sgn, qLabel, selected, color, fmtMetric } = window.NX;
+
+    const syncChips = () => {
+      const full = selected().length >= MAX_PICK;
+      for (const b of document.querySelectorAll('.nx-chip')) b.disabled = full && b.getAttribute('aria-pressed') !== 'true';
+    };
+    for (const chip of document.querySelectorAll('.nx-chip')) {
+      chip.addEventListener('click', () => {
+        const on = chip.getAttribute('aria-pressed') === 'true';
+        if (on && selected().length <= 1) return;
+        chip.setAttribute('aria-pressed', on ? 'false' : 'true');
+        syncChips();
+        dash.draw('line');
+        dash.draw('cards');
+      });
+    }
+    syncChips();
+
+    const settle = (el, s) => {
+      if (s !== 'loading') el.classList.remove('dash-skeleton');
+    };
+    const bad = (el, s) => {
+      if (s === 'ok') return false;
+      if (s === 'error') { const p = document.createElement('p'); p.className = 'nx-err'; p.textContent = 'Không tải được dữ liệu cho phần này.'; el.replaceChildren(p); }
+      else el.replaceChildren('—');
+      return true;
+    };
+
+    const latestRows = () => {
+      const d = dash.data('latest');
+      return { status: d.status, rows: d.status === 'ok' ? d.data.filter((r) => r.bank !== 'ALL' && r.npl_pct != null) : [] };
+    };
+    const extreme = (hi) => {
+      const { rows } = latestRows();
+      if (!rows.length) return null;
+      return rows.reduce((a, b) => (hi ? (b.npl_pct > a.npl_pct ? b : a) : (b.npl_pct < a.npl_pct ? b : a)));
+    };
+
+    dash.draw('nbanks', (el) => {
+      const { status, rows } = latestRows(); settle(el, status);
+      el.textContent = rows.length ? String(rows.length) : '—';
+    });
+
+    dash.draw('lastq', (el) => {
+      const { status, rows } = latestRows(); settle(el, status);
+      el.textContent = rows.length ? qLabel(rows[0].period) : '—';
+    });
+    for (const hi of [true, false]) {
+      dash.draw(hi ? 'hiname' : 'loname', (el) => {
+        const { status } = latestRows(); settle(el, status);
+        const r = extreme(hi); el.textContent = r ? NAMES[r.bank] : '—';
+      });
+      dash.draw(hi ? 'hival' : 'loval', (el) => {
+        const { status } = latestRows(); settle(el, status);
+        const r = extreme(hi);
+        el.textContent = r ? f2(r.npl_pct) + '%' : '—';
+      });
+    }
+    dash.draw('upcount', (el) => {
+      const d = dash.data('up_count'); settle(el, d.status);
+      el.textContent = d.status === 'ok' && d.data != null ? String(d.data) : '—';
+    });
+
+    dash.draw('allval', (el) => {
+      const d = dash.data('latest'); settle(el, d.status);
+      const r = d.status === 'ok' ? d.data.find((x) => x.bank === 'ALL') : null;
+      if (!r || r.npl_pct == null) { el.textContent = '—'; return; }
+      el.textContent = f2(r.npl_pct) + '%' + (r.npl_change_yoy != null ? ' (' + sgn(r.npl_change_yoy) + ' điểm % so với cùng kỳ)' : '');
+    });
+
+    dash.draw('cards', (el) => {
+      const d = dash.data('latest'); settle(el, d.status);
+      if (bad(el, d.status)) return;
+      const rows = selected().map((b) => d.data.find((r) => r.bank === b)).filter(Boolean);
+      el.replaceChildren(...rows.map((r) => {
+        const c = document.createElement('div'); c.className = 'nx-card';
+        const n = document.createElement('div'); n.className = 'nx-card-name'; n.textContent = NAMES[r.bank] + ' · nợ xấu ' + qLabel(r.period);
+        const v = document.createElement('div'); v.className = 'nx-card-num';
+        v.textContent = r.npl_pct == null ? '—' : f2(r.npl_pct) + '%';
+        const ch = document.createElement('div'); ch.className = 'nx-card-chg';
+        if (r.npl_change_yoy == null) { ch.classList.add('nx-muted'); ch.textContent = 'không có số cùng kỳ'; }
+        else {
+          ch.classList.add(r.npl_change_yoy > 0 ? 'nx-bad' : 'nx-ok');
+          ch.textContent = sgn(r.npl_change_yoy) + ' điểm % so với cùng kỳ';
+        }
+        c.append(n, v, ch);
+        return c;
+      }));
+    });
+
+    dash.draw('tbody', (el) => {
+      const d = dash.data('latest');
+      if (d.status !== 'ok') { el.replaceChildren(); return; }
+      const fields = ['re_bn', 're_pct', 'n2_pct', 'n3_pct', 'n4_pct', 'n5_pct', 'npl_pct', 'problem_pct', 'coverage'];
+      const rows = d.data.slice().sort((a, b) => (b.re_bn ?? -1) - (a.re_bn ?? -1) || BANKS.indexOf(a.bank) - BANKS.indexOf(b.bank));
+      el.replaceChildren(...rows.map((r) => {
+        const tr = document.createElement('tr');
+        const th = document.createElement('td'); th.textContent = r.bank === 'ALL' ? NAMES.ALL : r.bank; th.title = NAMES[r.bank];
+        tr.append(th);
+        for (const f of fields) { const td = document.createElement('td'); td.textContent = fmtMetric(f, r[f]); tr.append(td); }
+        return tr;
+      }));
+    });
+
+    dash.draw('line', (el) => {
+      const d = dash.data('metrics'); settle(el, d.status);
+      if (bad(el, d.status)) return;
+      const metric = el.dataset.metric;
+      const banks = el.dataset.banks ? el.dataset.banks.split(',') : selected();
+      const ref = el.dataset.ref ? +el.dataset.ref : null;
+      const parse = d3.utcParse('%Y-%m-%d');
+      const series = banks.map((b) => ({
+        bank: b,
+        pts: d.data.filter((r) => r.bank === b).map((r) => ({ date: parse(r.period), period: r.period, v: r[metric] })).sort((a, b) => a.date - b.date).filter((p) => b !== 'ALL' || p.v != null),
+      }));
+      const all = series.flatMap((s) => s.pts.filter((p) => p.v != null));
+      if (!all.length) { el.replaceChildren('Không có số liệu.'); return; }
+
+      const width = Math.max(260, el.clientWidth);
+      const height = el.classList.contains('nx-small') ? 200 : 260;
+      const m = { top: 8, right: 12, bottom: 24, left: 44 };
+      const x = d3.scaleUtc(d3.extent(all, (p) => p.date), [m.left, width - m.right]);
+      const ymax = d3.max(all, (p) => p.v);
+      const y = d3.scaleLinear([0, Math.max(ymax, ref || 0) * 1.08], [height - m.bottom, m.top]).nice();
+      const isPctPoint = !['coverage', 'roll23', 'roll34', 're_bn'].includes(metric);
+      const yfmt = (v) => metric === 're_bn' ? d3.format('.0f')(v) : (isPctPoint ? d3.format('.1f')(v).replace('.', ',') : d3.format('.0f')(v)) + '%';
+
+      const wrap = document.createElement('div'); wrap.style.position = 'relative';
+      const svg = d3.create('svg').attr('width', width).attr('height', height).attr('role', 'img')
+        .attr('aria-label', 'Biểu đồ đường ' + metric + ' theo quý cho ' + banks.map((b) => NAMES[b]).join(', '));
+      svg.append('g').attr('transform', `translate(0,${height - m.bottom})`)
+        .call(d3.axisBottom(x).ticks(d3.utcYear.every(1)).tickFormat(d3.utcFormat('%Y')).tickSizeOuter(0));
+      svg.append('g').attr('transform', `translate(${m.left},0)`)
+        .call(d3.axisLeft(y).ticks(height < 220 ? 4 : 5).tickFormat(yfmt).tickSize(-(width - m.left - m.right)))
+        .call((g) => g.select('.domain').remove())
+        .call((g) => g.selectAll('.tick line').style('stroke', 'var(--cds-chart-grid)'));
+      if (ref != null) {
+        svg.append('line').attr('x1', m.left).attr('x2', width - m.right).attr('y1', y(ref)).attr('y2', y(ref))
+          .style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '4 3');
+      }
+      const line = d3.line().defined((p) => p.v != null).x((p) => x(p.date)).y((p) => y(p.v));
+      for (const s of series) {
+        svg.append('path').datum(s.pts).attr('fill', 'none').attr('stroke-width', s.bank === 'ALL' ? 3.5 : 2).style('stroke', color(s.bank)).attr('d', line);
+        svg.append('g').selectAll('circle').data(s.pts.filter((p) => p.v != null)).join('circle')
+          .attr('cx', (p) => x(p.date)).attr('cy', (p) => y(p.v)).attr('r', 2).style('fill', color(s.bank));
+      }
+      const hover = svg.append('line').attr('y1', m.top).attr('y2', height - m.bottom).style('stroke', 'var(--cds-chart-reference)').style('opacity', 0);
+      const dates = Array.from(new Set(all.map((p) => +p.date))).sort((a, b) => a - b).map((t) => new Date(t));
+
+      const tip = document.createElement('div'); tip.className = 'nx-tip'; tip.hidden = true;
+      const show = (evt) => {
+        const [mx] = d3.pointer(evt, svg.node());
+        const t = dates[Math.max(0, Math.min(dates.length - 1, d3.bisectCenter(dates.map(Number), +x.invert(mx))))];
+        hover.attr('x1', x(t)).attr('x2', x(t)).style('opacity', 1);
+        const iso = d3.utcFormat('%Y-%m-%d')(t);
+        const head = document.createElement('strong'); head.textContent = qLabel(iso);
+        const lines = series.map((s) => {
+          const p = s.pts.find((q) => q.period === iso);
+          const row = document.createElement('div');
+          const name = document.createElement('span'); const dot = document.createElement('i'); dot.style.setProperty('--sw', color(s.bank));
+          name.append(dot, NAMES[s.bank]);
+          const val = document.createElement('span'); val.textContent = fmtMetric(metric, p ? p.v : null);
+          row.append(name, val); return row;
+        });
+        tip.replaceChildren(head, ...lines); tip.hidden = false;
+        const tw = tip.offsetWidth; let left = x(t) + 10; if (left + tw > width) left = x(t) - tw - 10;
+        tip.style.left = Math.max(0, left) + 'px'; tip.style.top = m.top + 'px';
+      };
+      svg.append('rect').attr('x', m.left).attr('y', m.top).attr('width', width - m.left - m.right).attr('height', height - m.top - m.bottom)
+        .attr('fill', 'transparent').on('pointermove', show).on('pointerdown', show)
+        .on('pointerleave', () => { tip.hidden = true; hover.style('opacity', 0); });
+
+      const legend = document.createElement('div'); legend.className = 'nx-legend';
+      legend.append(...series.map((s) => { const sp = document.createElement('span'); sp.style.setProperty('--sw', color(s.bank)); sp.textContent = NAMES[s.bank]; return sp; }));
+      wrap.append(svg.node(), tip);
+      el.replaceChildren(wrap, legend);
+    });
+  })();
+
+</script>
+<script>dash.load("reports/hop-nhat/2026-Q3/loans.json");</script>
+</body>
+</html>
