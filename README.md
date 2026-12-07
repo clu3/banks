@@ -36,6 +36,7 @@ Each page lets you pick up to 6 lines, including a "Gộp 17 NH" line that sums 
 
 ## Method and limits
 
+- Source: the PDF financial statements on each bank's own public investor-relations website. For MB (its site blocks automated downloads) and for VietinBank before 2023 (not downloadable from its site), the PDFs are Vietstock's copies of the same files as filed on the HOSE exchange. No pre-compiled figures from exchanges or data vendors are used; every number is read from the notes of the statement itself, and the Excel files link to the source file for each period.
 - Most statements are scanned PDFs, read by OCR. Each period is checked so that groups 1–5 add up to total loans.
 - Figures are as first reported. Later restatements are not applied.
 - The housing outlook is a reasoned reading of one earlier rate cycle (2022–23), not a statistical model.
