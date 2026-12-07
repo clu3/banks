@@ -72,8 +72,19 @@
   .nx-pick { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); }
   .nx-chip { font: inherit; font-size: var(--cds-font-size-caption); padding: 4px 10px; border-radius: 999px; border: 1px solid var(--color-border-line); background-color: var(--color-bg); color: var(--color-fg-muted); cursor: pointer; }
   .nx-chip[aria-pressed="true"] { background-color: var(--color-panel); color: var(--color-fg); border-color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+  .nx-pick-bar { margin-top: calc(var(--cds-gap-sm) - var(--cds-gap-xl)); background: var(--color-bg); z-index: 20; }
+  @media (min-width: 900px) and (min-height: 600px) {
+    /* Desktop: the bank picker stays on screen while scrolling through the charts. */
+    .nx-sec, .nx-cards { scroll-margin-top: 120px; }
+    .nx-pick-bar { position: sticky; top: 0; padding: var(--cds-gap-sm) 0; border-bottom: 1px solid var(--color-border-line); }
+  }
   .nx-pick-actions { display: flex; gap: var(--cds-gap-sm); margin-top: var(--cds-gap-sm); }
   .nx-link { font: inherit; font-size: var(--cds-font-size-caption); background: none; border: 0; padding: 0; color: var(--color-fg); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .nx-term { text-decoration: underline dotted; text-decoration-color: var(--color-fg-muted); text-underline-offset: 3px; cursor: help; }
+  .nx-term:focus-visible { outline: 2px solid var(--c2); outline-offset: 1px; border-radius: 2px; }
+  .nx-pop { position: fixed; z-index: 50; max-width: 320px; background: var(--cds-surface-popover); color: var(--color-fg); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 10px 12px; font: 14px/1.5 var(--font-anthropic-sans); font-weight: 400; pointer-events: none; }
+  .nx-explain { font-size: var(--cds-font-size-caption); line-height: 1.5; color: var(--color-fg); background: var(--color-panel); border-left: 3px solid var(--color-border-line); border-radius: 4px; padding: var(--cds-pad-sm) var(--cds-pad-lg); margin: var(--cds-gap-md) 0 0; max-width: 60em; }
+  .nx-explain b { font-weight: var(--cds-font-weight-medium); }
   .nx-pick-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; }
 </style>
 </head>
@@ -88,29 +99,32 @@
 
   <section class="nx-sec" id="pick">
     <h2>Chọn ngân hàng để vẽ</h2>
-    <div class="nx-pick" role="group" aria-label="Ngân hàng hiển thị trên biểu đồ">
-      <button type="button" class="nx-chip" data-bank="ALL" aria-pressed="true">Gộp 17 NH</button>
-      <button type="button" class="nx-chip" data-bank="VPB" aria-pressed="true">VPBank</button>
-      <button type="button" class="nx-chip" data-bank="SHB" aria-pressed="true">SHB</button>
-      <button type="button" class="nx-chip" data-bank="TCB" aria-pressed="true">Techcombank</button>
-      <button type="button" class="nx-chip" data-bank="MBB" aria-pressed="true">MB</button>
-      <button type="button" class="nx-chip" data-bank="HDB" aria-pressed="true">HDBank</button>
-      <button type="button" class="nx-chip" data-bank="TPB" aria-pressed="false">TPBank</button>
-      <button type="button" class="nx-chip" data-bank="NAB" aria-pressed="false">Nam A Bank</button>
-      <button type="button" class="nx-chip" data-bank="VIB" aria-pressed="false">VIB</button>
-      <button type="button" class="nx-chip" data-bank="MSB" aria-pressed="false">MSB</button>
-      <button type="button" class="nx-chip" data-bank="BVB" aria-pressed="false">BVBank</button>
-      <button type="button" class="nx-chip" data-bank="ACB" aria-pressed="false">ACB</button>
-      <button type="button" class="nx-chip" data-bank="LPB" aria-pressed="false">LPBank</button>
-      <button type="button" class="nx-chip" data-bank="PGB" aria-pressed="false">PGBank</button>
-      <button type="button" class="nx-chip" data-bank="KLB" aria-pressed="false">KienlongBank</button>
-      <button type="button" class="nx-chip" data-bank="VCB" aria-pressed="false">Vietcombank</button>
-      <button type="button" class="nx-chip" data-bank="BID" aria-pressed="false">BIDV</button>
-      <button type="button" class="nx-chip" data-bank="CTG" aria-pressed="false">VietinBank</button>
-    </div>
-    <div class="nx-pick-actions"><button type="button" class="nx-link" data-pick="all">Chọn tất cả</button><button type="button" class="nx-link" data-pick="none">Chỉ giữ đường gộp</button></div>
-    <p class="nx-pick-note">Bấm để bật / tắt từng ngân hàng, chọn bao nhiêu cũng được. Xếp theo dư nợ kinh doanh bất động sản Q3/2026, lớn nhất trước. Mặc định chọn đường "Gộp 17 NH" (cộng số của cả 17 ngân hàng rồi mới tính tỷ lệ) và 5 ngân hàng đầu. Từ ngân hàng thứ 11 trở đi màu được dùng lại với nét đứt; rê chuột lên tên trong chú thích dưới biểu đồ để làm nổi đường của ngân hàng đó.</p>
+    <p class="nx-pick-note" style="margin-top:0">Rê chuột (hoặc chạm) lên chữ có gạch chân chấm để xem giải thích. Bấm để bật / tắt từng ngân hàng, chọn bao nhiêu cũng được. Xếp theo dư nợ kinh doanh bất động sản Q3/2026, lớn nhất trước. Mặc định chọn đường "Gộp 17 NH" (cộng số của cả 17 ngân hàng rồi mới tính tỷ lệ) và 5 ngân hàng đầu. Từ ngân hàng thứ 11 trở đi màu được dùng lại với nét đứt; rê chuột lên tên trong chú thích dưới biểu đồ để làm nổi đường của ngân hàng đó.</p>
   </section>
+
+  <div class="nx-pick-bar">
+      <div class="nx-pick" role="group" aria-label="Ngân hàng hiển thị trên biểu đồ">
+        <button type="button" class="nx-chip" data-bank="ALL" aria-pressed="true">Gộp 17 NH</button>
+        <button type="button" class="nx-chip" data-bank="VPB" aria-pressed="true">VPBank</button>
+        <button type="button" class="nx-chip" data-bank="SHB" aria-pressed="true">SHB</button>
+        <button type="button" class="nx-chip" data-bank="TCB" aria-pressed="true">Techcombank</button>
+        <button type="button" class="nx-chip" data-bank="MBB" aria-pressed="true">MB</button>
+        <button type="button" class="nx-chip" data-bank="HDB" aria-pressed="true">HDBank</button>
+        <button type="button" class="nx-chip" data-bank="TPB" aria-pressed="false">TPBank</button>
+        <button type="button" class="nx-chip" data-bank="NAB" aria-pressed="false">Nam A Bank</button>
+        <button type="button" class="nx-chip" data-bank="VIB" aria-pressed="false">VIB</button>
+        <button type="button" class="nx-chip" data-bank="MSB" aria-pressed="false">MSB</button>
+        <button type="button" class="nx-chip" data-bank="BVB" aria-pressed="false">BVBank</button>
+        <button type="button" class="nx-chip" data-bank="ACB" aria-pressed="false">ACB</button>
+        <button type="button" class="nx-chip" data-bank="LPB" aria-pressed="false">LPBank</button>
+        <button type="button" class="nx-chip" data-bank="PGB" aria-pressed="false">PGBank</button>
+        <button type="button" class="nx-chip" data-bank="KLB" aria-pressed="false">KienlongBank</button>
+        <button type="button" class="nx-chip" data-bank="VCB" aria-pressed="false">Vietcombank</button>
+        <button type="button" class="nx-chip" data-bank="BID" aria-pressed="false">BIDV</button>
+        <button type="button" class="nx-chip" data-bank="CTG" aria-pressed="false">VietinBank</button>
+      </div>
+      <div class="nx-pick-actions"><button type="button" class="nx-link" data-pick="all">Chọn tất cả</button><button type="button" class="nx-link" data-pick="none">Chỉ giữ đường gộp</button></div>
+  </div>
 
   <div id="cards" class="nx-cards dash-skeleton" data-draw="cards"></div>
 
@@ -118,6 +132,7 @@
     <h2>Tỷ lệ nợ xấu (nhóm 3–5 / tổng dư nợ)</h2>
     <p class="nx-note">Quý 4 năm nào cũng giảm rồi quý 1 tăng lại: cuối năm là mùa xử lý nợ bằng dự phòng, nên so sánh cùng quý giữa các năm.</p>
     <div class="nx-chart dash-skeleton" data-draw="line" data-metric="npl_pct"></div>
+    <p class="nx-explain"><b>Giải thích:</b> Dư nợ là tổng số tiền khách hàng đang còn nợ ngân hàng vào ngày cuối quý. Ngân hàng chia các khoản vay thành 5 nhóm theo mức trả chậm. Nợ xấu là nhóm 3, 4 và 5: các khoản đã quá hạn trên 90 ngày, có nguy cơ không đòi lại đủ. Ví dụ 2% nghĩa là cứ 100 đồng cho vay thì có 2 đồng là nợ xấu. Đường đi lên là xấu đi.</p>
   </section>
 
   <section class="nx-sec" id="groups">
@@ -129,11 +144,13 @@
       <div id="g4"><h3>Nhóm 4 – nghi ngờ</h3><div class="nx-chart nx-small dash-skeleton" data-draw="line" data-metric="n4_pct"></div></div>
       <div id="g5"><h3>Nhóm 5 – có khả năng mất vốn</h3><div class="nx-chart nx-small dash-skeleton" data-draw="line" data-metric="n5_pct"></div></div>
     </div>
+    <p class="nx-explain"><b>Giải thích:</b> Nhóm 1 là khoản vay trả đúng hạn (không vẽ ở đây vì chiếm gần hết). Nhóm 2 là dấu hiệu sớm: người vay đã trả chậm 10–90 ngày nhưng chưa thành nợ xấu; nhóm 2 tăng thường báo trước nợ xấu tăng sau 1–2 quý. Nhóm 3 → 5 trả chậm càng lâu càng nặng; nhóm 5 là khoản gần như mất.</p>
   </section>
 
   <section class="nx-sec" id="problem">
     <h2>Nợ có vấn đề (nhóm 2–5 / tổng dư nợ)</h2>
     <div class="nx-chart dash-skeleton" data-draw="line" data-metric="problem_pct"></div>
+    <p class="nx-explain"><b>Giải thích:</b> Gộp nhóm 2 với nợ xấu: toàn bộ các khoản vay đang trả chậm từ 10 ngày trở lên, kể cả khoản chưa bị coi là nợ xấu.</p>
   </section>
 
   <section class="nx-sec" id="roll">
@@ -143,23 +160,27 @@
       <div id="roll23"><h3>Nhóm 2 → nhóm 3</h3><div class="nx-chart nx-small dash-skeleton" data-draw="line" data-metric="roll23"></div></div>
       <div id="roll34"><h3>Nhóm 3 → nhóm 4</h3><div class="nx-chart nx-small dash-skeleton" data-draw="line" data-metric="roll34"></div></div>
     </div>
+    <p class="nx-explain"><b>Giải thích:</b> Trả lời câu hỏi: trong số tiền đang trả chậm quý trước, bao nhiêu phần đã trượt sang mức nặng hơn ở quý này. Ví dụ 2→3 bằng 30% nghĩa là khoảng 30 đồng trong 100 đồng nợ nhóm 2 quý trước đã thành nợ nhóm 3. Cao nghĩa là người trả chậm ngày càng không trả nổi; thấp nghĩa là họ trả lại được, hoặc ngân hàng đã gia hạn, bán, xử lý khoản nợ.</p>
   </section>
 
   <section class="nx-sec" id="coverage">
     <h2>Tỷ lệ bao phủ nợ xấu (dự phòng cho vay khách hàng / nợ nhóm 3–5)</h2>
     <p class="nx-note">Dưới 100% nghĩa là dự phòng đã trích nhỏ hơn số nợ xấu.</p>
     <div class="nx-chart dash-skeleton" data-draw="line" data-metric="coverage" data-ref="100"></div>
+    <p class="nx-explain"><b>Giải thích:</b> Dự phòng cho vay khách hàng là khoản tiền ngân hàng trích từ lợi nhuận và để riêng ra, phòng khi khách hàng không trả được nợ, giống như tiền để dành cho rủi ro. Tỷ lệ bao phủ = tiền dự phòng ÷ nợ xấu. 100% nghĩa là số tiền để dành bằng toàn bộ nợ xấu; dưới 100% nghĩa là nếu toàn bộ nợ xấu mất hết thì ngân hàng phải lấy thêm từ lợi nhuận hoặc vốn để bù. Càng cao càng an toàn.</p>
   </section>
 
   <section class="nx-sec" id="realestate">
     <h2>Dư nợ kinh doanh bất động sản (% tổng dư nợ)</h2>
     <p class="nx-note">Báo cáo không công bố nợ xấu theo ngành, nên đây là dư nợ, không phải nợ xấu BĐS. VCB, BIDV, VietinBank không có dòng BĐS riêng. Một số quý bị trống vì báo cáo quý đó không có bảng dư nợ theo ngành (ACB, Nam A Bank, LPBank, HDBank, TPBank, VIB). Tên dòng khác nhau: ACB "Tư vấn và kinh doanh BĐS", KienlongBank gồm cả BĐS tự sử dụng, MSB đến Q2/2026 là "Kinh doanh BĐS và cơ sở hạ tầng". Vay mua nhà của cá nhân không nằm trong dòng này. Đường "Gộp 17 NH" ở đây là 14 ngân hàng có dòng BĐS; trước Q3/2026 chủ yếu chỉ có điểm quý 2 và quý 4.</p>
     <div class="nx-chart dash-skeleton" data-draw="line" data-metric="re_pct"></div>
+    <p class="nx-explain"><b>Giải thích:</b> Dư nợ kinh doanh bất động sản là số tiền ngân hàng đang cho các doanh nghiệp làm bất động sản vay: chủ đầu tư dự án, công ty xây nhà để bán hoặc cho thuê, kinh doanh văn phòng, khu công nghiệp… Số này lấy từ bảng "dư nợ theo ngành" trong báo cáo tài chính. Nó không gồm tiền người dân vay để mua nhà. Phần trăm ở đây là khoản đó chia cho tổng dư nợ của ngân hàng: tỷ lệ càng cao, ngân hàng càng phụ thuộc vào việc các chủ đầu tư bán được hàng và trả được nợ.</p>
   </section>
 
   <section class="nx-sec" id="realestate-amt">
     <h2>Dư nợ kinh doanh bất động sản (nghìn tỷ đồng)</h2>
     <div class="nx-chart dash-skeleton" data-draw="line" data-metric="re_bn"></div>
+    <p class="nx-explain"><b>Giải thích:</b> Cùng khoản cho doanh nghiệp bất động sản vay ở trên, tính bằng tiền: 1 nghìn tỷ đồng = 1.000.000.000.000 đồng. Đường đi lên nghĩa là ngân hàng đang cho các doanh nghiệp bất động sản vay thêm.</p>
   </section>
 
   <section class="nx-sec" id="table">
@@ -173,6 +194,7 @@
         <tbody data-draw="tbody"></tbody>
       </table>
     </div>
+    <p class="nx-explain"><b>Giải thích:</b> BĐS (nghìn tỷ) và BĐS %: dư nợ cho doanh nghiệp kinh doanh bất động sản, bằng tiền và trên tổng dư nợ. Nhóm 2 → Nhóm 5: phần trăm tổng dư nợ nằm ở từng nhóm. Nợ xấu 3–5: nhóm 3 + 4 + 5. Nhóm 2–5: toàn bộ khoản đang trả chậm. Bao phủ: tiền dự phòng chia cho nợ xấu. "—" là ngân hàng không công bố số đó.</p>
   </section>
 
   <details id="notes">
@@ -509,6 +531,86 @@
       wrap.append(svg.node(), tip);
       el.replaceChildren(wrap, legend);
     });
+  })();
+
+  // Glossary: a dotted underline on each finance term; hovering (or tapping) it explains the term in plain words.
+  (function () {
+    const GLOSSARY = [
+      [['dư nợ kinh doanh bất động sản'], 'Số tiền ngân hàng đang cho các doanh nghiệp làm bất động sản vay: chủ đầu tư dự án, công ty xây nhà để bán hoặc cho thuê, kinh doanh văn phòng, khu công nghiệp… Không gồm tiền người dân vay để mua nhà ở.'],
+      [['dư nợ theo ngành'], 'Bảng trong báo cáo tài chính chia số tiền ngân hàng cho vay theo lĩnh vực của người vay: sản xuất, buôn bán, xây dựng, bất động sản, cá nhân…'],
+      [['tổng dư nợ'], 'Cộng số tiền tất cả khách hàng đang nợ ngân hàng: tổng số tiền ngân hàng đang cho vay ra.'],
+      [['dư nợ'], 'Số tiền khách hàng đang còn nợ ngân hàng vào một ngày (ở đây là ngày cuối quý). Ví dụ bạn vay 1 tỷ, đã trả 300 triệu thì dư nợ của bạn là 700 triệu.'],
+      [['nợ có vấn đề'], 'Mọi khoản vay đang trả chậm từ 10 ngày trở lên: nhóm 2 cộng với nợ xấu.'],
+      [['nợ xấu'], 'Khoản vay mà người vay đã trả chậm quá 90 ngày (nhóm 3, 4, 5), nên có nguy cơ ngân hàng không đòi lại đủ tiền.'],
+      [['nhóm nợ'], 'Ngân hàng chia mọi khoản vay thành 5 nhóm theo việc trả nợ: nhóm 1 trả đúng hạn, nhóm 5 gần như mất. Nhóm càng cao càng xấu.'],
+      [['nhóm 1'], 'Khoản vay trả đúng hạn, hoặc trễ dưới 10 ngày. Đây là phần lớn các khoản vay.'],
+      [['nhóm 2'], 'Khoản vay đã trả chậm 10–90 ngày. Chưa phải nợ xấu, nhưng là dấu hiệu sớm: nhóm này tăng thì thường 1–2 quý sau nợ xấu tăng theo.'],
+      [['nhóm 3'], 'Khoản vay trả chậm 91–180 ngày. Từ nhóm này trở đi bị tính là nợ xấu.'],
+      [['nhóm 4'], 'Khoản vay trả chậm 181–360 ngày. Khả năng đòi lại đủ tiền đã thấp.'],
+      [['nhóm 5'], 'Khoản vay trả chậm trên 360 ngày, hoặc người vay đã mất khả năng trả. Ngân hàng coi như có thể mất khoản này.'],
+      [['dự phòng cho vay khách hàng', 'dự phòng'], 'Khoản tiền ngân hàng trích từ lợi nhuận và để riêng ra, phòng khi khách hàng không trả được nợ. Giống như tiền để dành cho rủi ro: nếu khoản vay mất, ngân hàng lấy tiền này bù vào.'],
+      [['tỷ lệ bao phủ nợ xấu', 'tỷ lệ bao phủ', 'bao phủ'], 'Tiền dự phòng chia cho nợ xấu. 100% nghĩa là ngân hàng đã để dành đủ tiền bằng toàn bộ nợ xấu; dưới 100% thì nếu mất hết nợ xấu ngân hàng phải lấy thêm từ lợi nhuận hoặc vốn. Càng cao càng an toàn.'],
+      [['tỷ lệ dịch chuyển'], 'Trong số tiền đang trả chậm quý trước, bao nhiêu phần đã chuyển sang mức chậm nặng hơn ở quý này. Cao nghĩa là người trả chậm ngày càng không trả nổi.'],
+      [['tỷ lệ nợ xấu'], 'Nợ xấu chia cho tổng dư nợ. Ví dụ 2% nghĩa là cứ 100 đồng cho vay thì có 2 đồng là nợ xấu.'],
+      [['điểm %', 'điểm phần trăm'], 'Chênh lệch giữa hai tỷ lệ phần trăm. Ví dụ nợ xấu từ 1,5% lên 2,0% là tăng 0,5 điểm % (không phải tăng 0,5%).'],
+      [['cùng kỳ năm trước', 'cùng kỳ'], 'Cùng quý của năm trước, ví dụ Q3/2026 so với Q3/2025. So như vậy để bỏ qua yếu tố mùa vụ: số cuối năm của ngân hàng luôn khác các quý khác.'],
+      [['số hợp nhất', 'hợp nhất'], 'Số liệu của cả tập đoàn: ngân hàng mẹ cộng các công ty con của nó (công ty cho vay tiêu dùng, công ty chứng khoán…).'],
+      [['số riêng lẻ', 'riêng lẻ'], 'Số liệu chỉ của riêng ngân hàng mẹ, không tính các công ty con.'],
+      [['ngân hàng mẹ'], 'Chính ngân hàng đó, không tính các công ty con mà nó sở hữu.'],
+      [['công ty tài chính tiêu dùng', 'cho vay tiêu dùng'], 'Công ty cho cá nhân vay nhỏ để mua xe máy, điện thoại, tiêu xài… Lãi cao và nợ xấu thường cao hơn hẳn ngân hàng.'],
+      [['Gộp 17 NH'], 'Cộng số tiền của cả 17 ngân hàng lại như một ngân hàng lớn, rồi mới tính tỷ lệ. Ngân hàng nào cho vay nhiều thì ảnh hưởng nhiều hơn.'],
+      [['cơ cấu lại'], 'Ngân hàng cho người vay đang gặp khó được giãn, hoãn lịch trả nợ, nên khoản vay tạm chưa bị tính là trả chậm.'],
+      [['Thông tư 02/2023'], 'Quy định năm 2023 của Ngân hàng Nhà nước: cho phép giãn nợ mà vẫn giữ khoản vay ở nhóm cũ, không chuyển sang nợ xấu (áp dụng tới hết 2024). Vì vậy nợ xấu giai đoạn này có thể thấp hơn thực tế.'],
+      [['Thông tư 31'], 'Quy định mới của Ngân hàng Nhà nước về phân loại nợ. Báo cáo lập theo cách này gộp cho vay chung với các khoản khác, nên không so được với các quý còn lại.'],
+      [['CIC'], 'Trung tâm Thông tin tín dụng của Ngân hàng Nhà nước, nơi lưu lịch sử vay của mọi người. Nếu bạn trả chậm ở một ngân hàng, các ngân hàng khác cũng phải xếp khoản vay của bạn vào nhóm xấu đó.'],
+      [['xử lý nợ'], 'Ngân hàng dùng tiền dự phòng để xoá khoản nợ xấu khỏi sổ sách (nhưng vẫn tiếp tục đòi), hoặc bán khoản nợ, bán tài sản thế chấp. Sau đó khoản nợ không còn trong số nợ xấu.'],
+      [['tiêu chí định tính'], 'Ngân hàng tự đánh giá khả năng trả nợ của khách (làm ăn ra sao, tài chính thế nào), chứ không chỉ dựa vào số ngày trả chậm.'],
+      [['cho vay ký quỹ chứng khoán'], 'Công ty chứng khoán cho nhà đầu tư vay thêm tiền để mua cổ phiếu, lấy chính cổ phiếu đó làm tài sản bảo đảm.'],
+      [['tài sản xiết nợ'], 'Nhà, đất, xe… mà người vay đã thế chấp và ngân hàng đã thu về vì người vay không trả được nợ.'],
+      [['soát xét'], 'Công ty kiểm toán độc lập kiểm tra báo cáo 6 tháng, nhẹ hơn kiểm toán năm.'],
+      [['kiểm toán'], 'Công ty kiểm toán độc lập kiểm tra kỹ báo cáo năm để xác nhận số liệu đúng.'],
+      [['OCR'], 'Phần mềm đọc chữ và số từ ảnh scan của báo cáo.'],
+      [['nghìn tỷ'], '1 nghìn tỷ đồng = 1.000.000.000.000 đồng.'],
+      [['BĐS'], 'Bất động sản: đất, nhà, căn hộ, văn phòng, khu công nghiệp…'],
+    ];
+    const patterns = GLOSSARY.flatMap(([words, tip]) => words.map((w) => ({ w, tip })))
+      .sort((a, b) => b.w.length - a.w.length)
+      .map(({ w, tip }) => ({ tip, re: new RegExp('(?<![\\p{L}\\p{N}])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\p{L}\\p{N}])', 'iu') }));
+    const scopes = document.querySelectorAll('.nx h1, .nx h2, .nx h3, .nx-lead, .nx-note, .nx-explain, .nx-pick-note, .nx-table th, #notes li');
+    for (const scope of scopes) {
+      for (const { re, tip } of patterns) {
+        // First plain occurrence in this block only, so a paragraph does not turn into a sea of underlines.
+        const walker = document.createTreeWalker(scope, NodeFilter.SHOW_TEXT, {
+          acceptNode: (n) => (n.parentElement.closest('.nx-term, [data-draw], .nx-explain > b') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT),
+        });
+        for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+          const m = re.exec(node.data);
+          if (!m) continue;
+          const hit = node.splitText(m.index); hit.splitText(m[0].length);
+          const span = document.createElement('span');
+          span.className = 'nx-term'; span.tabIndex = 0; span.dataset.tip = tip; span.setAttribute('aria-label', m[0] + ': ' + tip);
+          hit.replaceWith(span); span.append(hit);
+          break;
+        }
+      }
+    }
+    const pop = document.createElement('div'); pop.className = 'nx-pop'; pop.setAttribute('role', 'tooltip'); pop.hidden = true;
+    document.body.append(pop);
+    let current = null;
+    const show = (el) => {
+      current = el; pop.textContent = el.dataset.tip; pop.hidden = false;
+      const r = el.getBoundingClientRect(), pw = pop.offsetWidth, ph = pop.offsetHeight;
+      const left = Math.min(Math.max(8, r.left + r.width / 2 - pw / 2), window.innerWidth - pw - 8);
+      const top = r.bottom + 8 + ph > window.innerHeight ? r.top - ph - 8 : r.bottom + 8;
+      pop.style.left = left + 'px'; pop.style.top = top + 'px';
+    };
+    const hide = () => { current = null; pop.hidden = true; };
+    document.addEventListener('pointerover', (e) => { const t = e.target.closest?.('.nx-term'); if (t && e.pointerType !== 'touch') show(t); });
+    document.addEventListener('pointerout', (e) => { if (e.target.closest?.('.nx-term') && e.pointerType !== 'touch') hide(); });
+    document.addEventListener('focusin', (e) => { const t = e.target.closest?.('.nx-term'); if (t) show(t); });
+    document.addEventListener('focusout', (e) => { if (e.target.closest?.('.nx-term')) hide(); });
+    document.addEventListener('click', (e) => { const t = e.target.closest?.('.nx-term'); if (t) { e.preventDefault(); current === t ? hide() : show(t); } else hide(); });
+    window.addEventListener('scroll', hide, { passive: true });
   })();
 
 </script>
